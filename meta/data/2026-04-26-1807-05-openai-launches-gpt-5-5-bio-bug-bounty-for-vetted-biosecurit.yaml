@@ -1,0 +1,22 @@
+---
+title: OpenAI launches GPT-5.5 Bio Bug Bounty for vetted biosecurity researchers
+collected_at: '2026-04-26T18:07:00Z'
+slug: openai-launches-gpt-5-5-bio-bug-bounty-for-vetted-biosecurit
+index: 5
+article: OpenAI [opened applications on April 23](https://openai.com/index/gpt-5-5-bio-bug-bounty/)
+  for a specialized bug bounty targeting biological safety vulnerabilities in GPT-5.5,
+  motivated by concern that the model's advanced reasoning capabilities lower the
+  barrier for bioweapon-related queries. Vetted participants — AI red teamers, cybersecurity
+  professionals, and biosecurity experts — are challenged to craft a single universal
+  prompt that bypasses all five of the model's biosafety guardrails without triggering
+  moderation; the first to succeed earns $25,000. Testing runs April 28 through July
+  27, all findings are covered by NDA, and partial successes yielding threat intelligence
+  may receive discretionary awards. Applications close June 22 via the [program portal](https://openai.smapply.org/prog/gpt-5-5-safety-bio-bounty-program/).
+citations:
+- title: GPT-5.5 Bio Bug Bounty | OpenAI
+  url: https://openai.com/index/gpt-5-5-bio-bug-bounty/
+- title: GPT-5.5 Bio Bug Bounty Program — OpenAI SMApply
+  url: https://openai.smapply.org/prog/gpt-5-5-safety-bio-bounty-program/
+- title: GPT-5.5 Bio Bug Bounty Program Aims to Improve AI Safety and Performance
+    — GBHackers
+  url: https://gbhackers.com/gpt-5-5-bio-bug-bounty-program/

@@ -1,0 +1,24 @@
+---
+title: 'PNAS Nexus Paper: Perfect AI Alignment with Human Values Is Mathematically
+  Impossible'
+collected_at: '2026-04-14T12:04:00Z'
+slug: pnas-nexus-paper-perfect-ai-alignment-with-human-values-is-m
+index: 4
+article: 'A study published today in PNAS Nexus by Alberto Hernández-Espinosa and
+  colleagues [argues](https://academic.oup.com/pnasnexus/article/doi/10.1093/pnasnexus/pgag076/8651394)
+  that any LLM sufficiently complex to exhibit general intelligence is also computationally
+  irreducible — invoking Gödel''s incompleteness theorem and the Halting Problem to
+  show forced alignment is provably impossible. The authors propose "managed misalignment"
+  as an alternative: deploying multiple AI agents with diverse cognitive styles and
+  partially overlapping goals so they check one another, a structure they call "artificial
+  agentic neurodivergence." Testing with competing open-source models showed greater
+  perspective diversity than proprietary systems.'
+citations:
+- title: Neurodivergent influenceability in agentic AI as a contingent solution to
+    the AI alignment problem — PNAS Nexus
+  url: https://academic.oup.com/pnasnexus/article/doi/10.1093/pnasnexus/pgag076/8651394
+- title: 'AI Misalignment: Full Human Agreement Impossible — Mirage News'
+  url: https://www.miragenews.com/ai-misalignment-full-human-agreement-impossible-1655041/
+- title: Perfect alignment of AI with human values is mathematically impossible —
+    Tech Xplore
+  url: https://techxplore.com/news/2026-04-alignment-ai-human-values-mathematically.html

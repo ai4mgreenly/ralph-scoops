@@ -1,0 +1,21 @@
+---
+title: Microsoft Agent 365 reaches general availability as enterprise AI agent control
+  plane
+collected_at: '2026-05-02T12:08:00Z'
+slug: microsoft-agent-365-reaches-general-availability-as-enterpri
+index: 2
+article: Microsoft launched [Agent 365 into general availability on May 1, 2026](https://techcommunity.microsoft.com/blog/agent-365-blog/what%E2%80%99s-new-in-agent-365-may-2026/4516340),
+  providing a unified control plane for discovering, governing, and securing AI agent
+  fleets across Windows, Azure, and multicloud environments. The three pillars are
+  observability (a centralized agent registry and activity dashboard), governance
+  (lifecycle management, distribution controls, admin approval workflows), and security
+  (Conditional Access policies, threat detection, and DLP extended to agent interactions).
+  Agent 365 is provider-agnostic—it works with OpenAI, Anthropic, ServiceNow, Workday,
+  or custom LangChain builds—and is included in Microsoft 365 E5 or available standalone
+  at $15/user/month. It is also bundled into the new Microsoft 365 E7 SKU alongside
+  Copilot and the Entra Suite.
+citations:
+- title: 'What''s New in Agent 365: May 2026 | Microsoft Community Hub'
+  url: https://techcommunity.microsoft.com/blog/agent-365-blog/what%E2%80%99s-new-in-agent-365-may-2026/4516340
+- title: 'Microsoft 365 E7 & Agent 365: What''s Launching 1 May | Trustmarque'
+  url: https://trustmarque.com/microsoft-365-e7-agent-365-whats-launching-1-may-and-what-it-means

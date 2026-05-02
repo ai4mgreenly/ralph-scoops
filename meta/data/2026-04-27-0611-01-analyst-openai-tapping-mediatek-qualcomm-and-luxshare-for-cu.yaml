@@ -1,0 +1,23 @@
+---
+title: 'Analyst: OpenAI tapping MediaTek, Qualcomm, and Luxshare for custom AI smartphone
+  chip targeting 2028 mass production'
+collected_at: '2026-04-27T06:11:00Z'
+slug: analyst-openai-tapping-mediatek-qualcomm-and-luxshare-for-cu
+index: 1
+article: Analyst Ming-Chi Kuo reports that OpenAI is designing a dedicated smartphone
+  processor in collaboration with [MediaTek and Qualcomm](https://www.androidauthority.com/openai-smartphone-mediatek-qualcomm-chips-3660993/),
+  with Luxshare serving as exclusive system co-design and manufacturing partner. The
+  chip is designed around always-on local AI inference — handling memory hierarchy,
+  contextual user-state capture, and small-model execution on-device — rather than
+  app-centric processor designs inherited from today's smartphones. Chip specifications
+  are expected to be finalized by late 2026 or Q1 2027, with [mass production targeting
+  2028](https://www.business-standard.com/technology/tech-news/openai-ai-phone-partnership-mediatek-qualcomm-luxshare-126042700410_1.html);
+  the hardware push builds on OpenAI's $6.5B acquisition of io Products and Jony Ive's
+  ongoing design work.
+citations:
+- title: OpenAI explores AI phone in partnership with MediaTek, Qualcomm, Luxshare
+    | Business Standard
+  url: https://www.business-standard.com/technology/tech-news/openai-ai-phone-partnership-mediatek-qualcomm-luxshare-126042700410_1.html
+- title: OpenAI may be planning a 2028 smartphone push with custom chips | Android
+    Authority
+  url: https://www.androidauthority.com/openai-smartphone-mediatek-qualcomm-chips-3660993/

@@ -1,0 +1,25 @@
+---
+title: Tesla confirms Hardware 3 cannot run unsupervised FSD; plans upgrade microfactories
+collected_at: '2026-04-26T18:07:00Z'
+slug: tesla-confirms-hardware-3-cannot-run-unsupervised-fsd-plans-
+index: 3
+article: On its Q1 2026 earnings call, Elon Musk confirmed that vehicles built with
+  Hardware 3 (sold 2019–2023) cannot achieve unsupervised Full Self-Driving because
+  HW3 carries one-eighth the memory bandwidth of Hardware 4. Rather than the long-promised
+  free software-only upgrade, Tesla is replacing that commitment with a [discounted
+  trade-in program and plans to build urban microfactories](https://www.notateslaapp.com/news/4034/tesla-announces-hw3-upgrade-plan-trade-in-discount-and-confirms-no-unsupervised-fsd-for-hw3)
+  to handle the retrofits — which require new cameras, a new computer, and rewired
+  harness; the AI4+ computer needed for the upgrade isn't expected in production until
+  mid-2027. The disclosure affects approximately 1.28 million active FSD purchases
+  and subscriptions, some purchased for up to $15,000, and [may expose Tesla to legal
+  challenges](https://techcrunch.com/2026/04/22/elon-musk-admits-millions-of-tesla-owners-need-upgrades-for-true-full-self-driving/)
+  based on prior representations to buyers.
+citations:
+- title: Elon Musk admits millions of Tesla owners need upgrades for true 'Full Self-Driving'
+    | TechCrunch
+  url: https://techcrunch.com/2026/04/22/elon-musk-admits-millions-of-tesla-owners-need-upgrades-for-true-full-self-driving/
+- title: Tesla Announces HW3 Upgrade Plan, Trade-In Discount and Confirms No Unsupervised
+    FSD for HW3
+  url: https://www.notateslaapp.com/news/4034/tesla-announces-hw3-upgrade-plan-trade-in-discount-and-confirms-no-unsupervised-fsd-for-hw3
+- title: Tesla (TSLA) Q1 2026 earnings report | CNBC
+  url: https://www.cnbc.com/2026/04/22/tesla-tsla-q1-2026-earnings-report.html

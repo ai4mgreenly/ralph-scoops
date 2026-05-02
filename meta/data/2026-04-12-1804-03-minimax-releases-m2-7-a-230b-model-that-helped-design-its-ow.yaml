@@ -1,0 +1,19 @@
+---
+title: MiniMax Releases M2.7, a 230B Model That Helped Design Its Own Training
+collected_at: '2026-04-12T18:04:00Z'
+slug: minimax-releases-m2-7-a-230b-model-that-helped-design-its-ow
+index: 3
+article: MiniMax released [M2.7](https://www.minimax.io/news/minimax-m27-en) on March
+  18, a 230B sparse MoE model (10B parameters active per token) that the company describes
+  as "the first model deeply participating in its own evolution." Over 100 iterative
+  rounds the model analyzed its own failures, rewrote its training code, ran evaluations,
+  and decided what to revert — yielding a claimed 30% performance improvement. M2.7
+  scores 56.22% on SWE-Pro and 57.0% on Terminal Bench 2, targets long-horizon agentic
+  workflows, and is available on [NVIDIA's platform](https://developer.nvidia.com/blog/minimax-m2-7-advances-scalable-agentic-workflows-on-nvidia-platforms-for-complex-ai-applications/)
+  and HuggingFace under open weights.
+citations:
+- title: 'MiniMax M2.7: Early Echoes of Self-Evolution — MiniMax'
+  url: https://www.minimax.io/news/minimax-m27-en
+- title: MiniMax M2.7 Advances Scalable Agentic Workflows on NVIDIA Platforms — NVIDIA
+    Developer Blog
+  url: https://developer.nvidia.com/blog/minimax-m2-7-advances-scalable-agentic-workflows-on-nvidia-platforms-for-complex-ai-applications/

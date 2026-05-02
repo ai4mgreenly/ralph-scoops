@@ -1,0 +1,19 @@
+---
+title: Anthropic releases Claude Opus 4.7 with improved coding, vision, and xhigh
+  reasoning
+collected_at: '2026-04-16T12:04:00Z'
+slug: anthropic-releases-claude-opus-4-7-with-improved-coding-visi
+index: 1
+article: Anthropic [released Claude Opus 4.7](https://www.anthropic.com/news/claude-opus-4-7)
+  on April 16, improving on Opus 4.6 across coding (13% gain on a 93-task benchmark),
+  document reasoning (21% fewer errors), and vision (images up to 2,576px on the long
+  edge). A new `xhigh` effort level gives developers finer control over the reasoning-vs-latency
+  tradeoff, and a Cyber Verification Program unlocks expanded security research use
+  cases. Pricing is unchanged at $5/$25 per million input/output tokens; the model
+  is immediately available via the API, Amazon Bedrock, Google Vertex AI, and Microsoft
+  Foundry.
+citations:
+- title: Introducing Claude Opus 4.7 — Anthropic
+  url: https://www.anthropic.com/news/claude-opus-4-7
+- title: Anthropic Releases AI Model With Weaker Cyber Skills Than Mythos — Bloomberg
+  url: https://www.bloomberg.com/news/articles/2026-04-16/anthropic-unveils-updated-opus-model-aimed-at-advanced-coding

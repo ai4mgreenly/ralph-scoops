@@ -1,0 +1,24 @@
+---
+title: 'Z.ai open-sources GLM-5 and GLM-5.1: 744B MoE under MIT license, tops SWE-bench
+  Pro'
+collected_at: '2026-04-13T12:04:00Z'
+slug: z-ai-open-sources-glm-5-and-glm-5-1-744b-moe-under-mit-licen
+index: 2
+article: Z.ai (formerly Zhipu AI) released [GLM-5 and its post-training variant GLM-5.1](https://github.com/zai-org/GLM-5)
+  as open source under the MIT license on April 7–8, 2026. The base model is a 744B-parameter
+  mixture-of-experts with 40B active parameters and DeepSeek Sparse Attention, trained
+  on 28.5 trillion tokens; it scores 77.8% on SWE-bench Verified and 92.7% on AIME
+  2026. GLM-5.1, the agentic post-training upgrade, reached the top of the SWE-Bench
+  Pro leaderboard at 58.4%, edging past GPT-5.4 (57.7%) and Claude Opus 4.6 (57.3%).
+  Weights are available on [Hugging Face](https://huggingface.co/zai-org/GLM-5) with
+  no usage restrictions.
+citations:
+- title: zai-org/GLM-5 — GitHub
+  url: https://github.com/zai-org/GLM-5
+- title: zai-org/GLM-5 — Hugging Face
+  url: https://huggingface.co/zai-org/GLM-5
+- title: Z.ai launches GLM-5.1 model, surpassing competitors in benchmarks | TechBriefly
+  url: https://techbriefly.com/2026/04/08/z-ai-launches-glm-5-1-model-surpassing-competitors-in-benchmarks/
+- title: Zhipu open-sources flagship GLM-5.1 model and raises prices as AI race heats
+    up | CnTechPost
+  url: https://cntechpost.com/2026/04/08/zhipu-open-sources-flagship-glm-5-1-model-raises-prices-ai-race-heats-up/

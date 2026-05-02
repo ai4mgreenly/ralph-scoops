@@ -1,0 +1,22 @@
+---
+title: xAI launches Custom Voices API, enabling voice cloning from under two minutes
+  of audio
+collected_at: '2026-05-02T12:08:00Z'
+slug: xai-launches-custom-voices-api-enabling-voice-cloning-from-u
+index: 4
+article: xAI launched [Custom Voices](https://docs.x.ai/developers/model-capabilities/audio/custom-voices)
+  on May 2, 2026, allowing developers to clone a voice from 90–120 seconds of reference
+  audio; the generated model is ready in under two minutes and integrates directly
+  into the existing REST TTS, streaming TTS, and Voice Agent APIs at no extra cost.
+  A two-step passphrase verification—checking that voice characteristics match in
+  real time before accepting the reference clip—is designed to prevent cloning of
+  third-party recordings. Console access is limited to the United States (excluding
+  Illinois) and API access requires an Enterprise plan; a Voice Library of 80+ preinstalled
+  voices across 28 languages ships alongside it. The feature extends xAI's Grok Voice
+  Think Fast 1.0 infrastructure, which already handles Starlink customer service calls.
+citations:
+- title: Custom Voices | xAI Docs
+  url: https://docs.x.ai/developers/model-capabilities/audio/custom-voices
+- title: xAI's new Custom Voices feature turns a minute of speech into a usable voice
+    clone | The Decoder
+  url: https://the-decoder.com/xais-new-custom-voices-feature-turns-a-minute-of-speech-into-a-usable-voice-clone/

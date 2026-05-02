@@ -1,0 +1,21 @@
+---
+title: xAI launches grok-voice-think-fast-1.0, tops τ-voice Bench at 67.3%
+collected_at: '2026-04-25T18:08:00Z'
+slug: xai-launches-grok-voice-think-fast-1-0-tops-voice-bench-at-6
+index: 1
+article: xAI released [grok-voice-think-fast-1.0](https://x.ai/news/grok-voice-think-fast-1)
+  on April 25, a full-duplex voice agent built for complex multi-step enterprise workflows.
+  The model scores 67.3% on the τ-voice Bench, outperforming Gemini 3.1 Flash Live
+  (43.8%) and GPT Realtime 1.5 (35.3%), with particularly strong results in telecom
+  workflows at 73.7%. The model already powers Starlink's entire phone sales and support
+  operation, achieving a 20% sales conversion rate and resolving 70% of support inquiries
+  without human intervention. It supports 25+ languages, integrates with up to 28
+  tools per deployment, and is available via the xAI API.
+citations:
+- title: Grok Voice Think Fast 1.0 | xAI
+  url: https://x.ai/news/grok-voice-think-fast-1
+- title: 'xAI Launches grok-voice-think-fast-1.0: Topping τ-voice Bench at 67.3% -
+    MarkTechPost'
+  url: https://www.marktechpost.com/2026/04/25/xai-launches-grok-voice-think-fast-1-0-topping-%CF%84-voice-bench-at-67-3-outperforming-gemini-gpt-realtime-and-more/
+- title: xAI launches Grok Voice Think Fast 1.0 for voice agents - TestingCatalog
+  url: https://www.testingcatalog.com/xai-launches-grok-voice-think-fast-1-0-for-voice-agents/

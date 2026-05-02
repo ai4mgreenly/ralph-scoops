@@ -1,0 +1,25 @@
+---
+title: Apple's ParaRNN enables parallel training of large nonlinear RNNs with 665x
+  speedup
+collected_at: '2026-04-26T18:07:00Z'
+slug: apple-s-pararnn-enables-parallel-training-of-large-nonlinear
+index: 4
+article: 'Apple researchers presented [ParaRNN](https://machinelearning.apple.com/research/pararnn)
+  as an oral paper at ICLR 2026, solving a decades-old barrier: training nonlinear
+  RNNs (LSTM, GRU) sequentially has made them impractical to scale alongside transformers.
+  The method casts the sequence of recurrence relationships as a single system of
+  equations solved via Newton''s iterations combined with custom parallel reductions,
+  achieving up to 665× faster training while reproducing the same hidden-state evolution
+  as sequential application. With this approach, the team trained the first 7-billion-parameter
+  classical RNNs that reach perplexity competitive with transformers and Mamba2; the
+  code is [open-sourced](https://github.com/apple/ml-pararnn). Because RNNs have lower
+  inference cost than attention-based architectures, ParaRNN opens a practical path
+  to scaling them as an efficient alternative.'
+citations:
+- title: 'ParaRNN: Unlocking Parallel Training of Nonlinear RNNs for Large Language
+    Models — Apple Machine Learning Research'
+  url: https://machinelearning.apple.com/research/pararnn
+- title: Apple Machine Learning Research at ICLR 2026
+  url: https://machinelearning.apple.com/updates/apple-at-iclr-2026
+- title: apple/ml-pararnn — GitHub
+  url: https://github.com/apple/ml-pararnn

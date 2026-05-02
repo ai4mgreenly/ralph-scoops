@@ -1,0 +1,18 @@
+---
+title: Intel Q1 2026 Beats Estimates, Announces Multiyear Google Xeon AI Deal
+collected_at: '2026-04-23T18:03:00Z'
+slug: intel-q1-2026-beats-estimates-announces-multiyear-google-xeo
+index: 1
+article: Intel reported Q1 2026 revenue of $13.6 billion (7% YoY) with non-GAAP EPS
+  of $0.29, up 123% year-over-year, beating analyst expectations. The [Data Center
+  and AI segment grew 22% YoY to $5.1 billion](https://www.intc.com/news-events/press-releases/detail/1767/intel-reports-first-quarter-2026-financial-results),
+  driven by demand for Xeon 6 processors. Intel simultaneously announced a [multiyear
+  collaboration with Google](https://www.cnbc.com/2026/04/23/intel-intc-q1-2026-earnings-report.html)
+  to deploy Xeon 6 across Google Cloud workloads and co-develop custom ASIC infrastructure
+  processing units (IPUs) for AI inference. Intel guided Q2 2026 revenue of $13.8–$14.8
+  billion.
+citations:
+- title: Intel Reports First-Quarter 2026 Financial Results
+  url: https://www.intc.com/news-events/press-releases/detail/1767/intel-reports-first-quarter-2026-financial-results
+- title: Intel Q1 2026 Earnings Report — CNBC
+  url: https://www.cnbc.com/2026/04/23/intel-intc-q1-2026-earnings-report.html

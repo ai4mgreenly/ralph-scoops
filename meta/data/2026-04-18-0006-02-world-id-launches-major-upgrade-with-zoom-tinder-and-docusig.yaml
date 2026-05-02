@@ -1,0 +1,29 @@
+---
+title: World ID launches major upgrade with Zoom, Tinder, and DocuSign integrations
+  to fight deepfakes and bots
+collected_at: '2026-04-18T00:06:00Z'
+slug: world-id-launches-major-upgrade-with-zoom-tinder-and-docusig
+index: 2
+article: Sam Altman's World (formerly Worldcoin) announced a major upgrade to its
+  World ID proof-of-humanity system and new integrations with Zoom, Tinder, Shopify,
+  DocuSign, and Okta, [per Axios](https://www.axios.com/2026/04/17/worldcoin-zoom-shopify-retail-partnership)
+  and [CoinDesk](https://www.coindesk.com/tech/2026/04/17/sam-altman-s-world-project-launches-major-upgrade-to-fight-deepfakes-and-bots).
+  The Zoom integration — called "Deep Face" — lets meeting hosts require biometric
+  verification that participants are real humans rather than deepfakes, addressing
+  a threat that cost one engineering firm $25 million in a fabricated video call.
+  World also open-sourced its updated protocol so any app can integrate proof-of-humanity
+  as an authentication layer, and introduced tools for AI agents to verify their principals
+  are human.
+citations:
+- title: Sam Altman's World partners with Zoom, Tinder to prove who's human online
+    | Axios
+  url: https://www.axios.com/2026/04/17/worldcoin-zoom-shopify-retail-partnership
+- title: Sam Altman's World project launches major upgrade to fight deepfakes and
+    bots | CoinDesk
+  url: https://www.coindesk.com/tech/2026/04/17/sam-altman-s-world-project-launches-major-upgrade-to-fight-deepfakes-and-bots
+- title: Zoom adds World ID verification to prove meeting participants are human,
+    not deepfakes | The Next Web
+  url: https://thenextweb.com/news/zoom-world-id-deep-face-verify-human-meetings-deepfake
+- title: 'Sam Altman''s project World looks to scale its human verification empire.
+    First stop: Tinder | TechCrunch'
+  url: https://techcrunch.com/2026/04/17/sam-altmans-project-world-looks-to-scale-its-human-verification-empire-first-stop-tinder/

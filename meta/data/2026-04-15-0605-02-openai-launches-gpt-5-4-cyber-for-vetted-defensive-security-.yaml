@@ -1,0 +1,24 @@
+---
+title: OpenAI launches GPT-5.4-Cyber for vetted defensive security professionals
+collected_at: '2026-04-15T06:05:00Z'
+slug: openai-launches-gpt-5-4-cyber-for-vetted-defensive-security-
+index: 2
+article: OpenAI released [GPT-5.4-Cyber](https://openai.com/index/scaling-trusted-access-for-cyber-defense/)
+  on April 14, a fine-tuned variant of GPT-5.4 with lowered refusals for defensive
+  cybersecurity tasks not available in the standard model, including binary reverse
+  engineering of compiled software to surface malware and vulnerabilities without
+  source code access. Access is gated through the expanded Trusted Access for Cyber
+  program—individual defenders verify identity at chatgpt.com/cyber while enterprise
+  security teams request access through OpenAI representatives. The rollout targets
+  thousands of individual defenders and hundreds of security teams, with tiered verification
+  levels controlling which capabilities are unlocked.
+citations:
+- title: Scaling trusted access for cyber defense — OpenAI
+  url: https://openai.com/index/scaling-trusted-access-for-cyber-defense/
+- title: OpenAI launches GPT-5.4-Cyber model for vetted security professionals — SiliconANGLE
+  url: https://siliconangle.com/2026/04/14/openai-launches-gpt-5-4-cyber-model-vetted-security-professionals/
+- title: OpenAI launches GPT-5.4-Cyber with expanded access for security teams — The
+    Hacker News
+  url: https://thehackernews.com/2026/04/openai-launches-gpt-54-cyber-with.html
+- title: OpenAI unveils GPT-5.4-Cyber, an AI model for defensive cybersecurity — 9to5Mac
+  url: https://9to5mac.com/2026/04/14/openai-unveils-gpt-5-4-cyber-an-ai-model-for-defensive-cybersecurity/

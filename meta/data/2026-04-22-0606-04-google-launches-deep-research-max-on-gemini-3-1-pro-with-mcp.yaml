@@ -1,0 +1,17 @@
+---
+title: Google launches Deep Research Max on Gemini 3.1 Pro with MCP and native charts
+collected_at: '2026-04-22T06:06:00Z'
+slug: google-launches-deep-research-max-on-gemini-3-1-pro-with-mcp
+index: 4
+article: Google released [Deep Research Max](https://blog.google/innovation-and-ai/models-and-research/gemini-models/next-generation-gemini-deep-research/),
+  a substantially upgraded autonomous research agent built on Gemini 3.1 Pro, on April
+  21, 2026. It adds Model Context Protocol (MCP) integration so agents can tap proprietary
+  data alongside the open web, natively generates charts and infographics inline with
+  reports, and accepts PDFs, CSVs, images, audio, and video as grounding inputs. Google
+  positions it for "asynchronous, background workflows" like overnight due-diligence
+  runs, and says it consults significantly more sources than the December 2025 version
+  with measurably higher expert evaluation win-rates.
+citations:
+- title: 'Deep Research Max: a step change for autonomous research agents | Google
+    Blog'
+  url: https://blog.google/innovation-and-ai/models-and-research/gemini-models/next-generation-gemini-deep-research/

@@ -1,0 +1,26 @@
+---
+title: OpenAI expands GPT-5.4-Cyber access to thousands of verified security defenders
+collected_at: '2026-04-24T06:07:00Z'
+slug: openai-expands-gpt-5-4-cyber-access-to-thousands-of-verified
+index: 3
+article: 'OpenAI [scaled up its Trusted Access for Cyber program](https://openai.com/index/scaling-trusted-access-for-cyber-defense/)
+  on April 15, releasing GPT-5.4-Cyber — a fine-tuned version of GPT-5.4 with a lower
+  refusal threshold for legitimate security work, including binary reverse engineering
+  of compiled binaries without source access. Access is tiered: individuals verify
+  at chatgpt.com/cyber, while enterprises apply through OpenAI directly; approved
+  organizations include Bank of America, BlackRock, Cisco, Cloudflare, CrowdStrike,
+  Goldman Sachs, and JPMorgan. OpenAI then briefed roughly 50 US federal cyber officials
+  in Washington on April 22 and has begun Five Eyes partner outreach this week, per
+  [Axios reporting](https://www.axios.com/2026/04/22/openai-gpt-cyber-government-meeting).
+  The program runs in parallel to Anthropic''s gated Mythos model, signaling an emerging
+  pattern of frontier labs offering separate, permissioned tiers for defense use cases.'
+citations:
+- title: Trusted access for the next era of cyber defense | OpenAI
+  url: https://openai.com/index/scaling-trusted-access-for-cyber-defense/
+- title: OpenAI expands cyber defense program with GPT-5.4-Cyber | Help Net Security
+  url: https://www.helpnetsecurity.com/2026/04/15/openai-gpt-5-4-cyber/
+- title: OpenAI briefs US, Five Eyes on new cyber GPT tool | Axios
+  url: https://www.axios.com/2026/04/22/openai-gpt-cyber-government-meeting
+- title: OpenAI Launches GPT-5.4-Cyber with Expanded Access for Security Teams | The
+    Hacker News
+  url: https://thehackernews.com/2026/04/openai-launches-gpt-54-cyber-with.html

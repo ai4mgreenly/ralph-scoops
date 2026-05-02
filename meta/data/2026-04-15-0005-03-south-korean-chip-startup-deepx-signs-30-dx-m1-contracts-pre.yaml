@@ -1,0 +1,23 @@
+---
+title: South Korean chip startup DeepX signs 30+ DX-M1 contracts, prepares for IPO
+collected_at: '2026-04-15T00:05:00Z'
+slug: south-korean-chip-startup-deepx-signs-30-dx-m1-contracts-pre
+index: 3
+article: DeepX [announced](https://www.koreaherald.com/article/10716963) it has signed
+  over 30 purchase order contracts worth $6.6M within seven months of mass-producing
+  its DX-M1 neural processing unit, which targets physical AI workloads in robots
+  and factory systems. The chip runs at 2–3 watts and claims 20× better power efficiency
+  than Nvidia's Jetson Orin at roughly one-tenth the cost; production yields exceed
+  90% through a Samsung Electronics partnership. Notable buyers include Baidu (~40,000
+  units for AI systems) and Hyundai's robotics lab. DeepX is targeting ~$40M in 2026
+  revenue, has a next-gen DX-M2 chip on Samsung's 2nm process planned for 2027, and
+  will [pursue a domestic IPO](https://en.sedaily.com/technology/2026/04/15/deepx-secures-over-30-clients-aims-to-lead-koreas-physical)
+  after closing its Series D round.
+citations:
+- title: DeepX touts low-power AI chip to challenge Nvidia — The Korea Herald
+  url: https://www.koreaherald.com/article/10716963
+- title: DeepX Secures Over 30 Clients, Aims to Lead Korea's Physical AI Industry
+    — Seoul Economic Daily
+  url: https://en.sedaily.com/technology/2026/04/15/deepx-secures-over-30-clients-aims-to-lead-koreas-physical
+- title: DEEPX Sets New Pace in Physical AI Commercialization — EE Times
+  url: https://www.eetimes.com/deepx-sets-new-pace-in-physical-ai-commercialization-27-global-deals-in-7-months/

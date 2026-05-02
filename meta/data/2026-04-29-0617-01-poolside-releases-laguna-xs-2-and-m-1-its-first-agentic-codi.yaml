@@ -1,0 +1,25 @@
+---
+title: Poolside releases Laguna XS.2 and M.1, its first agentic coding models including
+  an open-weight release
+collected_at: '2026-04-29T06:17:00Z'
+slug: poolside-releases-laguna-xs-2-and-m-1-its-first-agentic-codi
+index: 1
+article: 'Poolside shipped the first two models in its Laguna family on April 28:
+  [Laguna M.1](https://poolside.ai/blog/introducing-laguna-xs2-m1) (225B total / 23B
+  active parameters, 72.5% on SWE-bench Verified, 46.9% on SWE-bench Pro) and Laguna
+  XS.2 (33B total / 3B active, 68.2% on SWE-bench Verified), the latter released as
+  open weights under Apache 2.0 and runnable locally on a Mac with 36 GB RAM via Ollama.
+  Both models were trained from scratch on 30 trillion tokens; a distributed Muon
+  optimizer achieved equivalent training loss to AdamW in [roughly 15% fewer steps](https://poolside.ai/blog/laguna-a-deeper-dive),
+  and an asynchronous RL pipeline decouples inference from training to handle long-horizon
+  tasks without GPU idle time. Poolside also released `pool`, a terminal-based coding
+  agent, and Shimmer, a cloud development environment for web apps and APIs—both built
+  on the same infrastructure used for the models'' RL training.'
+citations:
+- title: Introducing Laguna XS.2 and Laguna M.1 — Poolside
+  url: https://poolside.ai/blog/introducing-laguna-xs2-m1
+- title: 'Laguna XS.2 and M.1: A Deeper Dive — Poolside'
+  url: https://poolside.ai/blog/laguna-a-deeper-dive
+- title: 'Poolside AI Introduces Laguna XS.2 and M.1: Agentic Coding Models Reaching
+    68.2% and 72.5% on SWE-bench Verified'
+  url: https://www.marktechpost.com/2026/04/28/poolside-ai-introduces-laguna-xs-2-and-m-1-agentic-coding-models-reaching-68-2-and-72-5-on-swe-bench-verified/

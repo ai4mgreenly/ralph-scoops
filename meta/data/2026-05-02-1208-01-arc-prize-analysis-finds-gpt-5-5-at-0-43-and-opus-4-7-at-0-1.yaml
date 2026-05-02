@@ -1,0 +1,19 @@
+---
+title: ARC Prize analysis finds GPT-5.5 at 0.43% and Opus 4.7 at 0.18% on ARC-AGI-3
+collected_at: '2026-05-02T12:08:00Z'
+slug: arc-prize-analysis-finds-gpt-5-5-at-0-43-and-opus-4-7-at-0-1
+index: 1
+article: 'The ARC Prize team published a detailed analysis of GPT-5.5 and Opus 4.7
+  on [ARC-AGI-3](https://arcprize.org/blog/arc-agi-3-gpt-5-5-opus-4-7-analysis), finding
+  pass rates of 0.43% and 0.18% respectively against environments each pre-verified
+  as solvable by at least two untrained humans. Three failure modes are documented:
+  applying training-data abstractions to novel mechanics (misreading unfamiliar games
+  as Tetris or Sokoban), observing local effects without inferring global rules, and
+  occasionally completing levels while holding an incorrect mental model. The two
+  models fail differently—GPT-5.5 stays exploratory but unfocused while Opus 4.7 commits
+  confidently to wrong theories. ARC-AGI-3 is designed to measure genuine novel reasoning
+  rather than pattern retrieval, and the sub-1% scores reinforce that frontier LLMs
+  have not solved that problem.'
+citations:
+- title: Analyzing GPT-5.5 & Opus 4.7 with ARC-AGI-3 | ARC Prize
+  url: https://arcprize.org/blog/arc-agi-3-gpt-5-5-opus-4-7-analysis

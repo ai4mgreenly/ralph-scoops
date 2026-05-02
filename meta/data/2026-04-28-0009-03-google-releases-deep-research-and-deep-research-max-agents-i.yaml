@@ -1,0 +1,18 @@
+---
+title: Google Releases Deep Research and Deep Research Max Agents in Gemini API
+collected_at: '2026-04-28T00:09:00Z'
+slug: google-releases-deep-research-and-deep-research-max-agents-i
+index: 3
+article: Google launched two autonomous research agents built on Gemini 3.1 Pro—[Deep
+  Research and Deep Research Max](https://blog.google/innovation-and-ai/models-and-research/gemini-models/next-generation-gemini-deep-research/)—in
+  public preview via paid Gemini API tiers on April 21. Both support Model Context
+  Protocol connections to private and commercial data sources (FactSet, S&P Global,
+  PitchBook) and natively generate charts and infographics; Deep Research Max uses
+  extended compute for comprehensive asynchronous research and scores 93.3% on DeepSearchQA
+  (up from 66.1% in December) and 54.6% on Humanity's Last Exam (up from 46.4%). Full
+  [API documentation is available](https://ai.google.dev/gemini-api/docs/models/deep-research-max-preview-04-2026).
+citations:
+- title: 'Deep Research Max: a step change for autonomous research agents'
+  url: https://blog.google/innovation-and-ai/models-and-research/gemini-models/next-generation-gemini-deep-research/
+- title: Deep Research Max preview | Gemini API
+  url: https://ai.google.dev/gemini-api/docs/models/deep-research-max-preview-04-2026

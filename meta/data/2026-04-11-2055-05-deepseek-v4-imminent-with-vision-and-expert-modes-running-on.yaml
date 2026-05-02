@@ -1,0 +1,21 @@
+---
+title: DeepSeek V4 imminent with Vision and Expert modes, running on Huawei chips
+collected_at: '2026-04-11T20:55:00Z'
+slug: deepseek-v4-imminent-with-vision-and-expert-modes-running-on
+index: 5
+article: A leaked test interface and developer API observations suggest [DeepSeek
+  V4](https://technode.com/2026/04/08/deepseek-v4-may-launch-this-month-test-interface-suggests-vision-and-expert-modes/)
+  is weeks away from public release as a suite of models—Lite, standard, and Vision
+  tiers—with new Fast, Expert, and Vision interaction modes. The full release will
+  run on Huawei Ascend 950PR chips rather than NVIDIA hardware, marking a complete
+  shift to domestic Chinese semiconductor infrastructure. Early API testers report
+  a 30% inference speed increase and context recall rising from 45% to 94% at 128K
+  tokens versus V3.
+citations:
+- title: DeepSeek V4 may launch this month, test interface suggests Vision and Expert
+    modes — TechNode
+  url: https://technode.com/2026/04/08/deepseek-v4-may-launch-this-month-test-interface-suggests-vision-and-expert-modes/
+- title: 'DeepSeek V4 (2026): 1T Parameters, 81% SWE-bench, $0.30/MTok — NxCode'
+  url: https://www.nxcode.io/resources/news/deepseek-v4-release-specs-benchmarks-2026
+- title: 'DeepSeek V4: Release Date, Specs, and the Huawei Chip Bombshell — FindSkill.ai'
+  url: https://findskill.ai/blog/deepseek-v4-release-date-specs/

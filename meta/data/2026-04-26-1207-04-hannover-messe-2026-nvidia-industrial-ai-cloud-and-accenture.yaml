@@ -1,0 +1,27 @@
+---
+title: 'Hannover Messe 2026: NVIDIA Industrial AI Cloud and Accenture-SAP humanoid
+  pilot mark shift from demos to deployment'
+collected_at: '2026-04-26T12:07:00Z'
+slug: hannover-messe-2026-nvidia-industrial-ai-cloud-and-accenture
+index: 4
+article: At Hannover Messe 2026, NVIDIA showcased its Industrial AI Cloud—built on
+  NVIDIA infrastructure by Deutsche Telekom and positioned as a sovereign AI blueprint
+  for European manufacturing—with partners Cadence, Dassault Systèmes, Siemens, and
+  Synopsys demonstrating physics-based simulation and factory-scale digital twins
+  using Omniverse, CUDA-X, and Nemotron models. In a separate announcement at the
+  same show, Accenture, SAP, and Vodafone Procure & Connect [launched a humanoid robotics
+  warehouse pilot](https://newsroom.accenture.com/news/2026/accenture-vodafone-procure-connect-and-sap-pilot-humanoid-robotics-in-warehouse-operations)
+  at Vodafone's Duisburg, Germany facility, deploying robots to autonomously flag
+  safety hazards, misplaced inventory, and improper pallet stacking, with findings
+  fed directly into SAP's warehouse management system via the Joule AI execution fabric.
+  The show marked a visible transition in industrial robotics from controlled pilots
+  toward systems integrated with enterprise transaction data.
+citations:
+- title: NVIDIA and Partners Showcase the Future of AI-Driven Manufacturing at Hannover
+    Messe 2026
+  url: https://blogs.nvidia.com/blog/ai-manufacturing-hannover-messe/
+- title: Accenture, Vodafone Procure & Connect and SAP Pilot Humanoid Robotics in
+    Warehouse Operations
+  url: https://newsroom.accenture.com/news/2026/accenture-vodafone-procure-connect-and-sap-pilot-humanoid-robotics-in-warehouse-operations
+- title: AI and robotics dominate Hannover Messe
+  url: https://www.automotivemanufacturingsolutions.com/strategy/ai-and-robotics-dominate-hannover-messe/2650509

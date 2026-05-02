@@ -1,0 +1,21 @@
+---
+title: Google merges NotebookLM into Gemini app with synced notebook workspaces
+collected_at: '2026-04-13T00:05:00Z'
+slug: google-merges-notebooklm-into-gemini-app-with-synced-noteboo
+index: 2
+article: Google launched [Notebooks in Gemini](https://blog.google/innovation-and-ai/products/gemini-app/notebooks-gemini-notebooklm/)
+  on April 8, creating a shared project workspace that syncs bidirectionally with
+  NotebookLM. Sources added in either app — PDFs, documents, URLs, YouTube videos
+  — appear automatically in the other, and users can invoke NotebookLM-exclusive features
+  like Video Overviews and Infographics from within Gemini. The feature is rolling
+  out first to AI Ultra, Pro, and Plus subscribers on the web, with mobile and free-tier
+  access to follow.
+citations:
+- title: Google introduces Notebooks in Gemini, a project management tool synced with
+    NotebookLM — Google Blog
+  url: https://blog.google/innovation-and-ai/products/gemini-app/notebooks-gemini-notebooklm/
+- title: Google Integrates NotebookLM Into Gemini App For All Users — Dataconomy
+  url: https://dataconomy.com/2026/04/10/google-integrates-notebooklm-into-gemini-app-for-all-users/
+- title: Gemini app rolling out 'notebooks' to organize chats & files, integrates
+    with NotebookLM — 9to5Google
+  url: https://9to5google.com/2026/04/08/gemini-app-notebooks/

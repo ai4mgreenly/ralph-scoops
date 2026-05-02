@@ -1,0 +1,18 @@
+---
+title: RecursiveMAS Cuts Multi-Agent Token Usage by Up to 75% via Latent-Space Recursion
+collected_at: '2026-04-30T06:08:00Z'
+slug: recursivemas-cuts-multi-agent-token-usage-by-up-to-75-via-la
+index: 2
+article: A team of researchers published [RecursiveMAS](https://arxiv.org/abs/2604.25917),
+  a framework that replaces text-based inter-agent communication with a unified latent-space
+  recursive computation. A lightweight RecursiveLink module links heterogeneous agents
+  into a collaboration loop, enabling shared internal state propagation and end-to-end
+  gradient-based co-optimization across recursion rounds. Evaluated on 9 benchmarks
+  spanning mathematics, science, medicine, search, and code generation, RecursiveMAS
+  achieves an average 8.3% accuracy gain over strong baselines, 1.2–2.4× inference
+  speedup, and a 34.6–75.6% reduction in token usage—suggesting that structured latent-space
+  communication is a more efficient substrate for multi-agent collaboration than serialized
+  language exchange.
+citations:
+- title: 'RecursiveMAS: Recursive Multi-Agent Systems (arXiv 2604.25917)'
+  url: https://arxiv.org/abs/2604.25917

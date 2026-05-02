@@ -1,0 +1,21 @@
+---
+title: StepFun's Step-Audio-R1.5 Addresses the "Verifiable Reward Trap" in Audio AI
+collected_at: '2026-04-30T06:08:00Z'
+slug: stepfun-s-step-audio-r1-5-addresses-the-verifiable-reward-tr
+index: 1
+article: 'StepFun released the [Step-Audio-R1.5 technical report](https://arxiv.org/abs/2604.25719),
+  a 32B-parameter audio reasoning model that identifies what the authors call the
+  "verifiable reward trap": training purely on verifiable rewards (RLVR) produces
+  models that score well on benchmarks but sound hollow and unnatural in real conversation.
+  The paper instead uses a rubric-based RLHF reward model jointly optimizing for factual
+  correctness and conversational quality—including prosodic naturalness, emotional
+  continuity, and multi-turn coherence. Despite its size, Step-Audio-R1.5 ranks second
+  overall against Gemini 3 Pro (77.97 vs. 79.67 aggregate score) while substantially
+  improving real-world dialogue usability. StepFun also open-sourced three in-house
+  benchmarks—step_caption, step_spqa, and step_dialogue_understanding—alongside the
+  report.'
+citations:
+- title: Step-Audio-R1.5 Technical Report (arXiv 2604.25719)
+  url: https://arxiv.org/abs/2604.25719
+- title: StepFun Step-Audio-R1 GitHub
+  url: https://github.com/stepfun-ai/Step-Audio-R1

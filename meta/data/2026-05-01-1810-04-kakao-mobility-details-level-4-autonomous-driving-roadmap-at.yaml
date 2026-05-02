@@ -1,0 +1,23 @@
+---
+title: Kakao Mobility Details Level 4 Autonomous Driving Roadmap at World IT Show
+  Seoul
+collected_at: '2026-05-01T18:10:00Z'
+slug: kakao-mobility-details-level-4-autonomous-driving-roadmap-at
+index: 4
+article: At the 2026 World IT Show in Seoul on April 28, Kakao Mobility VP Kim Jin-kyu
+  laid out the company's in-house Level 4 autonomous driving strategy built on ML
+  perception/control models, redundant vehicle hardware, and vision-language anomaly
+  detection. The company's Gangnam late-night robotaxi completed [7,754 rides from
+  September 2024 through February 2026](https://www.artificialintelligence-news.com/news/kakao-mobility-level-4-autonomous-driving-roadmap/)
+  with zero accidents attributable to autonomous technology before transitioning from
+  free pilot to paid commercial service in April 2026; Seoul has since expanded the
+  fleet from three to seven vehicles. Kakao also announced plans to open-source large-scale
+  AV datasets, HD maps, and platform APIs as part of an ecosystem-wide initiative.
+citations:
+- title: Kakao Mobility details Level 4 autonomous driving roadmap for physical AI
+  url: https://www.artificialintelligence-news.com/news/kakao-mobility-level-4-autonomous-driving-roadmap/
+- title: Kakao Mobility launches Level 4 robotaxi, scales AI mobility platform
+  url: https://www.digitimes.com/news/a20260427PD205/kakao-robotaxi-data-commercial-2026.html
+- title: Kakao Mobility Launches Physical AI Division, Taps Waymo Veteran to Lead
+    Autonomous Driving Push
+  url: https://en.sedaily.com/technology/2026/01/25/kakao-mobility-launches-physical-ai-division-taps-waymo

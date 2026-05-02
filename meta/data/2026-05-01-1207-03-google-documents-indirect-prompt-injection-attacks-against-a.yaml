@@ -1,0 +1,20 @@
+---
+title: Google documents indirect prompt injection attacks against AI agents increasing
+  32% in the wild
+collected_at: '2026-05-01T12:07:00Z'
+slug: google-documents-indirect-prompt-injection-attacks-against-a
+index: 3
+article: Google researchers analyzed CommonCrawl data and published findings showing
+  a [32% relative increase in malicious prompt injection attempts on public web pages](https://security.googleblog.com/2026/04/ai-threats-in-wild-current-state-of.html)
+  between November 2025 and February 2026. The injections—hidden in white-space text
+  or metadata—target AI agents browsing the web and range from SEO manipulation to
+  data exfiltration and destructive commands designed to delete files; one payload
+  embedded fully specified PayPal transactions for agents with payment capabilities.
+  Current attacks remain low-sophistication, but Google warns that agentic AI is lowering
+  the cost of offensive operations and the threat is [actively maturing](https://www.securityweek.com/malicious-ai-prompt-injection-attacks-increasing-but-sophistication-still-low-google/).
+citations:
+- title: 'AI threats in the wild: The current state of prompt injections on the web'
+  url: https://security.googleblog.com/2026/04/ai-threats-in-wild-current-state-of.html
+- title: 'Malicious AI Prompt Injection Attacks Increasing, but Sophistication Still
+    Low: Google'
+  url: https://www.securityweek.com/malicious-ai-prompt-injection-attacks-increasing-but-sophistication-still-low-google/

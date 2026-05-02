@@ -1,0 +1,22 @@
+---
+title: Anthropic Requires Government ID and Selfies from Some Claude Users
+collected_at: '2026-04-21T12:09:00Z'
+slug: anthropic-requires-government-id-and-selfies-from-some-claud
+index: 3
+article: Anthropic has quietly rolled out identity verification for select Claude
+  users, requiring a government-issued photo ID and a live selfie processed through
+  third-party service Persona. [The Register reported](https://www.theregister.com/2026/04/16/anthropic_claude_id_verification_persona/)
+  the change went live around April 14, with triggers including certain capability
+  unlocks, routine platform integrity checks, and unspecified safety and compliance
+  measures. Anthropic states that ID images are held by Persona and not used to train
+  models; neither OpenAI nor Google imposes equivalent requirements on their consumer
+  chatbots, drawing user criticism.
+citations:
+- title: Anthropic starts checking ID for some Claude users | The Register
+  url: https://www.theregister.com/2026/04/16/anthropic_claude_id_verification_persona/
+- title: Anthropic tests user trust with ID and selfie checks for Claude | Help Net
+    Security
+  url: https://www.helpnetsecurity.com/2026/04/16/anthropic-claude-identity-verification-government-id/
+- title: You Switched to Claude Over Surveillance Fears. Now It Wants Your Passport
+    | Decrypt
+  url: https://decrypt.co/364509/claude-anthropic-government-id-kyc-privacy

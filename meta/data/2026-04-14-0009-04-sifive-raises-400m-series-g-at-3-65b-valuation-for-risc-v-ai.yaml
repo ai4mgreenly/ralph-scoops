@@ -1,0 +1,24 @@
+---
+title: SiFive raises $400M Series G at $3.65B valuation for RISC-V AI data center
+  chips
+collected_at: '2026-04-14T00:09:00Z'
+slug: sifive-raises-400m-series-g-at-3-65b-valuation-for-risc-v-ai
+index: 4
+article: RISC-V chip designer SiFive closed a [$400 million Series G round](https://www.sifive.com/press/sifive-raises-400-million-to-accelerate-high-performance-risc-v-data-center-solutions)
+  on April 9, led by Atreides Management with participation from Nvidia, Apollo Global
+  Management, Point72 Turion, and T. Rowe Price, valuing the company at $3.65 billion
+  — its first fundraise since a $175 million round at $2.33 billion in 2022. Proceeds
+  will fund high-performance RISC-V CPU and AI accelerator IP for data centers, with
+  SiFive specifically targeting agentic AI workloads and integrating with Nvidia's
+  NVLink Fusion technology. CEO Patrick Little told Reuters this is the [final private
+  round before an IPO](https://techcrunch.com/2026/04/11/nvidia-backed-sifive-hits-3-65-billion-valuation-for-open-ai-chips/),
+  though no exchange or pricing timeline has been set.
+citations:
+- title: SiFive Raises $400 Million to Accelerate High-Performance RISC-V Data Center
+    Solutions
+  url: https://www.sifive.com/press/sifive-raises-400-million-to-accelerate-high-performance-risc-v-data-center-solutions
+- title: Nvidia-backed SiFive hits $3.65B valuation for open AI chips | TechCrunch
+  url: https://techcrunch.com/2026/04/11/nvidia-backed-sifive-hits-3-65-billion-valuation-for-open-ai-chips/
+- title: RISC-V chip designer SiFive raises $400M in funding round that includes Nvidia
+    | Data Center Dynamics
+  url: https://www.datacenterdynamics.com/en/news/risc-v-chip-designer-sifive-raises-400m-in-funding-round-that-saw-participation-from-nvidia/

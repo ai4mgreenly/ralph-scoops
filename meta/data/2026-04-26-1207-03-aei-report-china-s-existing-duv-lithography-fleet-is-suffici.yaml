@@ -1,0 +1,22 @@
+---
+title: 'AEI report: China''s existing DUV lithography fleet is sufficient to sustain
+  near-frontier AI chip production in 2026'
+collected_at: '2026-04-26T12:07:00Z'
+slug: aei-report-china-s-existing-duv-lithography-fleet-is-suffici
+index: 3
+article: 'The American Enterprise Institute published a detailed analysis finding
+  that China''s fleet of several hundred deep ultraviolet immersion (DUVi) lithography
+  machines—built partly through purchases representing roughly 70% of ASML''s DUVi
+  sales in 2024, worth about $12 billion—can likely sustain Huawei''s 2026 target
+  of 1.6 million near-frontier logic dies via multi-patterning techniques, even as
+  TSMC-sourced die stockpiles run out. SMIC is simultaneously entering pilot runs
+  on a 5nm process that sidesteps EUV access entirely. The [report](https://www.aei.org/research-products/report/the-lithography-loophole-how-china-is-printing-its-way-to-chip-self-sufficiency/)
+  recommends three policy responses: capability-based export controls (targeting what
+  machines can produce rather than their declared classification), a blanket presumption
+  of denial for all lithography exports to China, and restrictions on servicing already-deployed
+  DUVi tools in Chinese facilities.'
+citations:
+- title: 'The Lithography Loophole: How China Is Printing Its Way to Chip Self-Sufficiency'
+  url: https://www.aei.org/research-products/report/the-lithography-loophole-how-china-is-printing-its-way-to-chip-self-sufficiency/
+- title: Breakthroughs or Boasts? Assessing Recent Chinese Lithography Advancements
+  url: https://www.csis.org/blogs/strategic-technologies-blog/breakthroughs-or-boasts-assessing-recent-chinese-lithography

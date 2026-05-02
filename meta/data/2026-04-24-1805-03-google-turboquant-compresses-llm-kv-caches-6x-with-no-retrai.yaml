@@ -1,0 +1,20 @@
+---
+title: Google TurboQuant compresses LLM KV caches 6x with no retraining
+collected_at: '2026-04-24T18:05:00Z'
+slug: google-turboquant-compresses-llm-kv-caches-6x-with-no-retrai
+index: 3
+article: 'Google Research published [TurboQuant](https://research.google/blog/turboquant-redefining-ai-efficiency-with-extreme-compression/)
+  on March 24 and presented it at ICLR 2026: a two-stage pipeline that quantizes transformer
+  key-value caches down to 3–4 bits per element without fine-tuning or calibration
+  data, achieving up to 6x memory reduction and 8x throughput improvement on H100
+  GPUs with negligible accuracy loss. The method applies a random orthogonal rotation
+  to each KV vector to spread energy uniformly, then uses a precomputed Lloyd-Max
+  quantization grid, making it architecture-agnostic. The [paper](https://arxiv.org/abs/2504.19874)
+  has already spawned a dozen open-source implementations and follow-on compression
+  methods benchmarked against it.'
+citations:
+- title: 'TurboQuant: Redefining AI efficiency with extreme compression (Google Research
+    Blog)'
+  url: https://research.google/blog/turboquant-redefining-ai-efficiency-with-extreme-compression/
+- title: TurboQuant paper (arXiv:2504.19874)
+  url: https://arxiv.org/abs/2504.19874

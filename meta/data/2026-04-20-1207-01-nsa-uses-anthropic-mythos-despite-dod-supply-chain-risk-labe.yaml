@@ -1,0 +1,21 @@
+---
+title: NSA uses Anthropic Mythos despite DoD supply-chain-risk label
+collected_at: '2026-04-20T12:07:00Z'
+slug: nsa-uses-anthropic-mythos-despite-dod-supply-chain-risk-labe
+index: 1
+article: 'The NSA is using [Anthropic''s Mythos model](https://www.axios.com/2026/04/19/nsa-anthropic-mythos-pentagon),
+  the company''s most capable but restricted-access system, despite the Department
+  of Defense officially classifying Anthropic as a supply chain risk and pursuing
+  active court proceedings against the firm. Axios reported that Mythos access is
+  capped at roughly 40 organizations, with the NSA using it primarily to scan environments
+  for exploitable security vulnerabilities. The contradiction is stark: the DoD argues
+  in court that relying on Anthropic threatens national security while its own intelligence
+  arm quietly uses the model Anthropic deemed too dangerous for public release due
+  to its offensive cyberattack potential.'
+citations:
+- title: 'Scoop: NSA using Anthropic''s Mythos despite Defense Department blacklist'
+  url: https://www.axios.com/2026/04/19/nsa-anthropic-mythos-pentagon
+- title: NSA spies are reportedly using Anthropic's Mythos, despite Pentagon feud
+  url: https://techcrunch.com/2026/04/20/nsa-spies-are-reportedly-using-anthropics-mythos-despite-pentagon-feud/
+- title: Anthropic's Mythos model sparks cybersecurity concerns
+  url: https://thehill.com/policy/technology/5829315-anthropic-mythos-ai-cybersecurity-risks/

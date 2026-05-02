@@ -1,0 +1,23 @@
+---
+title: Linux Kernel Formalizes Policy Allowing AI-Assisted Code, Assigns Full Liability
+  to Human Submitters
+collected_at: '2026-04-12T18:04:00Z'
+slug: linux-kernel-formalizes-policy-allowing-ai-assisted-code-ass
+index: 2
+article: The Linux kernel project merged a new [coding-assistants policy document](https://github.com/torvalds/linux/blob/master/Documentation/process/coding-assistants.rst)
+  permitting AI-assisted contributions under strict accountability rules. Developers
+  may use tools like GitHub Copilot, but AI agents are prohibited from adding `Signed-off-by`
+  tags — only humans can legally certify the Developer Certificate of Origin. [Tom's
+  Hardware](https://www.tomshardware.com/software/linux/linux-lays-down-the-law-on-ai-generated-code-yes-to-copilot-no-to-ai-slop-and-humans-take-the-fall-for-mistakes-after-months-of-fierce-debate-torvalds-and-maintainers-come-to-an-agreement)
+  reports the policy explicitly rejects "AI slop" — poorly vetted generated code —
+  and holds the human submitter fully responsible for bugs, security flaws, and license
+  compliance. The compromise ends months of debate among Torvalds and kernel maintainers
+  over how to handle AI-era contributions.
+citations:
+- title: Linux kernel coding-assistants policy (Documentation/process/coding-assistants.rst)
+  url: https://github.com/torvalds/linux/blob/master/Documentation/process/coding-assistants.rst
+- title: Linux lays down the law on AI-generated code — Tom's Hardware
+  url: https://www.tomshardware.com/software/linux/linux-lays-down-the-law-on-ai-generated-code-yes-to-copilot-no-to-ai-slop-and-humans-take-the-fall-for-mistakes-after-months-of-fierce-debate-torvalds-and-maintainers-come-to-an-agreement
+- title: The Linux kernel now allows AI-written code, but you're on the hook for it
+    — XDA Developers
+  url: https://www.xda-developers.com/linux-kernel-now-allows-ai-written-code/

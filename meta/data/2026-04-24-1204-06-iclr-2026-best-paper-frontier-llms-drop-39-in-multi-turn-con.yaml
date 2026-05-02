@@ -1,0 +1,18 @@
+---
+title: 'ICLR 2026 best paper: frontier LLMs drop 39% in multi-turn conversations'
+collected_at: '2026-04-24T12:04:00Z'
+slug: iclr-2026-best-paper-frontier-llms-drop-39-in-multi-turn-con
+index: 6
+article: ICLR 2026, running April 24-28 in Singapore with 3,462 accepted papers from
+  11,617 submissions, [awarded its best paper](https://blog.iclr.cc/2026/04/23/announcing-the-iclr-2026-outstanding-papers/)
+  to "LLMs Get Lost In Multi-Turn Conversation" — a [Microsoft Research study](https://www.microsoft.com/en-us/research/publication/llms-get-lost-in-multi-turn-conversation/)
+  showing that all tested frontier models drop an average 39% in performance across
+  six generation tasks when moving from single-turn to multi-turn exchanges, primarily
+  because models that commit to early wrong assumptions fail to recover. A second
+  outstanding paper, "Transformers are Inherently Succinct," provides a theoretical
+  account of why Transformer architectures encode concepts more compactly than RNNs.
+citations:
+- title: Announcing the ICLR 2026 Outstanding Papers
+  url: https://blog.iclr.cc/2026/04/23/announcing-the-iclr-2026-outstanding-papers/
+- title: LLMs Get Lost In Multi-Turn Conversation — Microsoft Research
+  url: https://www.microsoft.com/en-us/research/publication/llms-get-lost-in-multi-turn-conversation/

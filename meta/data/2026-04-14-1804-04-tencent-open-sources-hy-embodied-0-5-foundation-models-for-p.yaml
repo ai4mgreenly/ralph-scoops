@@ -1,0 +1,22 @@
+---
+title: Tencent open-sources HY-Embodied-0.5, foundation models for physical AI agents
+collected_at: '2026-04-14T18:04:00Z'
+slug: tencent-open-sources-hy-embodied-0-5-foundation-models-for-p
+index: 4
+article: 'Tencent Robotics X and the HY Vision Team released [HY-Embodied-0.5](https://arxiv.org/abs/2604.07430),
+  a suite of open-source foundation models built for embodied agents in real-world
+  physical environments, on April 8. The family uses a Mixture-of-Transformers architecture
+  with two variants: a 2B model for edge deployment and a 32B MoE model for complex
+  reasoning. The 2B model achieved best results in 16 of 22 benchmarks spanning perception,
+  reasoning, and planning, outperforming similarly-sized competitors such as Qwen3-VL-4B;
+  the 32B variant matches Gemini 3.0 Pro on comprehensive evaluations. Weights and
+  inference code are publicly available on [Hugging Face](https://huggingface.co/tencent/HY-Embodied-0.5)
+  and GitHub.'
+citations:
+- title: 'HY-Embodied-0.5: Embodied Foundation Models for Real-World Agents — arXiv
+    2604.07430'
+  url: https://arxiv.org/abs/2604.07430
+- title: tencent/HY-Embodied-0.5 — Hugging Face
+  url: https://huggingface.co/tencent/HY-Embodied-0.5
+- title: GitHub — Tencent-Hunyuan/HY-Embodied
+  url: https://github.com/Tencent-Hunyuan/HY-Embodied

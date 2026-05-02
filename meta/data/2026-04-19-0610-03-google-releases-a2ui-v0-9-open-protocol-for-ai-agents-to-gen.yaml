@@ -1,0 +1,24 @@
+---
+title: Google Releases A2UI v0.9, Open Protocol for AI Agents to Generate Framework-Agnostic
+  UIs
+collected_at: '2026-04-19T06:10:00Z'
+slug: google-releases-a2ui-v0-9-open-protocol-for-ai-agents-to-gen
+index: 3
+article: Google published [A2UI v0.9](https://developers.googleblog.com/a2ui-v0-9-generative-ui/),
+  an Apache 2.0 standard enabling AI agents to declare UI intent in real-time using
+  a client's existing component catalog — no new widgets or UI framework required.
+  The release ships a Python Agent SDK (`pip install a2ui-agent-sdk`), a shared web-core
+  renderer library, and official support for React, Flutter, Lit, and Angular, with
+  Go and Kotlin bindings coming later. Because A2UI is a declarative data format rather
+  than executable code, agents can only request components pre-approved by the application
+  developer, limiting injection risk. The spec has attracted early integration from
+  AG2, Vercel's json-renderer, and Oracle's Agent Spec.
+citations:
+- title: 'A2UI v0.9: The New Standard for Portable, Framework-Agnostic Generative
+    UI – Google Developers Blog'
+  url: https://developers.googleblog.com/a2ui-v0-9-generative-ui/
+- title: 'Introducing A2UI: An open project for agent-driven interfaces – Google Developers
+    Blog'
+  url: https://developers.googleblog.com/introducing-a2ui-an-open-project-for-agent-driven-interfaces/
+- title: A2UI GitHub Repository
+  url: https://github.com/google/A2UI/

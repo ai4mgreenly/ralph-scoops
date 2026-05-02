@@ -1,0 +1,18 @@
+---
+title: Google DeepMind releases Gemini Robotics-ER 1.6 with instrument-reading and
+  multi-view scene understanding
+collected_at: '2026-05-02T06:08:00Z'
+slug: google-deepmind-releases-gemini-robotics-er-1-6-with-instrum
+index: 3
+article: 'Google DeepMind launched [Gemini Robotics-ER 1.6](https://deepmind.google/blog/gemini-robotics-er-1-6/)
+  on April 14, 2026, adding three capabilities to its embodied reasoning model: instrument
+  reading (93% accuracy on gauges, digital readouts, and sight glasses, up from 23%
+  in the prior version using agentic vision with code execution), multi-view success
+  detection across overhead and wrist-mounted cameras, and enhanced spatial reasoning
+  for object counting and relational tasks. The model outperforms both Gemini Robotics-ER
+  1.5 and Gemini 3.0 Flash on spatial benchmarks, shows improved safety compliance
+  on adversarial scenarios, and is available to developers via the Gemini API and
+  Google AI Studio.'
+citations:
+- title: 'Gemini Robotics ER 1.6: Enhanced Embodied Reasoning — Google DeepMind'
+  url: https://deepmind.google/blog/gemini-robotics-er-1-6/

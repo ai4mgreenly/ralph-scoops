@@ -1,0 +1,25 @@
+---
+title: Meta Superintelligence Labs releases Muse Spark, first model from Alexandr
+  Wang's team
+collected_at: '2026-04-26T18:07:00Z'
+slug: meta-superintelligence-labs-releases-muse-spark-first-model-
+index: 1
+article: Meta released [Muse Spark](https://ai.meta.com/blog/introducing-muse-spark-msl/)
+  on April 8, the first model from Meta Superintelligence Labs under chief AI officer
+  Alexandr Wang. The natively multimodal reasoning model supports tool-use, visual
+  chain-of-thought, and multi-agent orchestration; its Contemplating mode — which
+  orchestrates parallel agent reasoning — scores 58% on Humanity's Last Exam. Meta
+  reports the model reaches capabilities comparable to Llama 4 Maverick with "over
+  an order of magnitude less compute," enabled by rebuilt training infrastructure
+  and data pipelines developed with input from more than 1,000 physicians for health
+  applications. The company plans to deploy Muse Spark across Facebook, Instagram,
+  WhatsApp, and Messenger, with a third-party developer API in development.
+citations:
+- title: 'Introducing Muse Spark: Scaling Towards Personal Superintelligence — Meta
+    AI'
+  url: https://ai.meta.com/blog/introducing-muse-spark-msl/
+- title: Meta debuts the Muse Spark model in a 'ground-up overhaul' of its AI | TechCrunch
+  url: https://techcrunch.com/2026/04/08/meta-debuts-the-muse-spark-model-in-a-ground-up-overhaul-of-its-ai/
+- title: Meta debuts new AI model, attempting to catch Google, OpenAI after spending
+    billions | CNBC
+  url: https://www.cnbc.com/2026/04/08/meta-debuts-first-major-ai-model-since-14-billion-deal-to-bring-in-alexandr-wang.html

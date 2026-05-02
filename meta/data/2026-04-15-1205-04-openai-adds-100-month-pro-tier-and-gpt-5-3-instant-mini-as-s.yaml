@@ -1,0 +1,25 @@
+---
+title: OpenAI adds $100/month Pro tier and GPT-5.3 Instant Mini as smarter fallback
+  model
+collected_at: '2026-04-15T12:05:00Z'
+slug: openai-adds-100-month-pro-tier-and-gpt-5-3-instant-mini-as-s
+index: 4
+article: OpenAI on April 9 [introduced a new $100/month ChatGPT Pro subscription](https://help.openai.com/en/articles/11909943-gpt-53-and-gpt-54-in-chatgpt)
+  sitting between the existing $20 Plus and $200 Pro tiers, offering five times the
+  Codex usage of Plus and targeting developers running extended autonomous coding
+  sessions; through May 31 subscribers receive ten times as a launch incentive. The
+  update also quietly rolled out GPT-5.3 Instant Mini as the new fallback model users
+  reach after hitting rate limits on GPT-5.3 Instant, replacing GPT-5 Instant Mini
+  with a version described as delivering more natural conversation and stronger contextual
+  awareness. Both moves come as [Codex reached three million weekly active users](https://thenextweb.com/news/openais-new-100-chatgpt-pro-plan-targets-claude-max-with-five-times-the-codex-access)—a
+  fivefold increase in three months—with OpenAI generating roughly $2 billion in monthly
+  revenue and over 50 million paid subscribers.
+citations:
+- title: GPT-5.3 and GPT-5.4 in ChatGPT — OpenAI Help Center
+  url: https://help.openai.com/en/articles/11909943-gpt-53-and-gpt-54-in-chatgpt
+- title: OpenAI's new $100 ChatGPT Pro plan targets Claude Max with five times the
+    Codex access — The Next Web
+  url: https://thenextweb.com/news/openais-new-100-chatgpt-pro-plan-targets-claude-max-with-five-times-the-codex-access
+- title: 'ChatGPT April 2026 Update: OpenAI Rolls Out GPT-5.3 Instant Mini and $100
+    Pro Plan — IBTimes Australia'
+  url: https://www.ibtimes.com.au/chatgpt-april-2026-update-openai-rolls-out-gpt-53-instant-mini-100-pro-plan-amid-growing-1866545

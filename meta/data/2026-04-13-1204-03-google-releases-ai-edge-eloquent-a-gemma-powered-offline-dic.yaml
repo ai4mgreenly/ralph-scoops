@@ -1,0 +1,22 @@
+---
+title: Google releases AI Edge Eloquent, a Gemma-powered offline dictation app for
+  iOS
+collected_at: '2026-04-13T12:04:00Z'
+slug: google-releases-ai-edge-eloquent-a-gemma-powered-offline-dic
+index: 3
+article: Google quietly published [AI Edge Eloquent](https://9to5google.com/2026/04/06/google-ai-edge-eloquent-app/)
+  on the iOS App Store on April 6 with no press release. The app runs a locally downloaded
+  Gemma ASR model entirely on-device — transcription works in airplane mode with zero
+  data transmitted — and on pause automatically strips filler words and offers rewrite
+  modes (formal, short, long, key points). An optional cloud mode routes text cleanup
+  through Gemini for higher quality. The app is free, optimized for iPhone 13 and
+  later running iOS 17+, and a page reference to Android suggests a broader rollout
+  is coming.
+citations:
+- title: Google AI Edge Eloquent is an offline voice dictation app | 9to5Google
+  url: https://9to5google.com/2026/04/06/google-ai-edge-eloquent-app/
+- title: Google Launches AI Edge Eloquent Dictation App on iOS With Offline Transcription
+    and Filler Word Removal | gHacks
+  url: https://www.ghacks.net/2026/04/08/google-launches-ai-edge-eloquent-dictation-app-on-ios-with-offline-transcription-and-filler-word-removal/
+- title: Google quietly launched an AI dictation app that works offline | TechCrunch
+  url: https://techcrunch.com/2026/04/07/google-quietly-releases-an-offline-first-ai-dictation-app-on-ios/

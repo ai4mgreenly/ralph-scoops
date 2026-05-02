@@ -1,0 +1,25 @@
+---
+title: TSMC extends process roadmap to 2029 with A12 and A13; A16 volume production
+  slips a year to 2027
+collected_at: '2026-04-26T12:07:00Z'
+slug: tsmc-extends-process-roadmap-to-2029-with-a12-and-a13-a16-vo
+index: 2
+article: 'At its 2026 North America Technology Symposium, TSMC unveiled three new
+  fabrication nodes: A13 (a 6% density shrink of A14, fully backward-compatible with
+  existing IP, targeting 2029), A12 (a full-node advance using second-generation nanosheet
+  GAA transistors for data center workloads, also 2029), and N2U (a cost-optimized
+  2nm variant offering 3–4% performance gain or 8–10% power reduction over N2P, slated
+  for 2028). Volume production of [A16](https://www.trendforce.com/news/2026/04/23/news-tsmc-unveils-latest-roadmap-a12-a13-set-for-2029-without-high-na-euv-a16-volume-production-delayed-to-2027/)—which
+  introduces Super Power Rail backside power delivery—slipped to 2027, a year behind
+  the original plan. A notable strategic divergence: neither A13 nor A12 will require
+  High-NA EUV lithography, a departure from Intel''s roadmap that could pressure ASML''s
+  revenue projections of up to €60 billion by 2030.'
+citations:
+- title: 'TSMC Latest Roadmap: A12, A13 for 2029 Without High-NA EUV; A16 Volume Production
+    Delayed to 2027'
+  url: https://www.trendforce.com/news/2026/04/23/news-tsmc-unveils-latest-roadmap-a12-a13-set-for-2029-without-high-na-euv-a16-volume-production-delayed-to-2027/
+- title: TSMC updates roadmap with three new process nodes, breaks ground on Arizona
+    packaging facility
+  url: https://www.datacenterdynamics.com/en/news/tsmc-updates-roadmap-with-three-new-process-nodes-breaks-ground-on-arizona-packaging-facility/
+- title: TSMC Debuts A13 Technology at 2026 North America Technology Symposium
+  url: https://www.businesswire.com/news/home/20260422346925/en/TSMC-Debuts-A13-Technology-at-2026-North-America-Technology-Symposium

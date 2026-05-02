@@ -1,0 +1,29 @@
+---
+title: FIDO Alliance Launches Standards Initiative for Agentic Authentication and
+  Commerce
+collected_at: '2026-05-01T00:09:00Z'
+slug: fido-alliance-launches-standards-initiative-for-agentic-auth
+index: 5
+article: 'The FIDO Alliance [announced two new working groups](https://fidoalliance.org/fido-alliance-to-develop-standards-for-trusted-ai-agent-interactions/)
+  to develop open standards for AI agents acting on behalf of users: an Agentic Authentication
+  Technical Working Group (chaired by CVS Health, Google, and OpenAI) and an Agentic
+  Payments working stream (chaired by Mastercard and Visa). Google contributed its
+  Agent Payments Protocol (AP2) and Mastercard contributed its Verifiable Intent framework
+  as seed specifications; the goal is phishing-resistant mechanisms for user-to-agent
+  delegation, agent identity verification, and verifiable transaction authorization.
+  The initiative targets an estimated $5 trillion agentic commerce market by 2030,
+  addressing the mismatch between authentication models designed for direct human
+  interaction and the delegated, autonomous actions AI agents perform.'
+citations:
+- title: FIDO Alliance to Develop Standards for Trusted AI Agent Interactions — FIDO
+    Alliance
+  url: https://fidoalliance.org/fido-alliance-to-develop-standards-for-trusted-ai-agent-interactions/
+- title: Google and Mastercard Contribute Agentic Commerce Standards to FIDO Alliance
+    — PYMNTS
+  url: https://www.pymnts.com/artificial-intelligence-2/2026/google-and-mastercard-contribute-agentic-commerce-standards-to-fido-alliance/
+- title: OpenAI joins FIDO Alliance to help AI agent authentication push — Biometric
+    Update
+  url: https://www.biometricupdate.com/202604/openai-joins-fido-alliance-to-help-ai-agent-authentication-push
+- title: FIDO Alliance wants to keep AI agents from going rogue on online payments
+    — Help Net Security
+  url: https://www.helpnetsecurity.com/2026/04/29/fido-alliance-ai-agents-authentication-payments-standards/

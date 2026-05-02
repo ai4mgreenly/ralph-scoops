@@ -1,0 +1,26 @@
+---
+title: OpenAI Rolls Out GPT-5.5-Cyber to Critical Defenders; AISI Evaluation Shows
+  71% Expert Task Completion
+collected_at: '2026-05-01T00:09:00Z'
+slug: openai-rolls-out-gpt-5-5-cyber-to-critical-defenders-aisi-ev
+index: 1
+article: OpenAI announced it is rolling out GPT-5.5-Cyber — a fine-tuned version of
+  GPT-5.5 optimized for defensive cybersecurity — to vetted critical infrastructure
+  operators through its [Trusted Access for Cyber (TAC) program](https://openai.com/index/scaling-trusted-access-for-cyber-defense/).
+  The UK AI Security Institute's [independent evaluation](https://www.aisi.gov.uk/blog/our-evaluation-of-openais-gpt-5-5-cyber-capabilities),
+  published the same day, found GPT-5.5 achieves a 71.4% pass rate on expert-level
+  cyber challenges — above Claude Mythos Preview (68.6%) and GPT-5.4 (52.4%) — and
+  completed the "Last Ones" 32-step corporate network attack simulation end-to-end
+  in 2 of 10 attempts, making it only the second model to do so. Access remains restricted
+  to vetted defenders via application at chatgpt.com/cyber, with OpenAI treating GPT-5.5's
+  cybersecurity capabilities as "High" under its Preparedness Framework, below the
+  Critical threshold for autonomous zero-day exploit development.
+citations:
+- title: Trusted access for the next era of cyber defense — OpenAI
+  url: https://openai.com/index/scaling-trusted-access-for-cyber-defense/
+- title: Our evaluation of OpenAI's GPT-5.5 cyber capabilities — AISI
+  url: https://www.aisi.gov.uk/blog/our-evaluation-of-openais-gpt-5-5-cyber-capabilities
+- title: OpenAI Expands Trusted Access Program With GPT-5.5-Cyber — Dataconomy
+  url: https://dataconomy.com/2026/04/30/openai-expands-trusted-access-program-with-gpt-5-5-cyber/
+- title: GPT-5.5 System Card — OpenAI Deployment Safety Hub
+  url: https://deploymentsafety.openai.com/gpt-5-5/cybersecurity

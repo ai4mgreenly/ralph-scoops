@@ -1,0 +1,25 @@
+---
+title: Harvard study in Science finds OpenAI o1 outperforms ER physicians at triage
+  diagnosis
+collected_at: '2026-05-02T18:10:00Z'
+slug: harvard-study-in-science-finds-openai-o1-outperforms-er-phys
+index: 1
+article: Researchers at Harvard Medical School and Beth Israel Deaconess Medical Center
+  [published](https://www.eurekalert.org/news-releases/1126008) a study in [*Science*](https://www.science.org/doi/10.1126/science.adz4433)
+  (April 30, 2026) finding that OpenAI's o1-preview model outperformed attending physicians
+  on clinical reasoning tasks across ER triage and case management. At the initial
+  decision point with limited information, o1 achieved 67.1% diagnostic accuracy on
+  76 real emergency cases versus 55.3% and 50.0% for two expert physicians; with fuller
+  case information, o1 reached 82% versus 70–79% for doctors. The study relied on
+  text-only inputs — no imaging, audio, or nonverbal cues — which the authors say
+  precludes autonomous deployment but warrants formal clinical evaluation of AI as
+  a diagnostic aid.
+citations:
+- title: Performance of a large language model on the reasoning tasks of a physician
+    (Science)
+  url: https://www.science.org/doi/10.1126/science.adz4433
+- title: Landmark test of clinical reasoning finds AI outperformed physicians (EurekAlert)
+  url: https://www.eurekalert.org/news-releases/1126008
+- title: In real-world test, an AI model did better than doctors at diagnosing patients
+    (NPR)
+  url: https://www.npr.org/2026/04/30/nx-s1-5804474/ai-doctors-openai-patient-care-diagnosis

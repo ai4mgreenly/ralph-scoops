@@ -1,0 +1,23 @@
+---
+title: Anthropic CEO Meets White House Chief of Staff in Bid to End Pentagon Blacklisting
+collected_at: '2026-04-17T06:05:00Z'
+slug: anthropic-ceo-meets-white-house-chief-of-staff-in-bid-to-end
+index: 5
+article: Dario Amodei met with White House chief of staff Susie Wiles on Friday in
+  the first direct talks aimed at resolving Anthropic's legal battle with the Department
+  of Defense, [according to Axios](https://www.axios.com/2026/04/17/anthropic-trump-administration-mythos).
+  The Pentagon designated Anthropic a national security supply chain risk in early
+  March after the company refused to allow Claude to be used for fully autonomous
+  weapons and mass surveillance; Anthropic sued, and an appeals court on April 8 declined
+  to pause the blacklisting while litigation proceeds, [per CNBC](https://www.cnbc.com/2026/04/08/anthropic-pentagon-court-ruling-supply-chain-risk.html).
+  A settlement would reinstate Anthropic as an eligible defense contractor and could
+  set a precedent for how the administration handles AI safety restrictions industry-wide.
+citations:
+- title: 'Scoop: Anthropic to have peace talks at White House — Axios'
+  url: https://www.axios.com/2026/04/17/anthropic-trump-administration-mythos
+- title: Anthropic loses appeals court bid to temporarily block Pentagon blacklisting
+    — CNBC
+  url: https://www.cnbc.com/2026/04/08/anthropic-pentagon-court-ruling-supply-chain-risk.html
+- title: Anthropic sues the Pentagon after being labeled a threat to national security
+    | Fortune
+  url: https://fortune.com/2026/03/09/anthropic-sues-pentagon-ai-supply-chain-risk-trump-adminstration/

@@ -1,0 +1,18 @@
+#!/usr/bin/env bash
+# Wipes the project back to its pre-run state, preserving only `meta/`
+# (the iteration-loop harness) and `.git/`. Everything else at the repo
+# root — the app ralph is building — is removed.
+set -euo pipefail
+
+repo_root="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
+cd "$repo_root"
+
+shopt -s nullglob dotglob
+
+for entry in * .[!.]* ..?*; do
+  [[ -e "$entry" || -L "$entry" ]] || continue
+  case "$entry" in
+    .git|meta) continue ;;
+    *) rm -rf -- "$entry" ;;
+  esac
+done

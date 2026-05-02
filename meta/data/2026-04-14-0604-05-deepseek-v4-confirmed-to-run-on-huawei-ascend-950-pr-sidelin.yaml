@@ -1,0 +1,21 @@
+---
+title: DeepSeek V4 Confirmed to Run on Huawei Ascend 950 PR, Sidelining CUDA
+collected_at: '2026-04-14T06:04:00Z'
+slug: deepseek-v4-confirmed-to-run-on-huawei-ascend-950-pr-sidelin
+index: 5
+article: DeepSeek's upcoming V4 model — a 1-trillion-parameter MoE system targeting
+  late April 2026 — will run on Huawei's Ascend 950 PR, which delivers 1 PFLOPS (FP8)
+  compute and 2 TB/s interconnect bandwidth using SMIC's N+3 process, [according to
+  TrendForce](https://www.trendforce.com/news/2026/04/07/news-decoding-deepseek-v4-how-huaweis-ascend-950-pr-is-powering-chinas-push-to-break-cuda-dependence/).
+  DeepSeek withheld early optimization access from AMD and NVIDIA while working with
+  Huawei and Cambricon, and Alibaba, ByteDance, and Tencent have placed large Ascend
+  orders in anticipation of the release. If V4's software stack stabilizes on Ascend
+  hardware, China's frontier AI development pipeline could become effectively independent
+  of NVIDIA CUDA within one to two years.
+citations:
+- title: 'Decoding DeepSeek V4: How Huawei''s Ascend 950 PR Is Powering China''s Push
+    to Break CUDA Dependence — TrendForce'
+  url: https://www.trendforce.com/news/2026/04/07/news-decoding-deepseek-v4-how-huaweis-ascend-950-pr-is-powering-chinas-push-to-break-cuda-dependence/
+- title: DeepSeek V4 points to growing use of Huawei chips in AI models — TechWire
+    Asia
+  url: https://techwireasia.com/2026/04/deepseek-v4-points-to-growing-use-of-huawei-chips-in-ai-models/

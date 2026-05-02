@@ -1,0 +1,23 @@
+---
+title: Google DeepMind releases Gemini Robotics-ER 1.6 with instrument reading; Boston
+  Dynamics integrates into Spot
+collected_at: '2026-04-15T06:05:00Z'
+slug: google-deepmind-releases-gemini-robotics-er-1-6-with-instrum
+index: 1
+article: Google DeepMind released [Gemini Robotics-ER 1.6](https://deepmind.google/blog/gemini-robotics-er-1-6/)
+  on April 14, upgrading its embodied reasoning model with improved spatial understanding,
+  multi-view success detection, and a new instrument reading capability that reaches
+  93% accuracy (versus 23% for ER 1.5). Boston Dynamics integrated the model into
+  Spot's Orbit software via its AIVI and AIVI-Learning systems, enabling the robot
+  to autonomously read pressure gauges, thermometers, and sight glasses during industrial
+  inspections. The model is available to developers through the Gemini API and Google
+  AI Studio.
+citations:
+- title: 'Gemini Robotics-ER 1.6: Powering real-world robotics tasks through enhanced
+    embodied reasoning — Google DeepMind'
+  url: https://deepmind.google/blog/gemini-robotics-er-1-6/
+- title: Boston Dynamics integrates Google DeepMind's Gemini Robotics model into Spot
+    inspection platform — Robotics & Automation News
+  url: https://roboticsandautomationnews.com/2026/04/15/boston-dynamics-integrates-google-deepminds-gemini-robotics-model-into-spot-inspection-platform/100585/
+- title: Gemini Robotics-ER 1.6 model page — Google DeepMind
+  url: https://deepmind.google/models/gemini-robotics/gemini-robotics-er/

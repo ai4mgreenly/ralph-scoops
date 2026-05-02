@@ -1,0 +1,17 @@
+---
+title: Google releases Gemini 3.1 Flash TTS with natural-language audio tags and SynthID
+  watermarking
+collected_at: '2026-05-02T06:08:00Z'
+slug: google-releases-gemini-3-1-flash-tts-with-natural-language-a
+index: 4
+article: Google launched [Gemini 3.1 Flash TTS](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-1-flash-tts/)
+  on April 15, 2026, a text-to-speech model supporting 70+ languages, native multi-speaker
+  dialogue, and over 200 audio tags that can be embedded directly in input text to
+  control vocal style, pace, and delivery with natural-language instructions. The
+  model achieves an Elo score of 1,211 on the Artificial Analysis TTS leaderboard
+  and all generated audio is watermarked with SynthID for AI-content identification.
+  It is available in developer preview via the Gemini API and Google AI Studio, on
+  Vertex AI for enterprises, and through Google Vids for Workspace users.
+citations:
+- title: 'Gemini 3.1 Flash TTS: New text-to-speech AI model — Google'
+  url: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-1-flash-tts/

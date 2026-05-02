@@ -1,0 +1,24 @@
+---
+title: OpenAI launches GPT-Rosalind, a specialized AI model for life sciences research
+collected_at: '2026-04-17T18:03:00Z'
+slug: openai-launches-gpt-rosalind-a-specialized-ai-model-for-life
+index: 1
+article: OpenAI announced [GPT-Rosalind](https://openai.com/index/introducing-gpt-rosalind/),
+  its first domain-specialized model targeting drug discovery, genomics, and translational
+  medicine, named after crystallographer Rosalind Franklin. The model supports evidence
+  synthesis, hypothesis generation, and experimental planning across highly specialized
+  biology subfields, and includes a free Life Sciences plugin for Codex that connects
+  to over 50 scientific data sources. Access is limited to vetted US-based enterprise
+  customers—including Amgen, Moderna, the Allen Institute, and Thermo Fisher Scientific—due
+  to biosecurity concerns about misuse for pathogen enhancement. OpenAI is launching
+  through a [trusted access program](https://www.axios.com/2026/04/16/openai-models-life-sciences-drugs)
+  and barring non-US entities from applying.
+citations:
+- title: Introducing GPT-Rosalind for life sciences research
+  url: https://openai.com/index/introducing-gpt-rosalind/
+- title: OpenAI launches new AI model for life sciences research — Axios
+  url: https://www.axios.com/2026/04/16/openai-models-life-sciences-drugs
+- title: OpenAI starts offering a biology-tuned LLM — Ars Technica
+  url: https://arstechnica.com/science/2026/04/openai-starts-offering-a-biology-tuned-llm/
+- title: 'OpenAI Launches GPT-Rosalind: Its First Life Sciences AI Model — MarkTechPost'
+  url: https://www.marktechpost.com/2026/04/16/openai-launches-gpt-rosalind-life-sciences-ai/

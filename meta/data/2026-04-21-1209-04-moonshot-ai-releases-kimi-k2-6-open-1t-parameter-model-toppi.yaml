@@ -1,0 +1,21 @@
+---
+title: Moonshot AI Releases Kimi K2.6, Open 1T-Parameter Model Topping SWE-Bench Pro
+collected_at: '2026-04-21T12:09:00Z'
+slug: moonshot-ai-releases-kimi-k2-6-open-1t-parameter-model-toppi
+index: 4
+article: Moonshot AI released Kimi K2.6, a 1-trillion-parameter open-source MoE model
+  that activates only 8 of 384 expert networks per token for inference efficiency.
+  [SiliconAngle reports](https://siliconangle.com/2026/04/20/moonshot-ai-releases-kimi-k2-6-model-1t-parameters-attention-optimizations/)
+  it tops GPT-5.4 and Claude Opus 4.6 on HLE-Full, a 2,500-question doctorate-level
+  benchmark. The model ships with a 400M-parameter vision encoder, support for up
+  to 300 parallel sub-agents for long-running coding workflows, and weights published
+  on Hugging Face under a Modified MIT License.
+citations:
+- title: Moonshot AI releases Kimi-K2.6 model with 1T parameters, attention optimizations
+    | SiliconAngle
+  url: https://siliconangle.com/2026/04/20/moonshot-ai-releases-kimi-k2-6-model-1t-parameters-attention-optimizations/
+- title: Moonshot AI Releases Kimi K2.6 with Long-Horizon Coding, Agent Swarm Scaling
+    to 300 Sub-Agents | MarkTechPost
+  url: https://www.marktechpost.com/2026/04/20/moonshot-ai-releases-kimi-k2-6-with-long-horizon-coding-agent-swarm-scaling-to-300-sub-agents-and-4000-coordinated-steps/
+- title: 'Kimi K2.6 Officially Released: The Agentic Coding Era Enters Production'
+  url: https://kimi-k2.org/blog/24-kimi-k2-6-release

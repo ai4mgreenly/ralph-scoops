@@ -1,0 +1,17 @@
+---
+title: Anthropic launches Claude Design for AI-generated visual prototypes and slides
+collected_at: '2026-04-17T12:03:00Z'
+slug: anthropic-launches-claude-design-for-ai-generated-visual-pro
+index: 1
+article: Anthropic launched [Claude Design](https://www.anthropic.com/news/claude-design-anthropic-labs),
+  a new tool that lets users generate and iterate on visual designs—prototypes, slides,
+  one-pagers—from text descriptions, uploaded documents, or website captures. Powered
+  by Claude Opus 4.7, it reads team codebases and design files to apply brand standards
+  automatically and exports to Canva, PDF, PPTX, or hands off to Claude Code for development.
+  Available now in research preview to Pro, Max, Team, and Enterprise subscribers
+  within existing plan limits.
+citations:
+- title: Claude Design — Anthropic Labs
+  url: https://www.anthropic.com/news/claude-design-anthropic-labs
+- title: Anthropic launches Claude Design, a new product for creating quick visuals
+  url: https://techcrunch.com/2026/04/17/anthropic-launches-claude-design-a-new-product-for-creating-quick-visuals/

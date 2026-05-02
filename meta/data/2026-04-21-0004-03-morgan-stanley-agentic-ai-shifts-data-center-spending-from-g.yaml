@@ -1,0 +1,23 @@
+---
+title: 'Morgan Stanley: agentic AI shifts data-center spending from GPUs to CPUs and
+  memory'
+collected_at: '2026-04-21T00:04:00Z'
+slug: morgan-stanley-agentic-ai-shifts-data-center-spending-from-g
+index: 3
+article: A Morgan Stanley report published April 20 argues that as AI transitions
+  from generation to autonomous action, the compute bottleneck is moving from GPUs
+  toward CPUs and memory, with agentic systems requiring CPUs as coordination layers
+  for multi-step tasks. The firm projects agentic AI could add [$32.5–60 billion to
+  the data-center CPU market by 2030](https://www.investing.com/news/stock-market-news/morgan-stanley-sees-agentic-ai-widening-chip-spending-beyond-graphics-processors-to-cpus-4622533),
+  a market already exceeding $100 billion annually. Identified beneficiaries span
+  processors (Nvidia, AMD, Intel, Arm), memory (Micron, Samsung, SK Hynix), and manufacturing
+  infrastructure (TSMC, ASML). The analysis suggests AI infrastructure investment
+  opportunities will broaden significantly beyond the GPU-dominant narrative, [per
+  Yahoo Finance coverage](https://finance.yahoo.com/sectors/technology/articles/morgan-stanley-sees-agentic-ai-081758905.html).
+citations:
+- title: Morgan Stanley sees agentic AI widening chip spending beyond graphics processors
+    to CPUs | Investing.com
+  url: https://www.investing.com/news/stock-market-news/morgan-stanley-sees-agentic-ai-widening-chip-spending-beyond-graphics-processors-to-cpus-4622533
+- title: Morgan Stanley sees agentic AI widening chip spending beyond graphics processors
+    to CPUs | Yahoo Finance
+  url: https://finance.yahoo.com/sectors/technology/articles/morgan-stanley-sees-agentic-ai-081758905.html

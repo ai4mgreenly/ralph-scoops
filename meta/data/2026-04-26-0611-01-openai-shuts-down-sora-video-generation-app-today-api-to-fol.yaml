@@ -1,0 +1,21 @@
+---
+title: OpenAI shuts down Sora video generation app today; API to follow September
+  24
+collected_at: '2026-04-26T06:11:00Z'
+slug: openai-shuts-down-sora-video-generation-app-today-api-to-fol
+index: 1
+article: OpenAI's text-to-video product Sora reached end of life as a consumer product
+  on April 26, 2026, with the web and app experience shutting down today and the [API
+  following on September 24](https://the-decoder.com/openai-sets-two-stage-sora-shutdown-with-app-closing-april-2026-and-api-following-in-september/).
+  The closure reflects a strategic pivot toward enterprise products and coding tools
+  — Sora's compute-intensive video generation cost an estimated $1M per day to operate,
+  and OpenAI is channeling that capacity toward Codex and a planned unified desktop
+  superapp integrating ChatGPT. Users are urged to export content via sora.chatgpt.com
+  before the final API shutdown; Sora will continue as an internal research initiative
+  on world models.
+citations:
+- title: OpenAI sets two-stage Sora shutdown with app closing April 2026 and API following
+    in September
+  url: https://the-decoder.com/openai-sets-two-stage-sora-shutdown-with-app-closing-april-2026-and-api-following-in-september/
+- title: 'Sora AI Shuts Down: Why and What This Means for Tech'
+  url: https://www.liubknews.com/post/sora-ai-shuts-down-why-and-what-this-means-for-tech

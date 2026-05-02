@@ -1,0 +1,28 @@
+---
+title: Humanoid robots enter live production at Siemens and BMW factories during Hannover
+  Messe 2026
+collected_at: '2026-04-21T18:07:00Z'
+slug: humanoid-robots-enter-live-production-at-siemens-and-bmw-fac
+index: 2
+article: 'At Hannover Messe 2026 (April 20–24), [NVIDIA and partners announced](https://blogs.nvidia.com/blog/ai-manufacturing-hannover-messe/)
+  the first confirmed humanoid robot deployments inside operating German factories:
+  Humanoid''s HMND 01 (on NVIDIA Jetson Thor) has completed autonomous logistics runs
+  at Siemens'' Erlangen electronics plant, and Hexagon Robotics'' AEON is performing
+  assembly at BMW''s Leipzig facility. Invisible AI launched a Vision Execution System
+  — already running in Toyota plants — that uses agents to capture and analyze every
+  production cycle in real time. Deutsche Telekom''s Industrial AI Cloud, billed as
+  one of Europe''s largest AI factories, is providing the sovereign infrastructure
+  backbone for the deployments, with Cadence, Dassault Systèmes, and Siemens integrating
+  NVIDIA Omniverse and CUDA-X across their engineering platforms.'
+citations:
+- title: NVIDIA and Partners Showcase the Future of AI-Driven Manufacturing at Hannover
+    Messe 2026 | NVIDIA Blog
+  url: https://blogs.nvidia.com/blog/ai-manufacturing-hannover-messe/
+- title: NVIDIA at Hannover Messe 2026 | April 20–24
+  url: https://www.nvidia.com/en-us/events/hannover-messe/
+- title: Nvidia and partners showcase AI-driven manufacturing systems at Hannover
+    Messe 2026 | Robotics & Automation News
+  url: https://roboticsandautomationnews.com/2026/04/20/nvidia-and-partners-showcase-ai-driven-manufacturing-systems-at-hannover-messe-2026/100766/
+- title: NVIDIA Deploys Humanoid Robots in German Factories as Industrial AI Goes
+    Live | Blockchain News
+  url: https://blockchain.news/news/nvidia-humanoid-robots-german-factories-hannover-messe-2026

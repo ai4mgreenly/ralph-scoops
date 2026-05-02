@@ -1,0 +1,23 @@
+---
+title: Microsoft releases MAI-Transcribe-1, MAI-Voice-1, and MAI-Image-2 via Foundry
+collected_at: '2026-04-12T06:05:00Z'
+slug: microsoft-releases-mai-transcribe-1-mai-voice-1-and-mai-imag
+index: 1
+article: 'Microsoft AI on April 2 released three in-house foundational models: [MAI-Transcribe-1](https://microsoft.ai/news/today-were-announcing-3-new-world-class-mai-models-available-in-foundry/)
+  (speech-to-text across 25 languages, 2.5× faster than Azure Fast at $0.36/hour),
+  MAI-Voice-1 (text-to-speech with custom voice cloning from 10-second samples, 60
+  seconds of audio generated in under one second, at $22/1M characters), and MAI-Image-2
+  (text-to-image ranked #3 on Arena.ai, at least 2× faster generation than prior MAI
+  versions). All three models are in public preview on [Microsoft Foundry](https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/introducing-mai-transcribe-1-mai-voice-1-and-mai-image-2-in-microsoft-foundry/4507787)
+  and already power Copilot, Bing, PowerPoint, and Azure Speech — the first significant
+  in-house multimodal stack from a team Microsoft assembled largely independently
+  of its OpenAI partnership.'
+citations:
+- title: Today we're announcing 3 new world class MAI models, available in Foundry
+    — Microsoft AI
+  url: https://microsoft.ai/news/today-were-announcing-3-new-world-class-mai-models-available-in-foundry/
+- title: Introducing MAI-Transcribe-1, MAI-Voice-1, and MAI-Image-2 in Microsoft Foundry
+    — Microsoft Tech Community
+  url: https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/introducing-mai-transcribe-1-mai-voice-1-and-mai-image-2-in-microsoft-foundry/4507787
+- title: Microsoft takes on AI rivals with three new foundational models — TechCrunch
+  url: https://techcrunch.com/2026/04/02/microsoft-takes-on-ai-rivals-with-three-new-foundational-models/

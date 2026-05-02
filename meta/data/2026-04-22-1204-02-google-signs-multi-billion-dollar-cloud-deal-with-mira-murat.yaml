@@ -1,0 +1,21 @@
+---
+title: Google Signs Multi-Billion-Dollar Cloud Deal with Mira Murati's Thinking Machines
+  Lab
+collected_at: '2026-04-22T12:04:00Z'
+slug: google-signs-multi-billion-dollar-cloud-deal-with-mira-murat
+index: 2
+article: Google Cloud has signed a single-digit-billion-dollar infrastructure deal
+  with Thinking Machines Lab, the AI startup founded by former OpenAI CTO Mira Murati,
+  [TechCrunch reports exclusively](https://techcrunch.com/2026/04/22/exclusive-google-deepens-thinking-machines-lab-ties-with-new-multi-billion-dollar-deal/).
+  The non-exclusive agreement gives Thinking Machines among the first access to Google's
+  GB300-powered systems and covers compute for training and deployment, specifically
+  to support the reinforcement learning workloads underlying Tinker, the startup's
+  flagship product for automating custom frontier model creation. Thinking Machines
+  was valued near $50 billion in its most recent funding round and had previously
+  received a significant investment from Nvidia.
+citations:
+- title: 'Exclusive: Google deepens Thinking Machines Lab ties with new multi-billion-dollar
+    deal'
+  url: https://techcrunch.com/2026/04/22/exclusive-google-deepens-thinking-machines-lab-ties-with-new-multi-billion-dollar-deal/
+- title: Ex-OpenAI exec Mira Murati's Thinking Machines Lab nears $50B valuation
+  url: https://techfundingnews.com/ex-openai-exec-mira-muratis-thinking-machines-lab-nears-50b-valuation/

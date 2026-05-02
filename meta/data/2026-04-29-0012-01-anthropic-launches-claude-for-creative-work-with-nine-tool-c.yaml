@@ -1,0 +1,24 @@
+---
+title: Anthropic Launches Claude for Creative Work with Nine Tool Connectors
+collected_at: '2026-04-29T00:12:00Z'
+slug: anthropic-launches-claude-for-creative-work-with-nine-tool-c
+index: 1
+article: 'Anthropic released a ["Claude for Creative Work"](https://www.anthropic.com/news/claude-for-creative-work)
+  initiative on April 28, shipping nine MCP-based connectors that let Claude operate
+  directly inside professional software: Adobe (50+ Creative Cloud apps including
+  Photoshop and Premiere), Blender, Autodesk Fusion, Ableton, SketchUp, Affinity by
+  Canva, Resolume Arena and Wire, and Splice. Each connector exposes the application''s
+  native API to Claude—scripting Blender scenes via natural language, controlling
+  Resolume Arena in real time for live AV performance, or searching Splice''s royalty-free
+  sample catalog without leaving Claude. Anthropic also joined the [Blender Development
+  Fund](https://9to5mac.com/2026/04/28/anthropic-releases-9-new-claude-connectors-for-creative-tools-including-blender-and-adobe/)
+  as a patron and is partnering with RISD and Goldsmiths on creative computation curricula.'
+citations:
+- title: Claude for Creative Work — Anthropic
+  url: https://www.anthropic.com/news/claude-for-creative-work
+- title: 'Adobe for creativity: a new way to create with Adobe, now in Claude — Adobe
+    Blog'
+  url: https://blog.adobe.com/en/publish/2026/04/28/adobe-for-creativity-connector
+- title: Anthropic releases 9 Claude connectors for creative tools, including Blender
+    and Adobe — 9to5Mac
+  url: https://9to5mac.com/2026/04/28/anthropic-releases-9-new-claude-connectors-for-creative-tools-including-blender-and-adobe/

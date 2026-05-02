@@ -1,0 +1,19 @@
+---
+title: Google Previews Three New AI Security Agents at Cloud Next 2026
+collected_at: '2026-04-22T18:05:00Z'
+slug: google-previews-three-new-ai-security-agents-at-cloud-next-2
+index: 4
+article: 'Google [announced three new security agents in preview](https://www.theregister.com/2026/04/22/google_unleashes_even_more_ai)
+  at Cloud Next 2026: a Threat Hunting Agent that continuously searches for novel
+  attack patterns using Threat Intelligence and Mandiant tradecraft; a Detection Engineering
+  Agent that identifies coverage gaps and writes new detection rules; and a Third-Party
+  Context Agent that enriches alerts with external data. The existing Triage and Investigation
+  Agent moved to general availability after processing over five million alerts in
+  12 months, compressing a typical 30-minute manual analysis to 60 seconds. All four
+  agents are managed through the Gemini Enterprise Agent Platform, with policy enforcement
+  flowing through a new Agent Gateway layer.'
+citations:
+- title: Google unleashes even more AI security agents
+  url: https://www.theregister.com/2026/04/22/google_unleashes_even_more_ai
+- title: Introducing Gemini Enterprise Agent Platform
+  url: https://cloud.google.com/blog/products/ai-machine-learning/introducing-gemini-enterprise-agent-platform

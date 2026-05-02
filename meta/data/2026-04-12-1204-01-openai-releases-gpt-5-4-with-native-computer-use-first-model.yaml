@@ -1,0 +1,20 @@
+---
+title: OpenAI releases GPT-5.4 with native computer use, first model to surpass human
+  OSWorld baseline
+collected_at: '2026-04-12T12:04:00Z'
+slug: openai-releases-gpt-5-4-with-native-computer-use-first-model
+index: 1
+article: OpenAI shipped [GPT-5.4](https://openai.com/index/introducing-gpt-5-4/) on
+  March 5, 2026, making it the first general-purpose model with built-in computer-use
+  capabilities — reading screens and controlling mouse and keyboard without a wrapper
+  layer. It scored 75% on OSWorld, crossing the human expert baseline of 72.4% that
+  no prior model had reached. The release also carries a 1M-token context window,
+  33% fewer factual errors versus GPT-5.3, and a 47% gain in token efficiency; mini
+  and nano variants followed on March 17.
+citations:
+- title: Introducing GPT-5.4 — OpenAI
+  url: https://openai.com/index/introducing-gpt-5-4/
+- title: GPT-5.3 and GPT-5.4 in ChatGPT — OpenAI Help Center
+  url: https://help.openai.com/en/articles/11909943-gpt-53-and-gpt-54-in-chatgpt
+- title: Introducing GPT-5.4 mini and nano — OpenAI
+  url: https://openai.com/index/introducing-gpt-5-4-mini-and-nano/

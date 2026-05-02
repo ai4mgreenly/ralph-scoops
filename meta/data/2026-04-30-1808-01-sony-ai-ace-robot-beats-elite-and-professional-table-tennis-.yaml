@@ -1,0 +1,23 @@
+---
+title: Sony AI Ace Robot Beats Elite and Professional Table Tennis Players, Published
+  in Nature
+collected_at: '2026-04-30T18:08:00Z'
+slug: sony-ai-ace-robot-beats-elite-and-professional-table-tennis-
+index: 1
+article: Sony AI's autonomous robot Ace, described in a [Nature cover paper](https://www.nature.com/articles/s41586-026-10338-5)
+  published April 23, 2026, defeated three of five elite players in head-to-head matches
+  under official ITTF regulations—the first autonomous system to achieve competitive
+  parity with elite human athletes in an unmodified, real-world physical sport. The
+  system pairs nine high-speed cameras with event-based vision sensors that track
+  ball spin up to 450 rad/s, and uses model-free reinforcement learning rather than
+  hand-coded motion models. In subsequent matches through March 2026, Ace also defeated
+  multiple professional players across separate competitive events, demonstrating
+  continued improvement after the original manuscript was submitted.
+citations:
+- title: Sony AI Announces Breakthrough Research in Real-World Artificial Intelligence
+    and Robotics — Sony AI
+  url: https://ai.sony/news/sony-ai-announces-breakthrough-research-in-real-world-artificial-intelligence-and-robotics
+- title: Outplaying elite table tennis players with an autonomous robot — Nature
+  url: https://www.nature.com/articles/s41586-026-10338-5
+- title: Project Ace — Sony AI
+  url: https://ace.ai.sony/

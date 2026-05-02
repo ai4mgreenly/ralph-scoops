@@ -1,0 +1,21 @@
+---
+title: Google unveils Virgo Network, a megascale AI data center fabric connecting
+  134,000 TPUs
+collected_at: '2026-04-23T00:05:00Z'
+slug: google-unveils-virgo-network-a-megascale-ai-data-center-fabr
+index: 3
+article: At Google Cloud Next on April 22, Google announced [Virgo Network](https://cloud.google.com/blog/products/networking/introducing-virgo-megascale-data-center-fabric),
+  a new data center fabric built on a flat two-layer non-blocking topology that can
+  link 134,000 TPU 8t chips within a single data center and over one million TPUs
+  across sites into a unified training cluster. It delivers 47 petabits per second
+  of bisectional bandwidth—four times the bandwidth per accelerator and 40% lower
+  latency than the prior generation—and also supports up to 80,000 NVIDIA Vera Rubin
+  GPUs per site. Google frames the design as a campus-as-a-computer architecture that
+  turns geographically distributed infrastructure into one seamless supercomputer.
+citations:
+- title: Introducing Virgo Network megascale data center fabric
+  url: https://cloud.google.com/blog/products/networking/introducing-virgo-megascale-data-center-fabric
+- title: AI infrastructure at Next 26
+  url: https://cloud.google.com/blog/products/compute/ai-infrastructure-at-next26
+- title: Google announces innovations in mega-scale networking for the agentic era
+  url: https://siliconangle.com/2026/04/22/google-rolls-innovations-mega-scale-networking-agentic-era/

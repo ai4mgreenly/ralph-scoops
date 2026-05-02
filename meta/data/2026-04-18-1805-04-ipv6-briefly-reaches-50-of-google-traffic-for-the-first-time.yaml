@@ -1,0 +1,20 @@
+---
+title: IPv6 Briefly Reaches 50% of Google Traffic for the First Time
+collected_at: '2026-04-18T18:05:00Z'
+slug: ipv6-briefly-reaches-50-of-google-traffic-for-the-first-time
+index: 4
+article: 'On March 28, 2026, IPv6 accounted for 50.1% of traffic detected across Google
+  services for a single day — the first time it has matched or exceeded IPv4 in Google''s
+  long-running adoption statistics. [The Register notes](https://www.theregister.com/2026/04/17/ipv6_50_percent_google/)
+  the milestone is symbolic rather than definitive: Cloudflare Radar shows 40.1% of
+  HTTP requests over IPv6, and APNIC Labs measures 43.1% of networks as IPv6-capable,
+  suggesting Google''s user base skews more IPv6-ready than the global average. Adoption
+  remains uneven, with France, Germany, and India now majority-IPv6 for Google traffic
+  while China sits below 5%.'
+citations:
+- title: 'Google: IPv6 carried half of internet traffic for one day | The Register'
+  url: https://www.theregister.com/2026/04/17/ipv6_50_percent_google/
+- title: IPv6 usage reaches historic 50% across Google services | Tom's Hardware
+  url: https://www.tomshardware.com/networking/ipv6-usage-reaches-historic-50-percent-across-google-services-matching-ipv4-increased-usage-eases-pressure-on-the-ipv4-address-market-as-new-protocol-designed-in-1998-finally-hits-its-stride
+- title: IPv6 Adoption | Google
+  url: https://www.google.com/intl/en/ipv6/

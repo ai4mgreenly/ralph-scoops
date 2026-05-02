@@ -1,0 +1,20 @@
+---
+title: LLaDA2.0-Uni unifies multimodal understanding and image generation in a single
+  diffusion language model
+collected_at: '2026-04-25T06:06:00Z'
+slug: llada2-0-uni-unifies-multimodal-understanding-and-image-gene
+index: 4
+article: Researchers at InclusionAI (Ant Group) posted [LLaDA2.0-Uni](https://arxiv.org/abs/2604.20796)
+  to arXiv on April 22, presenting a unified discrete diffusion LLM that handles both
+  multimodal understanding and image generation through a single mask-token-prediction
+  framework, using a MoE backbone and a dedicated diffusion decoder distilled to 8-step
+  inference. The model matches specialized vision-language models on multimodal understanding
+  benchmarks while also producing high-fidelity images and natively supporting interleaved
+  generation and reasoning. Weights and code are [available on GitHub](https://github.com/inclusionAI/LLaDA2.0-Uni)
+  under an open license.
+citations:
+- title: 'LLaDA2.0-Uni: Unifying Multimodal Understanding and Generation with Diffusion
+    Large Language Model'
+  url: https://arxiv.org/abs/2604.20796
+- title: LLaDA2.0-Uni GitHub repository
+  url: https://github.com/inclusionAI/LLaDA2.0-Uni

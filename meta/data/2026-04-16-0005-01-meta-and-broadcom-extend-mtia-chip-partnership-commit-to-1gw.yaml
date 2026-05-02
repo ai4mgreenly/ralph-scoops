@@ -1,0 +1,24 @@
+---
+title: Meta and Broadcom extend MTIA chip partnership, commit to 1GW+ at 2nm
+collected_at: '2026-04-16T00:05:00Z'
+slug: meta-and-broadcom-extend-mtia-chip-partnership-commit-to-1gw
+index: 1
+article: Meta and Broadcom announced an expanded co-development agreement on April
+  14, extending through 2029 and committing to an initial deployment [exceeding one
+  gigawatt](https://www.globenewswire.com/news-release/2026/04/14/3273998/19933/en/Broadcom-Announces-Extended-Partnership-with-Meta-to-Deploy-Technology-to-Support-Multi-Gigawatts-of-Meta-s-Custom-Silicon-MTIA.html)
+  of custom MTIA (Meta Training and Inference Accelerator) chips—described as just
+  the first phase of a sustained multi-gigawatt rollout. The chips will use a 2nm
+  process, which Broadcom says will be the first 2nm AI compute accelerator in production.
+  Under the deal, [Broadcom's XPU platform](https://about.fb.com/news/2026/04/meta-partners-with-broadcom-to-co-develop-custom-ai-silicon/)
+  will support four new MTIA chip generations over the next two years, with Broadcom
+  CEO Hock Tan stepping down from Meta's board to take an advisory role on the custom
+  silicon roadmap.
+citations:
+- title: Meta Partners With Broadcom to Co-Develop Custom AI Silicon
+  url: https://about.fb.com/news/2026/04/meta-partners-with-broadcom-to-co-develop-custom-ai-silicon/
+- title: Broadcom Announces Extended Partnership with Meta to Deploy Technology to
+    Support Multi-Gigawatts of Meta's Custom Silicon, MTIA
+  url: https://www.globenewswire.com/news-release/2026/04/14/3273998/19933/en/Broadcom-Announces-Extended-Partnership-with-Meta-to-Deploy-Technology-to-Support-Multi-Gigawatts-of-Meta-s-Custom-Silicon-MTIA.html
+- title: Meta commits to 1 gigawatt of custom chips with Broadcom as Hock Tan agrees
+    to leave board
+  url: https://www.cnbc.com/2026/04/14/meta-commits-to-one-gigawatt-of-custom-chips-with-broadcom-as-hock-tan-agrees-to-leave-board.html

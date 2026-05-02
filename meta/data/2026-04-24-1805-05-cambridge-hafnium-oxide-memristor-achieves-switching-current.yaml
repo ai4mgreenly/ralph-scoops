@@ -1,0 +1,19 @@
+---
+title: Cambridge hafnium oxide memristor achieves switching currents one million times
+  lower than conventional devices
+collected_at: '2026-04-24T18:05:00Z'
+slug: cambridge-hafnium-oxide-memristor-achieves-switching-current
+index: 5
+article: 'Researchers at the University of Cambridge published a [Science Advances
+  paper](https://www.sciencedaily.com/releases/2026/04/260422044633.htm) (DOI: 10.1126/sciadv.aec2324)
+  describing a modified hafnium oxide memristor that switches at heterointerfaces
+  rather than forming unreliable filaments, yielding switching currents approximately
+  one million times lower than conventional oxide-based memristors and hundreds of
+  stable analog conductance levels. The device supports spike-timing dependent plasticity,
+  making it compatible with neuromorphic learning, and maintained stability across
+  tens of thousands of cycles. The team estimates the approach could reduce AI inference
+  energy consumption by up to 70%, though current fabrication requires ~700°C processing
+  temperatures.'
+citations:
+- title: Cambridge HfO2 memristor study (ScienceDaily)
+  url: https://www.sciencedaily.com/releases/2026/04/260422044633.htm

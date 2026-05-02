@@ -1,0 +1,28 @@
+---
+title: Dutch AI Inference Chip Startup Euclyd Seeks €100M, Claims 100x Efficiency
+  vs Nvidia Vera Rubin
+collected_at: '2026-04-18T18:05:00Z'
+slug: dutch-ai-inference-chip-startup-euclyd-seeks-100m-claims-100
+index: 3
+article: Eindhoven-based Euclyd, founded by former ASML director Bernardo Kastrup,
+  is in discussions to raise at least €100 million following a seed round of under
+  €10 million. The company's CRAFTWERK architecture processes data across multiple
+  on-chip locations simultaneously rather than shuttling it between memory and compute
+  cores, a design Kastrup claims delivers 100x better power efficiency for inference
+  than Nvidia's Vera Rubin generation — a claim not yet independently validated. [CNBC
+  reports](https://www.cnbc.com/2026/04/17/nvidia-rivals-chip-market-funding-ai-asml-euclyd.html)
+  that ex-ASML CEO Peter Wennink, microprocessor pioneer Federico Faggin, and Elastic
+  founder Steven Schuurman are among advisors and early investors; the company is
+  negotiating with four potential clients and targets first deliveries in 2027.
+citations:
+- title: Nvidia rival tells CNBC it's seeking at least $100 million in funding as
+    European AI chip market booms | CNBC
+  url: https://www.cnbc.com/2026/04/17/nvidia-rivals-chip-market-funding-ai-asml-euclyd.html
+- title: Nvidia AI chip rivals attract record funding as competition heats up | CNBC
+  url: https://www.cnbc.com/2026/04/17/nvidia-ai-chip-rivals-funding-euclyd-fractile.html
+- title: Eindhoven-based Euclyd targets €100 million funding round for AI chip expansion
+    | NL Times
+  url: https://nltimes.nl/2026/04/17/eindhoven-based-euclyd-targets-eu100-million-funding-round-ai-chip-expansion
+- title: ASML alum's Euclyd eyes €100M raise to build AI chip systems | TechFunding
+    News
+  url: https://techfundingnews.com/euclyd-100m-ai-inference-chip-startup/

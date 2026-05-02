@@ -1,0 +1,22 @@
+---
+title: Stripe Launches Link Wallet for AI Agents at Sessions 2026
+collected_at: '2026-04-30T18:08:00Z'
+slug: stripe-launches-link-wallet-for-ai-agents-at-sessions-2026
+index: 2
+article: At its annual Sessions conference (April 29–30, 2026), Stripe [announced
+  288 products and features](https://stripe.com/newsroom/news/sessions-2026), the
+  most notable being Link—a digital wallet that lets AI agents make purchases on a
+  user's behalf without ever exposing real payment credentials. The flow requires
+  explicit user approval for each spend request; Stripe then issues a one-time-use
+  virtual card for that transaction only. Stripe also announced a partnership to embed
+  merchant checkout inside Google's Gemini and AI Mode search, adding to existing
+  agentic commerce integrations with OpenAI, Microsoft, and Meta.
+citations:
+- title: Stripe builds out the economic infrastructure for AI with 288 launches —
+    Stripe Newsroom
+  url: https://stripe.com/newsroom/news/sessions-2026
+- title: Stripe introduces Link, a digital wallet that autonomous AI agents can use,
+    too — TechCrunch
+  url: https://techcrunch.com/2026/04/30/stripe-link-digital-wallet-ai-agents-shopping/
+- title: Stripe Brings Checkout to Google Gemini, Opens Link to AI Agents — PaymentWeek
+  url: https://paymentweek.com/2026-4-30-stripe-google-partner-on-agentic-commerce/

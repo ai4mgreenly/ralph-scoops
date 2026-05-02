@@ -1,0 +1,21 @@
+---
+title: OpenAI Launches ChatGPT for Clinicians, GPT-5.4 Outscores Physicians on Medical
+  Benchmark
+collected_at: '2026-04-27T00:12:00Z'
+slug: openai-launches-chatgpt-for-clinicians-gpt-5-4-outscores-phy
+index: 2
+article: OpenAI launched [ChatGPT for Clinicians](https://openai.com/index/making-chatgpt-better-for-clinicians/),
+  a free workspace for verified U.S. physicians, nurse practitioners, physician assistants,
+  and pharmacists, featuring real-time citations from peer-reviewed sources, automatic
+  CME credit tracking, and HIPAA-compatible privacy terms that exclude conversations
+  from model training. Alongside the launch, OpenAI released [HealthBench Professional](https://openai.com/index/healthbench/),
+  a benchmark of 5,000 realistic clinician chat tasks built with 262 physicians practicing
+  in 60 countries; GPT-5.4 scored 59.0 versus 43.7 for physician-written baselines
+  given unlimited time and web access. Physician advisors reviewing roughly 7,000
+  pre-release conversations rated 99.6% of model responses safe and accurate, and
+  OpenAI is offering HIPAA BAAs to qualifying organizations.
+citations:
+- title: Making ChatGPT better for clinicians
+  url: https://openai.com/index/making-chatgpt-better-for-clinicians/
+- title: Introducing HealthBench
+  url: https://openai.com/index/healthbench/

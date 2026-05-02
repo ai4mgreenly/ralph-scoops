@@ -1,0 +1,21 @@
+---
+title: Mozilla Launches Thunderbolt, an Open-Source Self-Hostable Enterprise AI Client
+collected_at: '2026-04-17T06:05:00Z'
+slug: mozilla-launches-thunderbolt-an-open-source-self-hostable-en
+index: 2
+article: MZLA Technologies (Mozilla's for-profit subsidiary) [released Thunderbolt](https://www.theregister.com/2026/04/16/mozilla_thunderbolt_enterprise_ai_client/)
+  on April 16, positioning it as a sovereign alternative to Microsoft Copilot, ChatGPT
+  Enterprise, and Claude Enterprise. Built with deepset's open-source Haystack framework,
+  Thunderbolt supports MCP servers, ACP agents, and user-chosen models — commercial
+  or open-source — and runs on Windows, macOS, Linux, iOS, and Android. Organizations
+  can self-deploy with optional end-to-end encryption; a hosted beta for smaller teams
+  is opening for sign-ups.
+citations:
+- title: Mozilla takes on enterprise AI providers with Thunderbolt • The Register
+  url: https://www.theregister.com/2026/04/16/mozilla_thunderbolt_enterprise_ai_client/
+- title: Mozilla announced "Thunderbolt", their open-source and self-hostable AI client
+    | GamingOnLinux
+  url: https://www.gamingonlinux.com/2026/04/mozilla-announced-thunderbolt-their-open-source-and-self-hostable-ai-client/
+- title: Thunderbolt is an open-source 'AI client' from Mozilla's for-profit arm -
+    OMG! Ubuntu
+  url: https://www.omgubuntu.co.uk/2026/04/mozilla-thunderbolt-ai-client

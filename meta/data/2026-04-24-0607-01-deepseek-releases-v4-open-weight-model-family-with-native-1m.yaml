@@ -1,0 +1,28 @@
+---
+title: DeepSeek releases V4 open-weight model family with native 1M-token context
+collected_at: '2026-04-24T06:07:00Z'
+slug: deepseek-releases-v4-open-weight-model-family-with-native-1m
+index: 1
+article: 'DeepSeek published a preview of [DeepSeek-V4](https://api-docs.deepseek.com/news/news260424)
+  on April 24, offering two open-weight MoE variants: V4-Pro (1.6T total / 49B active
+  parameters) and V4-Flash (284B / 13B). Both ship with a 1M-token context window
+  designed in from the start rather than retrofitted, using a Hybrid Attention Architecture
+  that requires only 10% of the KV cache of DeepSeek-V3.2 at 1M context. Weights are
+  available on [Hugging Face](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro)
+  under an MIT license; API pricing for Pro is $1.74/$3.48 per million input/output
+  tokens, roughly 40× cheaper than GPT-5.5 at equivalent quality. Simon Willison''s
+  [hands-on notes](https://simonwillison.net/2026/Apr/24/deepseek-v4/) characterize
+  V4-Pro as competitive with current frontier models while trailing the very top tier
+  by roughly three to six months.'
+citations:
+- title: DeepSeek V4 Preview Release | DeepSeek API Docs
+  url: https://api-docs.deepseek.com/news/news260424
+- title: deepseek-ai/DeepSeek-V4-Pro · Hugging Face
+  url: https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro
+- title: deepseek-ai/DeepSeek-V4-Flash · Hugging Face
+  url: https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash
+- title: DeepSeek V4 — almost on the frontier, a fraction of the price | Simon Willison
+  url: https://simonwillison.net/2026/Apr/24/deepseek-v4/
+- title: DeepSeek Unveils Newest Flagship AI Model a Year after Upending Silicon Valley
+    | Bloomberg
+  url: https://www.bloomberg.com/news/articles/2026-04-24/deepseek-unveils-newest-flagship-a-year-after-ai-breakthrough

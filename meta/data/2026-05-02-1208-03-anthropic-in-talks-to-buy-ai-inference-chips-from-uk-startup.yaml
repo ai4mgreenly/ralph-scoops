@@ -1,0 +1,21 @@
+---
+title: Anthropic in talks to buy AI inference chips from UK startup Fractile
+collected_at: '2026-05-02T12:08:00Z'
+slug: anthropic-in-talks-to-buy-ai-inference-chips-from-uk-startup
+index: 3
+article: Anthropic is in discussions with London-based chip startup [Fractile](https://www.fractile.ai/)
+  to purchase inference accelerators ahead of a 2027 customer delivery window, according
+  to [reporting by The Information](https://www.theinformation.com/articles/anthropic-talks-buy-ai-chips-u-k-startup)
+  confirmed by multiple outlets. Fractile uses an in-memory compute architecture that
+  fuses processing and memory on a single chip, with the company claiming up to 50×
+  lower latency and 90% cost reduction versus GPU-based inference. The move would
+  add a supply source beyond Anthropic's existing compute relationships with Google,
+  Amazon, and Nvidia as rapid revenue growth strains current server capacity. No deal
+  terms, volumes, or timeline have been disclosed.
+citations:
+- title: Anthropic in Talks to Buy AI Chips From U.K. Startup — The Information
+  url: https://www.theinformation.com/articles/anthropic-talks-buy-ai-chips-u-k-startup
+- title: Anthropic in talks to buy AI chips from Fractile | Seeking Alpha
+  url: https://seekingalpha.com/news/4584448-anthropic-in-talks-buy-ai-chips-from-fractile
+- title: Fractile – Radically Accelerate Frontier Model Inference
+  url: https://www.fractile.ai/

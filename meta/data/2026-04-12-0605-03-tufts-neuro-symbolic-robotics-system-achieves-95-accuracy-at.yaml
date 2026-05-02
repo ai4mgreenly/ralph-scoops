@@ -1,0 +1,20 @@
+---
+title: Tufts neuro-symbolic robotics system achieves 95% accuracy at 1% the training
+  energy of standard VLAs
+collected_at: '2026-04-12T06:05:00Z'
+slug: tufts-neuro-symbolic-robotics-system-achieves-95-accuracy-at
+index: 3
+article: 'Researchers at [Tufts University](https://now.tufts.edu/2026/03/17/new-ai-models-could-slash-energy-use-while-dramatically-improving-performance)
+  led by Matthias Scheutz published an arXiv paper showing a neuro-symbolic visual-language-action
+  (VLA) model outperforms standard VLAs on robotic manipulation: 95% vs. 34% success
+  on Tower of Hanoi tasks, and 78% vs. 0% on unseen puzzle variations. Training took
+  34 minutes and consumed 1% of the energy required by conventional VLA training (which
+  runs over 36 hours); operational energy was 5% of the standard approach. The work
+  challenges the assumption that scaling neural networks is the only viable path for
+  capable robotic AI and will be presented at [ICRA in Vienna in June 2026](https://www.sciencedaily.com/releases/2026/04/260405003952.htm).'
+citations:
+- title: New AI Models Could Slash Energy Use While Dramatically Improving Performance
+    — Tufts Now
+  url: https://now.tufts.edu/2026/03/17/new-ai-models-could-slash-energy-use-while-dramatically-improving-performance
+- title: AI breakthrough cuts energy use by 100x while boosting accuracy — ScienceDaily
+  url: https://www.sciencedaily.com/releases/2026/04/260405003952.htm

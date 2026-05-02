@@ -1,0 +1,20 @@
+---
+title: OpenAI Backs Illinois Bill That Would Shield AI Labs from Liability for Mass-Casualty
+  Events
+collected_at: '2026-04-14T12:04:00Z'
+slug: openai-backs-illinois-bill-that-would-shield-ai-labs-from-li
+index: 2
+article: OpenAI has testified in support of Illinois [SB 3444](https://dnyuz.com/2026/04/10/openai-backs-bill-that-would-limit-liability-for-ai-enabled-mass-deaths-or-financial-disasters/),
+  which would protect frontier AI developers from lawsuits over "critical harms" —
+  defined as 100+ deaths, serious injuries to 100+ people, or $1B+ in property damage
+  — as long as the lab did not intentionally or recklessly cause the incident and
+  had published safety reports. The bill applies to any model trained on more than
+  $100M in compute, covering all major U.S. AI labs. AI policy experts describe it
+  as a more extreme liability shield than anything OpenAI has backed before; polling
+  shows 90% of Illinois residents oppose the exemption.
+citations:
+- title: OpenAI Backs Bill That Would Limit Liability for AI-Enabled Mass Deaths or
+    Financial Disasters — DNYUZ
+  url: https://dnyuz.com/2026/04/10/openai-backs-bill-that-would-limit-liability-for-ai-enabled-mass-deaths-or-financial-disasters/
+- title: OpenAI backs Illinois bill to shield AI firms from harm lawsuits — Quartz
+  url: https://qz.com/openai-illinois-bill-ai-liability-critical-harm-041026

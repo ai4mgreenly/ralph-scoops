@@ -1,0 +1,21 @@
+---
+title: Bluesky hit by multi-day DDoS attack, service disrupted for nearly 48 hours
+collected_at: '2026-04-18T00:06:00Z'
+slug: bluesky-hit-by-multi-day-ddos-attack-service-disrupted-for-n
+index: 4
+article: Bluesky suffered a sustained distributed denial-of-service attack beginning
+  April 15 at 8:40 p.m. ET, with outages to feeds, notifications, threads, and search
+  persisting through April 17, [per Bluesky's status blog](https://bsky.social/about/blog/04-16-2026-bluesky-service-interruption)
+  and [TechCrunch](https://techcrunch.com/2026/04/17/its-not-just-you-bluesky-is-sorta-down/).
+  Bluesky described the attack as "sophisticated" and confirmed no unauthorized access
+  to private user data. The platform experienced uneven degradation rather than a
+  full blackout, with some users able to access personal feeds while others encountered
+  blank screens and rate-limit errors; rival AT Protocol clients like Blacksky remained
+  operational and reportedly saw a spike in migration requests.
+citations:
+- title: Bluesky Service Interruption | Bluesky Blog
+  url: https://bsky.social/about/blog/04-16-2026-bluesky-service-interruption
+- title: Bluesky confirms DDoS attack is cause of continued app outages | TechCrunch
+  url: https://techcrunch.com/2026/04/17/its-not-just-you-bluesky-is-sorta-down/
+- title: Bluesky blames DDoS attack for server outages | Engadget
+  url: https://www.engadget.com/social-media/bluesky-blames-ddos-attack-for-server-outages-150515882.html

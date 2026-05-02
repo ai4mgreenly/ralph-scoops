@@ -1,0 +1,20 @@
+---
+title: Chinese court rules AI cost savings cannot legally justify firing workers
+collected_at: '2026-05-02T00:06:00Z'
+slug: chinese-court-rules-ai-cost-savings-cannot-legally-justify-f
+index: 2
+article: The Hangzhou Intermediate People's Court ruled on April 30 that companies
+  may not terminate employees solely because AI has automated their roles. The case
+  involved a quality-assurance supervisor surnamed Zhou whose employer first tried
+  to demote him after deploying an LLM for his work, then dismissed him when he refused;
+  the court found the company had improperly shifted the costs of its own technology
+  choices onto its employees and ordered compensation. [Caixin](https://www.caixinglobal.com/2026-04-30/chinese-courts-rule-companies-cannot-fire-workers-simply-to-replace-them-with-ai-102439602.html)
+  and [Xinhua](https://english.news.cn/20260430/5bb310e4ca094d7fae78b8a38990ceeb/c.html)
+  both reported a comparable Beijing arbitration outcome from 2024, suggesting a consolidating
+  standard across Chinese labor law.
+citations:
+- title: Chinese Courts Rule Companies Cannot Fire Workers Simply to Replace Them
+    With AI
+  url: https://www.caixinglobal.com/2026-04-30/chinese-courts-rule-companies-cannot-fire-workers-simply-to-replace-them-with-ai-102439602.html
+- title: Chinese court defends labor rights in new AI-replacement case
+  url: https://english.news.cn/20260430/5bb310e4ca094d7fae78b8a38990ceeb/c.html

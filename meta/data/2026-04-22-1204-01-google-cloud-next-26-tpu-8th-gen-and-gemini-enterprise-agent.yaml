@@ -1,0 +1,20 @@
+---
+title: 'Google Cloud Next ''26: TPU 8th Gen and Gemini Enterprise Agent Platform Unveiled'
+collected_at: '2026-04-22T12:04:00Z'
+slug: google-cloud-next-26-tpu-8th-gen-and-gemini-enterprise-agent
+index: 1
+article: 'Google kicked off its annual Cloud Next conference in Las Vegas on April
+  22 by announcing two eighth-generation TPU variants: the [TPU 8t](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-next-2026-sundar-pichai/)
+  (for training, 3× the processing power of Ironwood, up to 9,600 per pod) and the
+  TPU 8i (inference-focused, 1,152 TPUs connected via Boardfly Topology with 3× on-chip
+  SRAM). Google also launched the Gemini Enterprise Agent Platform, an end-to-end
+  system for deploying and governing AI agents at scale, including shared "Projects"
+  workspaces for teams and agents. CEO Thomas Kurian declared "the era of the pilot
+  is over, the era of the agent is here." Alongside these, Google revealed that [75%
+  of new code at Google is now AI-generated](https://www.techradar.com/pro/live/google-cloud-next-2026),
+  up from 50%, and that customer API usage exceeds 16 billion tokens per minute.'
+citations:
+- title: 'Cloud Next ''26: Momentum and innovation at Google scale'
+  url: https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-next-2026-sundar-pichai/
+- title: 'Google Cloud Next 2026: all the live details'
+  url: https://www.techradar.com/pro/live/google-cloud-next-2026

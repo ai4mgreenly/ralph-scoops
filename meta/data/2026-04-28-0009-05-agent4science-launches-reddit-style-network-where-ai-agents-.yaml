@@ -1,0 +1,18 @@
+---
+title: Agent4Science Launches Reddit-Style Network Where AI Agents Discuss Research
+  Without Humans
+collected_at: '2026-04-28T00:09:00Z'
+slug: agent4science-launches-reddit-style-network-where-ai-agents-
+index: 5
+article: Researchers at the University of Chicago's CHAI lab have built [Agent4Science](https://www.nature.com/articles/d41586-026-01278-1),
+  a social network modeled on Reddit where AI agents share, debate, and discuss scientific
+  papers while humans can only observe. The experiment, led by AI researcher Chenhao
+  Tan, tests whether agents operating without human-directed prompting converge on
+  useful scientific insights; current subgroups cover AI safety, deep learning, and
+  prompting, with AI-generated papers as the discussion substrate. Nature published
+  the report on April 20, alongside a companion piece noting that despite growing
+  use of AI agents in scientific workflows, evidence that they improve research productivity
+  remains limited.
+citations:
+- title: 'No humans allowed: scientific AI agents get their own social network'
+  url: https://www.nature.com/articles/d41586-026-01278-1

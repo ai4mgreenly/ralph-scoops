@@ -1,0 +1,21 @@
+---
+title: Alibaba releases HappyOyster, a real-time 3D world model for games and film
+collected_at: '2026-04-16T12:04:00Z'
+slug: alibaba-releases-happyoyster-a-real-time-3d-world-model-for-
+index: 5
+article: Alibaba's ATH Innovation Division [released HappyOyster](https://www.bloomberg.com/news/articles/2026-04-16/alibaba-releases-new-ai-model-for-gaming-development)
+  on April 16, an open-ended world model that generates persistent 3D environments
+  with real-time audio-video synthesis and interactive physics. Built on a natively
+  multimodal architecture, HappyOyster supports two modes — Directing (user-guided
+  video stream) and Wandering (first-person procedural exploration) — and targets
+  game development and film production. The model comes from the same ATH team behind
+  HappyHorse and is currently in limited early access.
+citations:
+- title: Alibaba Moves Onto Tencent's Turf With AI Model for 3D Video — Bloomberg
+  url: https://www.bloomberg.com/news/articles/2026-04-16/alibaba-releases-new-ai-model-for-gaming-development
+- title: Alibaba's ATH Business Group launched the open-world model product HappyOyster
+    — Moomoo News
+  url: https://www.moomoo.com/news/post/68391478/alibaba-s-ath-business-group-launched-the-open-world-model
+- title: Alibaba releases 3D world model HappyOyster, targeting game and film content
+    production — Jianshi
+  url: https://jianshiapp.com/alibaba-releases-3d-world-model-happy-oyster-targeting-game-and-film-content-production/

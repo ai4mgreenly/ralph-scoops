@@ -1,0 +1,19 @@
+---
+title: Revolut Publishes PRAGMA, a Foundation Model Trained on 40 Billion Banking
+  Events
+collected_at: '2026-04-14T12:04:00Z'
+slug: revolut-publishes-pragma-a-foundation-model-trained-on-40-bi
+index: 5
+article: Revolut [released a paper](https://arxiv.org/abs/2604.08649) on PRAGMA, a
+  family of Transformer-based foundation models pre-trained with masked modelling
+  on a corpus of 40B+ banking events from 25M users. The three model sizes (10M, 100M,
+  1B parameters) are tuned for different latency/precision trade-offs and achieve
+  strong results on credit scoring, fraud detection, and lifetime value prediction
+  — often via a simple linear head on top of the frozen embeddings. The architecture
+  tokenizes tabular financial data and applies LLM-style training, creating reusable
+  embeddings across financial crime, product cross-sell, and credit risk.
+citations:
+- title: 'PRAGMA: Revolut Foundation Model — arXiv 2604.08649'
+  url: https://arxiv.org/abs/2604.08649
+- title: Revolut Deploys PRAGMA Foundation Model for Finance — Let's Data Science
+  url: https://letsdatascience.com/news/revolut-deploys-pragma-foundation-model-for-finance-50d47f78

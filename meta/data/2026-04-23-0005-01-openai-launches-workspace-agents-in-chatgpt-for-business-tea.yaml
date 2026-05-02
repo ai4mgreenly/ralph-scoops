@@ -1,0 +1,19 @@
+---
+title: OpenAI launches Workspace Agents in ChatGPT for business teams
+collected_at: '2026-04-23T00:05:00Z'
+slug: openai-launches-workspace-agents-in-chatgpt-for-business-tea
+index: 1
+article: OpenAI on April 22 introduced [Workspace Agents in ChatGPT](https://openai.com/index/introducing-workspace-agents-in-chatgpt/),
+  Codex-powered agents that automate recurring multi-step workflows across teams and
+  run in the cloud even when users are offline. The feature is available as a research
+  preview to ChatGPT Business, Enterprise, Edu, and Teachers subscribers, and is free
+  until May 6 when credit-based pricing begins. Workspace Agents are positioned as
+  an evolution of GPTs, able to connect to third-party tools, maintain project context,
+  and be scheduled or triggered by conditions—OpenAI's direct answer to agentic AI
+  offerings from Google, Microsoft, and Anthropic.
+citations:
+- title: Introducing workspace agents in ChatGPT
+  url: https://openai.com/index/introducing-workspace-agents-in-chatgpt/
+- title: OpenAI subscribers get new workspace agents to automate complex tasks across
+    teams
+  url: https://siliconangle.com/2026/04/22/openai-subscribers-get-new-workspace-agents-automate-complex-tasks-across-teams/

@@ -1,0 +1,18 @@
+---
+title: US Navy awards Domino Data Lab ~$100M to cut AI mine-detection update cycle
+  from months to days
+collected_at: '2026-05-01T12:07:00Z'
+slug: us-navy-awards-domino-data-lab-100m-to-cut-ai-mine-detection
+index: 2
+article: The Navy awarded Domino Data Lab a contract worth up to $99.7M to expand
+  the company's role as AI backbone of [Project AMMO (Accelerated Machine Learning
+  for Maritime Operations)](https://www.defensenews.com/naval/2026/05/01/us-navy-turns-to-ai-firm-domino-for-options-to-counter-iranian-mines/),
+  which equips unmanned underwater vehicles to hunt Iranian mines in the Strait of
+  Hormuz. Domino's platform—integrating side-scan sonar and visual imaging data—reduced
+  the cycle for retraining detection models to recognize new mine types from roughly
+  six months to a few days. The contract directly reflects US-Iran tensions following
+  the 2026 conflict; rapid model iteration is critical because adversaries can introduce
+  new mine designs faster than traditional ML pipelines could adapt.
+citations:
+- title: US Navy turns to AI firm Domino for options to counter Iranian mines
+  url: https://www.defensenews.com/naval/2026/05/01/us-navy-turns-to-ai-firm-domino-for-options-to-counter-iranian-mines/

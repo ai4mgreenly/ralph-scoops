@@ -1,0 +1,23 @@
+---
+title: OpenAI Adds Computer Use, Memory, and 90+ Plugins to Codex Desktop App
+collected_at: '2026-04-17T00:06:00Z'
+slug: openai-adds-computer-use-memory-and-90-plugins-to-codex-desk
+index: 3
+article: OpenAI shipped a major update to its Codex Mac desktop app on April 16, adding
+  computer use (Codex can now operate other Mac apps with its own cursor in parallel
+  with the user), persistent memory for workflows and tech stacks, an in-app browser
+  for reviewing local and public pages, image generation via gpt-image-1.5, and over
+  90 new plugins combining app integrations and MCP servers ([9to5Mac](https://9to5mac.com/2026/04/16/openais-codex-app-adds-three-key-features-for-expanding-beyond-agentic-coding/)).
+  The update also enables Codex to schedule and resume multi-day tasks across conversation
+  threads. Computer use is not yet available in the EU or UK ([The Tech Portal](https://thetechportal.com/2026/04/17/openai-upgrades-codex-with-multi-agent-workflows-and-desktop-app-control-to-challenge-anthropics-claude-code)).
+  The changes directly target Anthropic's Claude Code, which has a similar agentic
+  coding and desktop-control focus.
+citations:
+- title: OpenAI's Codex Mac app adds three key features that go beyond agentic coding
+  url: https://9to5mac.com/2026/04/16/openais-codex-app-adds-three-key-features-for-expanding-beyond-agentic-coding/
+- title: OpenAI upgrades Codex with multi-agent workflows and desktop app control
+    to challenge Anthropic's Claude Code
+  url: https://thetechportal.com/2026/04/17/openai-upgrades-codex-with-multi-agent-workflows-and-desktop-app-control-to-challenge-anthropics-claude-code
+- title: OpenAI takes aim at Anthropic with beefed-up Codex that gives it more power
+    over your desktop
+  url: https://techcrunch.com/2026/04/16/openai-takes-aim-at-anthropic-with-beefed-up-codex-that-gives-it-more-power-over-your-desktop/

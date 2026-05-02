@@ -1,0 +1,23 @@
+---
+title: OpenAI releases GPT-5.5 six weeks after GPT-5.4
+collected_at: '2026-04-24T00:06:00Z'
+slug: openai-releases-gpt-5-5-six-weeks-after-gpt-5-4
+index: 1
+article: 'OpenAI launched [GPT-5.5](https://openai.com/index/introducing-gpt-5-5/)
+  on April 23, six weeks after GPT-5.4 — one of the fastest major model turnarounds
+  in the company''s history. The model is positioned for agentic work requiring minimal
+  guidance: OpenAI President Greg Brockman described it as able to "look at an unclear
+  problem and figure out what needs to happen next" without hand-holding. Improvements
+  over GPT-5.4 include reduced hallucinations and more efficient token use; Bank of
+  New York''s CIO noted "impressive hallucination resistance" across 220+ internal
+  AI use cases. Access rolls out immediately to Plus, Pro, Business, and Enterprise
+  ChatGPT subscribers, with API availability at [$5/1M input and $30/1M output tokens](https://techcrunch.com/2026/04/23/openai-chatgpt-gpt-5-5-ai-model-superapp/).'
+citations:
+- title: Introducing GPT-5.5 | OpenAI
+  url: https://openai.com/index/introducing-gpt-5-5/
+- title: OpenAI releases GPT-5.5, bringing company one step closer to an AI 'super
+    app' | TechCrunch
+  url: https://techcrunch.com/2026/04/23/openai-chatgpt-gpt-5-5-ai-model-superapp/
+- title: OpenAI launches GPT-5.5 just weeks after GPT-5.4 as AI race accelerates |
+    Fortune
+  url: https://fortune.com/2026/04/23/openai-releases-gpt-5-5/

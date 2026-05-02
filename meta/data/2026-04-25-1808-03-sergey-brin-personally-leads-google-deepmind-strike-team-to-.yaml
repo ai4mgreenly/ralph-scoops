@@ -1,0 +1,26 @@
+---
+title: Sergey Brin personally leads Google DeepMind 'strike team' to close Anthropic
+  coding gap
+collected_at: '2026-04-25T18:08:00Z'
+slug: sergey-brin-personally-leads-google-deepmind-strike-team-to-
+index: 3
+article: 'Google cofounder Sergey Brin has personally assembled a dedicated team within
+  Google DeepMind with the goal of closing the widening performance gap with Anthropic''s
+  Claude on AI coding tasks, [according to a report by The Information](https://www.theinformation.com/articles/google-creates-strike-team-improve-coding-models)
+  published April 20. The team is led by Sebastian Borgeaud, who previously ran Gemini
+  pretraining, and involves DeepMind CTO Koray Kavukcuoglu; Brin''s memo to staff
+  calls for urgently bridging the gap in "agentic execution" to turn Gemini into a
+  "primary developer." The competitive context is stark: Google''s own CFO has said
+  AI writes roughly 50% of Google''s code, while Anthropic has stated it writes nearly
+  100% of its code with AI. The team''s strategy includes training on Google''s massive
+  internal codebase to target long-horizon engineering tasks that can take hours to
+  complete.'
+citations:
+- title: Google Creates Strike Team to Improve Coding Models — The Information
+  url: https://www.theinformation.com/articles/google-creates-strike-team-improve-coding-models
+- title: 'Report: Google DeepMind builds ''strike team'' to catch up to Anthropic
+    models - Sherwood News'
+  url: https://sherwood.news/tech/google-deepmind-builds-strike-team-to-catch-up-to-anthropic-models/
+- title: Google is urgently building an AI 'strike team' to take on Claude Code —
+    TechRadar
+  url: https://www.techradar.com/ai-platforms-assistants/we-must-urgently-bridge-the-gap-googles-sergey-brin-says-gemini-is-behind-claude-in-one-important-ai-field-according-to-leaked-memo

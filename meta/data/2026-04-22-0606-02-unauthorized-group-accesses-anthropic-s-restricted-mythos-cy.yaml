@@ -1,0 +1,17 @@
+---
+title: Unauthorized group accesses Anthropic's restricted Mythos cybersecurity model
+collected_at: '2026-04-22T06:06:00Z'
+slug: unauthorized-group-accesses-anthropic-s-restricted-mythos-cy
+index: 2
+article: A private Discord community exploited credentials from a third-party contractor
+  to access [Anthropic's Mythos](https://techcrunch.com/2026/04/21/unauthorized-group-has-gained-access-to-anthropics-exclusive-cyber-tool-mythos-report-claims/)
+  on the same day it was publicly announced, providing Bloomberg with screenshots
+  and live demonstrations. The breach bypasses Project Glasswing, Anthropic's controlled-access
+  program that limits Mythos to vetted enterprise partners like Apple due to concerns
+  the model could be weaponized by cybercriminals. Anthropic said it is "investigating
+  a report claiming unauthorized access" and found "no evidence that the supposedly
+  unauthorized activity has impacted Anthropic's systems."
+citations:
+- title: Unauthorized group has gained access to Anthropic's exclusive cyber tool
+    Mythos, report claims | TechCrunch
+  url: https://techcrunch.com/2026/04/21/unauthorized-group-has-gained-access-to-anthropics-exclusive-cyber-tool-mythos-report-claims/

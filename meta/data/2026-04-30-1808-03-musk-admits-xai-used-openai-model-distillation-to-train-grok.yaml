@@ -1,0 +1,22 @@
+---
+title: Musk Admits xAI Used OpenAI Model Distillation to Train Grok
+collected_at: '2026-04-30T18:08:00Z'
+slug: musk-admits-xai-used-openai-model-distillation-to-train-grok
+index: 3
+article: Testifying in the Musk v. Altman trial in California federal court on April
+  30, 2026, Elon Musk [acknowledged](https://techcrunch.com/2026/04/30/elon-musk-testifies-that-xai-trained-grok-on-openai-models/)
+  that xAI used distillation techniques on OpenAI models to train Grok, calling the
+  practice "a general practice among AI companies." The admission's legal status is
+  ambiguous—distillation may violate terms of service rather than constitute an explicit
+  legal violation—but it confirms that frontier model capability can be substantially
+  replicated cheaply through distillation, undermining the competitive moat of large
+  compute investments. OpenAI, Anthropic, and Google have begun coordinating through
+  the Frontier Model Forum to detect and limit distillation by monitoring suspicious
+  mass-query patterns.
+citations:
+- title: Elon Musk testifies that xAI trained Grok on OpenAI models — TechCrunch
+  url: https://techcrunch.com/2026/04/30/elon-musk-testifies-that-xai-trained-grok-on-openai-models/
+- title: OpenAI challenges Elon Musk. Grok's AI safety record in court — Axios
+  url: https://www.axios.com/2026/04/30/musk-openai-safety-grok
+- title: 'OpenAI trial recap: Musk concludes testimony — CNBC'
+  url: https://www.cnbc.com/2026/04/30/openai-trial-elon-musk-sam-altman-live-updates.html

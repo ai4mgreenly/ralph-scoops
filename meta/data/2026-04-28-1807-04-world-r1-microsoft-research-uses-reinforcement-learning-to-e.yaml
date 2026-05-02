@@ -1,0 +1,23 @@
+---
+title: 'World-R1: Microsoft Research Uses Reinforcement Learning to Enforce 3D Geometry
+  in Text-to-Video Models'
+collected_at: '2026-04-28T18:07:00Z'
+slug: world-r1-microsoft-research-uses-reinforcement-learning-to-e
+index: 4
+article: Researchers from Microsoft Research and Zhejiang University introduced [World-R1](https://arxiv.org/abs/2604.24764),
+  a training method that improves 3D geometric consistency in text-to-video models
+  using reinforcement learning without modifying the underlying model architecture
+  or requiring 3D training datasets. The approach, submitted to arXiv on April 27,
+  uses Flow-GRPO with rewards derived from depth estimation, novel-view synthesis,
+  and trajectory alignment, achieving a 92% win rate for geometric consistency in
+  blind evaluations and PSNR improvements of 7.91–10.23 dB. Code is publicly available
+  in [Microsoft's GitHub repository](https://github.com/microsoft/World-R1), and the
+  method demonstrates a scalable path toward world-simulation-quality video generation
+  from text prompts.
+citations:
+- title: 'World-R1: Reinforcing 3D Constraints for Text-to-Video Generation — arXiv'
+  url: https://arxiv.org/abs/2604.24764
+- title: microsoft/World-R1 — GitHub
+  url: https://github.com/microsoft/World-R1
+- title: World-R1 paper page — Hugging Face
+  url: https://huggingface.co/papers/2604.24764

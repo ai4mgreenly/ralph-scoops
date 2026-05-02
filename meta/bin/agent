@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+CLAUDE_CONFIG_DIR="$SCRIPT_DIR/../config"
+mkdir -p "$CLAUDE_CONFIG_DIR"
+export CLAUDE_CONFIG_DIR
+
+CLAUDE_CODE_DISABLE_1M_CONTEXT=0 \
+ENABLE_CLAUDEAI_MCP_SERVERS=false \
+claude --dangerously-skip-permissions "$@"

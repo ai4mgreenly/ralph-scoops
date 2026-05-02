@@ -1,0 +1,23 @@
+---
+title: OpenAI Opens External Safety Research Fellowship, Days After Dissolving Internal
+  Safety Teams
+collected_at: '2026-04-19T12:06:00Z'
+slug: openai-opens-external-safety-research-fellowship-days-after-
+index: 4
+article: OpenAI announced an external [Safety Fellowship](https://thenextweb.com/news/openai-safety-fellowship)
+  on April 6, offering researchers a five-month stipend, compute credits, and mentorship
+  from April 6 for a September–February 2027 cohort focused on safety evaluation,
+  agentic oversight, robustness, and misuse mitigation. Fellows will not receive access
+  to internal systems — positioning the program as sponsored external research rather
+  than embedded employment. The announcement came hours after a New Yorker investigation
+  reported that OpenAI had dissolved its superalignment and AGI-readiness teams and
+  removed "safety" from its IRS filings; the juxtaposition prompted immediate commentary
+  about optics. Applications close May 3.
+citations:
+- title: OpenAI launched a safety fellowship | The Next Web
+  url: https://thenextweb.com/news/openai-safety-fellowship
+- title: Introducing the OpenAI Safety Fellowship | OpenAI
+  url: https://openai.com/index/introducing-openai-safety-fellowship/
+- title: 'OpenAI Safety Fellowship Announced: Funding Independent AI Safety Research
+    | Blockchain.news'
+  url: https://blockchain.news/ainews/openai-safety-fellowship-announced-funding-independent-ai-safety-and-alignment-research-in-2026

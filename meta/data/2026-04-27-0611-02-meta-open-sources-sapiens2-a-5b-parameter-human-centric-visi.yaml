@@ -1,0 +1,22 @@
+---
+title: Meta open-sources Sapiens2, a 5B-parameter human-centric vision model trained
+  on 1 billion images (ICLR 2026)
+collected_at: '2026-04-27T06:11:00Z'
+slug: meta-open-sources-sapiens2-a-5b-parameter-human-centric-visi
+index: 2
+article: 'Meta''s Reality Labs published and open-sourced [Sapiens2](https://arxiv.org/abs/2604.21681),
+  a family of vision transformers pretrained on 1 billion curated human images, accepted
+  to ICLR 2026. The models span 0.4B to 5B parameters with native 1K resolution —
+  and 4K via hierarchical windowed attention — and address five tasks: pose estimation,
+  body-part segmentation, surface normal estimation, pointmap estimation, and albedo
+  estimation. The 5B variant improves over the original Sapiens on pose (+4 mAP),
+  segmentation (+24.3 mIoU), and surface normals (45.6% lower angular error) while
+  adding two tasks not in the original; [weights and code are available on GitHub
+  and Hugging Face](https://github.com/facebookresearch/sapiens2).'
+citations:
+- title: Sapiens2 | arXiv:2604.21681
+  url: https://arxiv.org/abs/2604.21681
+- title: facebookresearch/sapiens2 | GitHub
+  url: https://github.com/facebookresearch/sapiens2
+- title: Meta AI Releases Sapiens2 | MarkTechPost
+  url: https://www.marktechpost.com/2026/04/27/meta-ai-releases-sapiens2-a-high-resolution-human-centric-vision-model-for-pose-segmentation-normals-pointmap-and-albedo/

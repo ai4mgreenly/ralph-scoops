@@ -1,0 +1,23 @@
+---
+title: EU Commission Issues Draft Measures to Open Android to Rival AI Services
+collected_at: '2026-04-27T18:11:00Z'
+slug: eu-commission-issues-draft-measures-to-open-android-to-rival
+index: 1
+article: On April 27, the European Commission published [draft measures under the
+  Digital Markets Act](https://digital-markets-act.ec.europa.eu/commission-seeks-feedback-measures-ensure-interoperability-googles-android-under-digital-markets-act-2026-04-27_en)
+  requiring Google to grant competing AI assistants the same Android access currently
+  exclusive to Gemini—voice activation triggers, system-level app integration (email,
+  calendar, photo sharing), screen-reading, and custom wake words. The draft stems
+  from specification proceedings opened January 27 and follows Google's transition
+  of Gemini across two billion Android devices. Third parties have until May 13 to
+  submit feedback; a binding DMA compliance decision is due by end of July, with [non-compliance
+  risking fines exceeding 10% of Alphabet's global annual revenue](https://thenextweb.com/news/google-eu-android-gemini-rivals-dma).
+  Google called the intervention "unwarranted," arguing it would raise costs and weaken
+  privacy protections for European users.
+citations:
+- title: Commission seeks feedback on measures to ensure interoperability with Google's
+    Android under the Digital Markets Act
+  url: https://digital-markets-act.ec.europa.eu/commission-seeks-feedback-measures-ensure-interoperability-googles-android-under-digital-markets-act-2026-04-27_en
+- title: EU prepares to force Google to open Android to ChatGPT and Claude under Digital
+    Markets Act
+  url: https://thenextweb.com/news/google-eu-android-gemini-rivals-dma

@@ -1,0 +1,17 @@
+---
+title: Scout AI Raises $100M to Deploy VLA Models on U.S. Military Vehicles
+collected_at: '2026-04-30T06:08:00Z'
+slug: scout-ai-raises-100m-to-deploy-vla-models-on-u-s-military-ve
+index: 4
+article: Defense startup Scout AI [raised $100 million in Series A funding](https://techcrunch.com/2026/04/29/coby-adcocks-scout-ai-raises-100-million-to-train-models-for-war-we-visited-its-bootcamp/)
+  led by Align Ventures and Draper Associates, on top of $11 million in contracts
+  from DARPA and the Department of Defense. The company, founded in 2024 by Colby
+  Adcock and Collin Otis, applies Vision Language Action (VLA) models—the same architecture
+  class driving consumer humanoid robots—to control military ground vehicles and drones
+  for logistics and autonomous operations missions. Their "Fury" model is currently
+  being tested with the U.S. Army's 1st Cavalry Division, with operational deployment
+  targeted for 2027; the founders argue real-world military interaction provides training
+  signal that internet-scraped data cannot replicate.
+citations:
+- title: Scout AI raises $100M to train models for war | TechCrunch
+  url: https://techcrunch.com/2026/04/29/coby-adcocks-scout-ai-raises-100-million-to-train-models-for-war-we-visited-its-bootcamp/

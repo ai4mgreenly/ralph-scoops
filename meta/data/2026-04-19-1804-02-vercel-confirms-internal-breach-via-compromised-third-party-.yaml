@@ -1,0 +1,22 @@
+---
+title: Vercel confirms internal breach via compromised third-party AI tool OAuth app
+collected_at: '2026-04-19T18:04:00Z'
+slug: vercel-confirms-internal-breach-via-compromised-third-party-
+index: 2
+article: Vercel [disclosed a security incident](https://vercel.com/kb/bulletin/vercel-april-2026-security-incident)
+  on April 19 in which attackers gained unauthorized access to internal systems by
+  exploiting a compromised Google Workspace OAuth application belonging to an unnamed
+  third-party AI tool, potentially affecting that tool's hundreds of users across
+  many organizations. The platform itself remained operational, though a limited subset
+  of customers was impacted; Vercel recommends rotating environment variables, particularly
+  any not marked "sensitive." A threat actor claiming affiliation with ShinyHunters
+  posted on hacking forums offering to sell access credentials, source code, and 580
+  employee records for $2 million, though actual ShinyHunters members publicly denied
+  involvement.
+citations:
+- title: Vercel April 2026 security incident | Vercel Knowledge Base
+  url: https://vercel.com/kb/bulletin/vercel-april-2026-security-incident
+- title: Vercel confirms breach as hackers claim to be selling stolen data - BleepingComputer
+  url: https://www.bleepingcomputer.com/news/security/vercel-confirms-breach-as-hackers-claim-to-be-selling-stolen-data/
+- title: Vercel Confirms Internal System Breach Linked to Third-Party AI Tool - Techweez
+  url: https://techweez.com/2026/04/19/vercel-data-breach-third-party-ai-tool/

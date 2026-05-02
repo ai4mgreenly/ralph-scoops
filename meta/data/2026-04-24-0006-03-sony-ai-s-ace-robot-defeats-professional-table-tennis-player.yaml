@@ -1,0 +1,27 @@
+---
+title: Sony AI's Ace robot defeats professional table tennis players, published in
+  Nature
+collected_at: '2026-04-24T00:06:00Z'
+slug: sony-ai-s-ace-robot-defeats-professional-table-tennis-player
+index: 3
+article: 'Sony AI''s [Ace robot](https://ai.sony/news/sony-ai-announces-breakthrough-research-in-real-world-artificial-intelligence-and-robotics)
+  became the first autonomous system to reach elite and professional level in a competitive
+  physical sport, with results [published on the cover of Nature](https://www.nature.com/articles/s41586-026-10338-5)
+  on April 23. Using nine cameras, event-based vision sensors, and model-free reinforcement
+  learning, Ace operates with an end-to-end latency of 20.2 milliseconds — roughly
+  11× faster than the ~230ms reaction time of elite human players. The robot won 3
+  of 5 matches against elite players in initial trials, and by March 2026 had defeated
+  world-ranked professional Miyuu Kihara (top 25). The research team cites implications
+  beyond sports: the perception-decision-action pipeline at this speed is relevant
+  to any physical AI problem requiring real-time response.'
+citations:
+- title: Outplaying elite table tennis players with an autonomous robot | Nature
+  url: https://www.nature.com/articles/s41586-026-10338-5
+- title: Sony AI Announces Breakthrough Research in Real-World AI and Robotics | Sony
+    AI
+  url: https://ai.sony/news/sony-ai-announces-breakthrough-research-in-real-world-artificial-intelligence-and-robotics
+- title: Sony AI builds the first robot to reach expert level in a sport | The Decoder
+  url: https://the-decoder.com/sony-ai-builds-the-first-robot-to-reach-expert-level-in-a-sport/
+- title: Sony AI's 'Ace' robot beats elite table tennis players in real matches |
+    Tech Startups
+  url: https://techstartups.com/2026/04/23/sony-ais-ace-robot-beats-elite-table-tennis-players-in-real-world-matches/

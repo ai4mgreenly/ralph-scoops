@@ -1,0 +1,22 @@
+---
+title: Anthropic Briefly Removes Claude Code from $20/Month Pro Plan in Undisclosed
+  A/B Test
+collected_at: '2026-04-22T18:05:00Z'
+slug: anthropic-briefly-removes-claude-code-from-20-month-pro-plan
+index: 2
+article: 'On April 22, Anthropic''s pricing page silently swapped the Claude Code
+  checkmark in the Pro column to an X, effectively restricting the coding agent to
+  the $100–$200/month Max plans—with no changelog entry or user email. Head of Growth
+  Amol Avasare later disclosed the change was a ["small test on ~2% of new prosumer
+  signups"](https://www.theregister.com/2026/04/22/anthropic_removes_claude_code_pro/),
+  driven by Claude Code sessions consuming far more tokens than legacy usage patterns
+  assumed. Developer backlash on Hacker News and social media was sharp; Anthropic
+  reverted the public-facing pricing page within hours, though the company confirmed
+  the experiment continued for the affected cohort. The incident surfaced a structural
+  tension: Max plans charge $100–$200/month while Claude Code sessions can burn through
+  token-equivalent value several times that per month.'
+citations:
+- title: Anthropic tests how devs react to yanking Claude Code from Pro plan
+  url: https://www.theregister.com/2026/04/22/anthropic_removes_claude_code_pro/
+- title: Is Claude Code going to cost $100/month? Probably not—it's all very confusing
+  url: https://simonwillison.net/2026/Apr/22/claude-code-confusion/

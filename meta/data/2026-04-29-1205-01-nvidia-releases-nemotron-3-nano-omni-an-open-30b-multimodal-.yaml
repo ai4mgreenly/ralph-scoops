@@ -1,0 +1,26 @@
+---
+title: NVIDIA Releases Nemotron 3 Nano Omni, an Open 30B Multimodal Model for Agentic
+  AI
+collected_at: '2026-04-29T12:05:00Z'
+slug: nvidia-releases-nemotron-3-nano-omni-an-open-30b-multimodal-
+index: 1
+article: NVIDIA released [Nemotron 3 Nano Omni](https://blogs.nvidia.com/blog/nemotron-3-nano-omni-multimodal-ai-agents/)
+  on April 28, a 30B-A3B hybrid mixture-of-experts open model that processes text,
+  images, audio, and video natively in a single system with a 256K-token context window
+  and 1920×1080 native image resolution. Unlike pipeline architectures that chain
+  separate perception models, the unified design maintains context across modalities
+  and achieves [up to 9x higher throughput](https://developer.nvidia.com/blog/nvidia-nemotron-3-nano-omni-powers-multimodal-agent-reasoning-in-a-single-efficient-open-model/)
+  than comparable open omni models on video and document workloads, while running
+  on 25 GB of RAM. The model is available through Hugging Face, OpenRouter, NVIDIA
+  NIM, and 25+ partner platforms, with early enterprise adopters including Foxconn,
+  Palantir, and Docusign.
+citations:
+- title: NVIDIA Launches Nemotron 3 Nano Omni Model, Unifying Vision, Audio and Language
+    for up to 9x More Efficient AI Agents
+  url: https://blogs.nvidia.com/blog/nemotron-3-nano-omni-multimodal-ai-agents/
+- title: NVIDIA Nemotron 3 Nano Omni Powers Multimodal Agent Reasoning in a Single
+    Efficient Open Model
+  url: https://developer.nvidia.com/blog/nvidia-nemotron-3-nano-omni-powers-multimodal-agent-reasoning-in-a-single-efficient-open-model/
+- title: 'Introducing NVIDIA Nemotron 3 Nano Omni: Long-Context Multimodal Intelligence
+    for Documents, Audio and Video Agents'
+  url: https://huggingface.co/blog/nvidia/nemotron-3-nano-omni-multimodal-intelligence

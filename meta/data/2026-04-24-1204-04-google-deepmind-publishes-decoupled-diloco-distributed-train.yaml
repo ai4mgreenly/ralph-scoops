@@ -1,0 +1,20 @@
+---
+title: 'Google DeepMind publishes Decoupled DiLoCo: distributed training on 0.84 Gbps
+  inter-datacenter bandwidth'
+collected_at: '2026-04-24T12:04:00Z'
+slug: google-deepmind-publishes-decoupled-diloco-distributed-train
+index: 4
+article: Google DeepMind [published Decoupled DiLoCo](https://deepmind.google/blog/decoupled-diloco/)
+  on April 23, a distributed training architecture that partitions large runs across
+  isolated compute islands communicating asynchronously rather than synchronously
+  across all chips. The approach cuts cross-datacenter bandwidth from 198 Gbps to
+  0.84 Gbps and maintains 88% useful training progress in high-failure environments
+  versus 27% for conventional synchronization — validated by training a 12-billion
+  parameter model across four US regions. The [accompanying paper](https://arxiv.org/abs/2604.21428)
+  demonstrates the method can mix hardware generations (TPU v6e and v5p) in a single
+  run with zero global downtime.
+citations:
+- title: 'Decoupled DiLoCo: Resilient, Distributed AI Training at Scale — Google DeepMind'
+  url: https://deepmind.google/blog/decoupled-diloco/
+- title: Decoupled DiLoCo for Resilient Distributed Pre-training (arXiv 2604.21428)
+  url: https://arxiv.org/abs/2604.21428

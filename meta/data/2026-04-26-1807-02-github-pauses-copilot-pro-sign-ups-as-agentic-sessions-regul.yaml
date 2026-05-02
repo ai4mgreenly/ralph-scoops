@@ -1,0 +1,23 @@
+---
+title: GitHub pauses Copilot Pro sign-ups as agentic sessions regularly exceed monthly
+  plan cost
+collected_at: '2026-04-26T18:07:00Z'
+slug: github-pauses-copilot-pro-sign-ups-as-agentic-sessions-regul
+index: 2
+article: On April 20, GitHub paused new subscriptions for Copilot Pro, Pro+, and Student
+  plans, citing a fundamental mismatch between flat-rate pricing and the compute demands
+  of agentic workflows. GitHub [stated](https://github.blog/news-insights/company-news/changes-to-github-copilot-individual-plans/)
+  that individual sessions "regularly consume far more resources" than a month's subscription
+  covers, with weekly compute costs roughly doubling since January 2026. The announcement
+  also removes Opus 4.5 and 4.6 from Pro+ plans and all Opus models from Pro plans,
+  with Opus 4.7 now exclusive to Pro+. Existing subscribers may cancel for a full
+  refund through May 20; Microsoft is transitioning the product toward token-based
+  billing.
+citations:
+- title: Changes to GitHub Copilot Individual plans — GitHub Blog
+  url: https://github.blog/news-insights/company-news/changes-to-github-copilot-individual-plans/
+- title: GitHub Pauses Copilot Pro Sign-ups Over Rising Compute Costs — Dataconomy
+  url: https://dataconomy.com/2026/04/21/github-pauses-copilot-pro-sign-ups-over-rising-compute-costs/
+- title: 'Exclusive: Microsoft To Shift GitHub Copilot Users To Token-Based Billing,
+    Tighten Rate Limits'
+  url: https://www.wheresyoured.at/news-microsoft-to-shift-github-copilot-users-to-token-based-billing-reduce-rate-limits-2/

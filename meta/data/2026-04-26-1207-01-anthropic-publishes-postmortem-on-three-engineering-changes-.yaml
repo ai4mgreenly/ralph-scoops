@@ -1,0 +1,26 @@
+---
+title: Anthropic publishes postmortem on three engineering changes that degraded Claude
+  Code for a month
+collected_at: '2026-04-26T12:07:00Z'
+slug: anthropic-publishes-postmortem-on-three-engineering-changes-
+index: 1
+article: 'Anthropic published a postmortem identifying three distinct changes behind
+  Claude Code''s month-long performance regression: a March 4 reduction in default
+  reasoning effort from "high" to "medium" to cut latency, a March 26 caching bug
+  that caused the model to discard session context on every subsequent turn (making
+  it appear forgetful and draining token budgets faster), and an April 16 system prompt
+  instruction capping responses at 25 words between tool calls—which produced a measurable
+  3% intelligence drop before being reverted in four days. All three issues were resolved
+  by April 20; Anthropic [reset usage limits](https://www.anthropic.com/engineering/april-23-postmortem)
+  for all subscribers and acknowledged it initially attributed the decline to user
+  behavior before issuing the full account. The delayed and initially dismissive response
+  drew sustained criticism, undercutting Anthropic''s positioning around transparency
+  relative to rivals.'
+citations:
+- title: An update on recent Claude Code quality reports
+  url: https://www.anthropic.com/engineering/april-23-postmortem
+- title: Anthropic says engineering missteps were behind Claude Code's monthlong decline
+    after weeks of user backlash
+  url: https://fortune.com/2026/04/24/anthropic-engineering-missteps-claude-code-performance-decline-user-backlash/
+- title: Anthropic admits it dumbed down Claude with 'upgrades'
+  url: https://www.theregister.com/2026/04/23/anthropic_says_it_has_fixed/

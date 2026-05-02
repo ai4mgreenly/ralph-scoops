@@ -1,0 +1,22 @@
+---
+title: Alibaba Releases Qwen3.6-Max-Preview, Claims Top Coding Benchmark Scores
+collected_at: '2026-04-22T00:05:00Z'
+slug: alibaba-releases-qwen3-6-max-preview-claims-top-coding-bench
+index: 2
+article: Alibaba released [Qwen3.6-Max-Preview](https://qwen.ai/blog?id=qwen3.6-max-preview)
+  on April 20, a proprietary hosted flagship model available via Qwen Studio and Alibaba
+  Cloud Model Studio. The model [ranked first across SWE-bench Pro, Terminal-Bench
+  2.0, SkillsBench, QwenClawBench, QwenWebBench, and SciCode](https://decrypt.co/364948/alibaba-qwen-3-6-max-preview-most-powerful-model),
+  outperforming Claude 4.5 on several agentic coding tasks. It supports a 256K-token
+  context window, accepts text input only at launch, carries no open weights, and
+  ships with a novel `preserve_thinking` feature that maintains reasoning traces across
+  multi-turn conversations—useful for autonomous coding agents. Alibaba described
+  it as a preview with further improvements expected.
+citations:
+- title: Qwen3.6-Max-Preview official blog
+  url: https://qwen.ai/blog?id=qwen3.6-max-preview
+- title: Alibaba Drops Qwen 3.6 Max Preview—Its Most Powerful Model Yet – Decrypt
+  url: https://decrypt.co/364948/alibaba-qwen-3-6-max-preview-most-powerful-model
+- title: Alibaba releases Qwen3.6-Max preview with stronger instruction-following
+    capabilities – CnTechPost
+  url: https://cntechpost.com/2026/04/20/alibaba-releases-qwen3-6-max-preview-stronger-instruction-following-capabilities/

@@ -1,0 +1,27 @@
+---
+title: Google Gemini adds personalized image generation via Google Photos integration
+collected_at: '2026-04-17T18:03:00Z'
+slug: google-gemini-adds-personalized-image-generation-via-google-
+index: 5
+article: Google rolled out [Personal Intelligence image generation](https://blog.google/innovation-and-ai/products/gemini-app/personal-intelligence-nano-banana/)
+  in the Gemini app, using its Nano Banana 2 model to pull from an opted-in user's
+  Google Photos library and generate personalized images without manual uploads or
+  detailed prompts. Users can ask things like "design my dream house" and the system
+  uses photo labels to incorporate likenesses of the user, friends, and pets; a Sources
+  view shows which photos shaped the output. The feature is opt-in and Google states
+  it does not directly train models on private Photos libraries, though limited prompt
+  and response data is used. Rollout is underway for Google AI Plus, Pro, and Ultra
+  subscribers in the US, with Chrome desktop and broader audiences to follow.
+citations:
+- title: Personalize your images in the Gemini app with Nano Banana & Google Photos
+    — Google Blog
+  url: https://blog.google/innovation-and-ai/products/gemini-app/personal-intelligence-nano-banana/
+- title: Gemini can now create personalized AI images by digging around in Google
+    Photos — Ars Technica
+  url: https://arstechnica.com/ai/2026/04/gemini-can-now-create-personalized-ai-images-by-digging-around-in-google-photos/
+- title: Gemini app using Personal Intelligence, Photos for tailored Nano Banana generation
+    — 9to5Google
+  url: https://9to5google.com/2026/04/16/gemini-photos-personal-intelligence/
+- title: Gemini can now pull from Google Photos to generate personalized images —
+    The Verge
+  url: https://www.theverge.com/tech/913202/gemini-personal-intelligence-images-nano-banana

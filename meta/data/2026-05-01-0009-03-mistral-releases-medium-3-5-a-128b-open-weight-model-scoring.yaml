@@ -1,0 +1,24 @@
+---
+title: Mistral Releases Medium 3.5, a 128B Open-Weight Model Scoring 77.6% on SWE-Bench
+  Verified
+collected_at: '2026-05-01T00:09:00Z'
+slug: mistral-releases-medium-3-5-a-128b-open-weight-model-scoring
+index: 3
+article: 'Mistral AI released [Mistral Medium 3.5](https://mistral.ai/news/vibe-remote-agents-mistral-medium-3-5),
+  its first flagship merged model: a dense 128B parameter system that combines instruction-following,
+  reasoning, and coding in a single set of weights with a 256k context window. The
+  model scores 77.6% on SWE-Bench Verified and 91.4 on the τ³-Telecom agentic benchmark,
+  ahead of Devstral 2 and Qwen3.5 397B A17B. Weights are released on [Hugging Face](https://huggingface.co/mistralai/Mistral-Medium-3.5-128B)
+  under a modified MIT license and can run on as few as four GPUs for self-hosting;
+  API pricing is $1.50 input / $7.50 output per million tokens. The model replaces
+  Devstral 2 as the default in Mistral''s Vibe coding agent and powers a new Work
+  mode in Le Chat for long-horizon tasks.'
+citations:
+- title: Remote agents in Vibe. Powered by Mistral Medium 3.5 — Mistral AI
+  url: https://mistral.ai/news/vibe-remote-agents-mistral-medium-3-5
+- title: mistralai/Mistral-Medium-3.5-128B — Hugging Face
+  url: https://huggingface.co/mistralai/Mistral-Medium-3.5-128B
+- title: Mistral Medium 3.5 model card — Mistral Docs
+  url: https://docs.mistral.ai/models/model-cards/mistral-medium-3-5-26-04
+- title: Mistral AI unveils Medium 3.5 model and Work Mode — Testing Catalog
+  url: https://www.testingcatalog.com/mistral-ai-unveils-medium-3-5-model-and-work-mode-for-le-chat/

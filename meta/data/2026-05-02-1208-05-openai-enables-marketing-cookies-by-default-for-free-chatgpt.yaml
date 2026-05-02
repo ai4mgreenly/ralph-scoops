@@ -1,0 +1,19 @@
+---
+title: OpenAI enables marketing cookies by default for free ChatGPT users
+collected_at: '2026-05-02T12:08:00Z'
+slug: openai-enables-marketing-cookies-by-default-for-free-chatgpt
+index: 5
+article: On April 30, 2026, OpenAI [automatically activated marketing cookies](https://the-decoder.com/chatgpt-now-tracks-users-for-ads-by-default-as-openai-looks-for-new-revenue/)
+  for free-tier ChatGPT users, sharing limited identifiers—cookie IDs and email addresses—with
+  advertising partners to run cross-site retargeting on platforms like Instagram.
+  Paid subscribers (Plus, Pro, Business, Enterprise) are not affected, and conversation
+  content is explicitly excluded from what is shared. Users can opt out under Settings
+  > Data Controls > Marketing Privacy in the app or via "Your Privacy Choices" on
+  the website. The change follows OpenAI's introduction of ads inside ChatGPT in February
+  2026 and reflects the economics of a user base that is more than 90% free-tier.
+citations:
+- title: ChatGPT now tracks users for ads by default as OpenAI looks for new revenue
+    | The Decoder
+  url: https://the-decoder.com/chatgpt-now-tracks-users-for-ads-by-default-as-openai-looks-for-new-revenue/
+- title: Cookie policy | OpenAI
+  url: https://openai.com/policies/cookie-policy/

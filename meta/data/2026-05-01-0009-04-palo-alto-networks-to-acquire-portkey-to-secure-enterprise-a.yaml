@@ -1,0 +1,21 @@
+---
+title: Palo Alto Networks to Acquire Portkey to Secure Enterprise AI Agent Deployments
+collected_at: '2026-05-01T00:09:00Z'
+slug: palo-alto-networks-to-acquire-portkey-to-secure-enterprise-a
+index: 4
+article: Palo Alto Networks [announced it will acquire Portkey](https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-to-acquire-portkey-to-secure-the-rise-of-ai-agents),
+  an AI gateway startup that processes trillions of tokens per month for enterprise
+  agent pipelines, inspecting agent actions, enforcing policies, and monitoring inter-agent
+  traffic. Portkey will be integrated into Prisma AIRS as the unified control plane
+  for AI agent security, forming the basis of what Palo Alto is calling a new Agentic
+  Endpoint Security category. The deal — Palo Alto's 12th Israeli cyber acquisition
+  since 2014 — is expected to close in Q4 fiscal 2026; terms were not disclosed.
+citations:
+- title: Palo Alto Networks to Acquire Portkey to Secure the Rise of AI Agents — Palo
+    Alto Networks
+  url: https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-to-acquire-portkey-to-secure-the-rise-of-ai-agents
+- title: Securing and Governing AI Agents At Scale Through A Unified AI Gateway —
+    Palo Alto Networks Blog
+  url: https://www.paloaltonetworks.com/blog/2026/04/securing-and-governing-ai-agents-at-scale-through-a-unified-ai-gateway/
+- title: Palo Alto Networks to acquire AI gateway firm Portkey — Investing.com
+  url: https://www.investing.com/news/company-news/palo-alto-networks-to-acquire-ai-gateway-firm-portkey-93CH-4651244

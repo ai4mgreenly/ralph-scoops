@@ -1,0 +1,23 @@
+---
+title: 'Stanford AI Index 2026: US-China gap nearly closed, safety incidents rising'
+collected_at: '2026-04-19T18:04:00Z'
+slug: stanford-ai-index-2026-us-china-gap-nearly-closed-safety-inc
+index: 1
+article: 'Stanford HAI''s ninth annual [AI Index report](https://hai.stanford.edu/ai-index/2026-ai-index-report),
+  released April 13, finds frontier model performance between the US and China within
+  2.7 percentage points — a gap that has essentially closed since 2023 — while global
+  AI investment reached a record $581 billion in 2025. Generative AI achieved 53%
+  population adoption within three years, faster than the PC or the internet, but
+  documented AI safety incidents rose to 362 from 233 in 2024. The report flags a
+  "jagged frontier": leading models can win International Mathematical Olympiad gold
+  medals but read analog clocks correctly only 51% of the time, and a 50-point trust
+  gap separates expert opinion (73% positive on AI''s workplace impact) from the general
+  public (23%).'
+citations:
+- title: The 2026 AI Index Report | Stanford HAI
+  url: https://hai.stanford.edu/ai-index/2026-ai-index-report
+- title: Stanford's AI Index for 2026 Shows the State of AI - IEEE Spectrum
+  url: https://spectrum.ieee.org/state-of-ai-index-2026
+- title: Stanford's AI Index 2026 shows rapid progress, growing safety concerns, and
+    declining public trust - The Decoder
+  url: https://the-decoder.com/stanfords-ai-index-2026-shows-rapid-progress-growing-safety-concerns-and-declining-public-trust/

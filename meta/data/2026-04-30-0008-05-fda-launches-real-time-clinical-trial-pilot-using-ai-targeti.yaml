@@ -1,0 +1,26 @@
+---
+title: FDA Launches Real-Time Clinical Trial Pilot Using AI, Targeting 20–40% Reduction
+  in Trial Duration
+collected_at: '2026-04-30T00:08:00Z'
+slug: fda-launches-real-time-clinical-trial-pilot-using-ai-targeti
+index: 5
+article: The FDA [announced a pilot program](https://www.axios.com/2026/04/29/fda-ai-track-clinical-trials-real-time)
+  using AI and cloud computing to receive continuous clinical trial data streams rather
+  than batch submissions at study endpoints, with AstraZeneca (a Phase 2 lymphoma
+  trial at MD Anderson and UPenn) and Amgen (a Phase 1b lung cancer trial) as the
+  first participants using the Paradigm Health platform. FDA Chief AI Officer Jeremy
+  Walsh said the approach could eliminate 20–40% of overall clinical trial time by
+  enabling real-time safety signal detection and adaptive dose decisions. The agency
+  also released a Request for Information for a broader expanded program, with final
+  selection criteria expected in July 2026, [per STAT News](https://www.statnews.com/2026/04/28/fda-real-time-clinical-trials-pilot-project-astrazeneca-amgen-cancer-drugs/).
+citations:
+- title: FDA to Use AI to Track Clinical Trials in Real Time — Axios
+  url: https://www.axios.com/2026/04/29/fda-ai-track-clinical-trials-real-time
+- title: FDA Testing Speedier Drug Development with Real-Time Clinical Trials — STAT
+    News
+  url: https://www.statnews.com/2026/04/28/fda-real-time-clinical-trials-pilot-project-astrazeneca-amgen-cancer-drugs/
+- title: FDA Unveils Plan for Real-Time Review of Clinical Trial Data, with AstraZeneca
+    and Amgen Already on Board — FierceBiotech
+  url: https://www.fiercebiotech.com/biotech/fda-unveils-plan-real-time-review-clinical-trial-data-astrazeneca-and-amgen-already-board
+- title: FDA to Pilot Real-Time Clinical Drug Trials Through Cloud and AI — GovExec
+  url: https://www.govexec.com/technology/2026/04/fda-pilot-real-time-clinical-drug-trials-cloud-ai/413199/

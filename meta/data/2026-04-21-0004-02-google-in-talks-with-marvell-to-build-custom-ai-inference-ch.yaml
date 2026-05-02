@@ -1,0 +1,23 @@
+---
+title: Google in talks with Marvell to build custom AI inference chips alongside Broadcom
+  TPU programme
+collected_at: '2026-04-21T00:04:00Z'
+slug: google-in-talks-with-marvell-to-build-custom-ai-inference-ch
+index: 2
+article: 'Google is negotiating with Marvell Technology to co-develop two custom chips
+  optimized for inference: a memory processing unit to complement existing TPUs, and
+  a next-generation TPU variant for lower-latency model serving, [according to The
+  Information](https://www.theinformation.com/articles/google-talks-marvell-build-new-ai-chips-inference).
+  Marvell would take a design-services role similar to MediaTek''s involvement in
+  Google''s seventh-generation Ironwood TPU, adding a third custom silicon partner
+  alongside Broadcom and MediaTek. [The Next Web notes](https://thenextweb.com/news/google-marvell-ai-chips-inference-tpu-broadcom)
+  that no contract has been signed and chip timelines mean any resulting product is
+  years from production; the effort supplements rather than replaces Ironwood, which
+  Google is already building in the millions. The move fits a broader strategy of
+  multi-vendor silicon supply to reduce GPU dependency.'
+citations:
+- title: Google in Talks With Marvell to Build New AI Chips for Inference — The Information
+  url: https://www.theinformation.com/articles/google-talks-marvell-build-new-ai-chips-inference
+- title: Google in talks with Marvell Technology to build new AI inference chips alongside
+    Broadcom TPU programme | The Next Web
+  url: https://thenextweb.com/news/google-marvell-ai-chips-inference-tpu-broadcom

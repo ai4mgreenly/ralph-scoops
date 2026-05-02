@@ -1,0 +1,26 @@
+---
+title: OpenAI releases ChatGPT Images 2.0 with text rendering and thinking mode
+collected_at: '2026-04-21T18:07:00Z'
+slug: openai-releases-chatgpt-images-2-0-with-text-rendering-and-t
+index: 1
+article: OpenAI launched ChatGPT Images 2.0 on April 21, 2026, making the [new model](https://openai.com/index/new-chatgpt-images-is-here/)
+  available to all users starting April 22. The model — backed by the `gpt-image-2`
+  API — produces images at up to 2K resolution with dramatically improved text rendering
+  including non-Latin scripts (Japanese, Korean, Hindi, Bengali) and an optional "thinking"
+  mode that lets the model search the web, generate multiple variants from one prompt,
+  and verify its own outputs before delivery. Paid subscribers get thinking mode;
+  free users get the standard version. [TechCrunch notes](https://techcrunch.com/2026/04/21/chatgpts-new-images-2-0-model-is-surprisingly-good-at-generating-text/)
+  the model handles dense text, UI elements, and multi-panel comic strips — content
+  that reliably broke previous image models — though complex generations take several
+  minutes rather than seconds.
+citations:
+- title: The new ChatGPT Images is here | OpenAI
+  url: https://openai.com/index/new-chatgpt-images-is-here/
+- title: ChatGPT's new Images 2.0 model is surprisingly good at generating text |
+    TechCrunch
+  url: https://techcrunch.com/2026/04/21/chatgpts-new-images-2-0-model-is-surprisingly-good-at-generating-text/
+- title: OpenAI unveils ChatGPT Images 2 image-gen model capable of magazine design
+    | 9to5Mac
+  url: https://9to5mac.com/2026/04/21/openai-unveiling-chatgpt-images-2-image-generation-model-watch-live-demo-here/
+- title: Images in ChatGPT are getting a major update | Axios
+  url: https://www.axios.com/2026/04/21/chatgpt-images-major-update

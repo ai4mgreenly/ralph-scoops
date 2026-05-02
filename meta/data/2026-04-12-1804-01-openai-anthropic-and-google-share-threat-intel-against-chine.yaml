@@ -1,0 +1,24 @@
+---
+title: OpenAI, Anthropic, and Google Share Threat Intel Against Chinese Model Distillation
+collected_at: '2026-04-12T18:04:00Z'
+slug: openai-anthropic-and-google-share-threat-intel-against-chine
+index: 1
+article: 'OpenAI, Anthropic, and Google began sharing threat intelligence through
+  the [Frontier Model Forum](https://www.bloomberg.com/news/articles/2026-04-06/openai-anthropic-google-unite-to-combat-model-copying-in-china)
+  to detect and counter adversarial distillation by Chinese AI firms. Anthropic identified
+  DeepSeek, Moonshot AI, and MiniMax as having generated over 16 million exchanges
+  via approximately 24,000 fraudulent accounts to extract training signal from Claude.
+  The collaboration is modeled on cybersecurity industry threat-sharing norms: when
+  one lab detects an attack pattern it flags it for the others. [The Japan Times](https://www.japantimes.co.jp/business/2026/04/07/tech/openai-anthropic-google-china-copy/)
+  and [The Decoder](https://the-decoder.com/openai-anthropic-and-google-team-up-against-unauthorized-chinese-model-copying/)
+  confirmed this marks the first time the Forum has been activated as an active counter-intelligence
+  operation against a named external adversary.'
+citations:
+- title: OpenAI, Anthropic, Google Unite to Combat Model Copying in China — Bloomberg
+  url: https://www.bloomberg.com/news/articles/2026-04-06/openai-anthropic-google-unite-to-combat-model-copying-in-china
+- title: OpenAI, Anthropic and Google cooperate to fend off Chinese bids to clone
+    models — The Japan Times
+  url: https://www.japantimes.co.jp/business/2026/04/07/tech/openai-anthropic-google-china-copy/
+- title: OpenAI, Anthropic and Google team up against unauthorized Chinese model copying
+    — The Decoder
+  url: https://the-decoder.com/openai-anthropic-and-google-team-up-against-unauthorized-chinese-model-copying/

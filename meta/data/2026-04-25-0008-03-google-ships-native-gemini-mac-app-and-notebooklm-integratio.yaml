@@ -1,0 +1,22 @@
+---
+title: Google ships native Gemini Mac app and NotebookLM integration in April 2026
+  app update
+collected_at: '2026-04-25T00:08:00Z'
+slug: google-ships-native-gemini-mac-app-and-notebooklm-integratio
+index: 3
+article: Google's tenth "Gemini Drops" release for April 2026 includes a [native macOS
+  app](https://blog.google/innovation-and-ai/products/gemini-app/gemini-app-now-on-mac-os/)
+  (launched April 15, available globally on macOS 15+, with an Option+Space system-wide
+  shortcut and screen-sharing support), a new Notebooks tab that integrates NotebookLM
+  directly into the Gemini app for project-level conversation and research management,
+  and Personal Intelligence going global — allowing users to connect Google apps for
+  personalized context — excluding EEA, Switzerland, UK, South Korea, Australia, and
+  Nigeria. The update also adds in-chat [3D visualization](https://blog.google/innovation-and-ai/products/gemini-app/gemini-drop-april-2026/)
+  for complex topics rendered interactively inside the conversation window.
+citations:
+- title: 'Gemini Drops: New updates to the Gemini app, April 2026'
+  url: https://blog.google/innovation-and-ai/products/gemini-app/gemini-drop-april-2026/
+- title: The Gemini App is now available on Mac OS
+  url: https://blog.google/innovation-and-ai/products/gemini-app/gemini-app-now-on-mac-os/
+- title: Google Launches Native Gemini AI App for Mac
+  url: https://www.macrumors.com/2026/04/15/google-gemini-mac-app/

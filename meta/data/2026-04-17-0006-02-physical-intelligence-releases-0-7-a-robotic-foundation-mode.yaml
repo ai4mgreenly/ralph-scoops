@@ -1,0 +1,22 @@
+---
+title: Physical Intelligence Releases π0.7, a Robotic Foundation Model That Generalizes
+  to Untrained Tasks
+collected_at: '2026-04-17T00:06:00Z'
+slug: physical-intelligence-releases-0-7-a-robotic-foundation-mode
+index: 2
+article: 'Physical Intelligence published [π0.7](https://www.pi.website/blog/pi07),
+  describing it as "a step-change in generalization" for robotic foundation models.
+  Unlike prior vision-language-action models, π0.7 demonstrates compositional generalization:
+  it can combine skills learned across different tasks and robot platforms to complete
+  jobs it was never explicitly trained on, such as using an air fryer or folding laundry
+  on an unseen robot arm. The model accepts language instructions, execution-quality
+  metadata, and visual subgoal images as prompts, and its laundry-folding performance
+  on a UR5e robot it had never seen matched zero-shot expert human teleoperators ([TechCrunch](https://techcrunch.com/2026/04/16/physical-intelligence-a-hot-robotics-startup-says-its-new-robot-brain-can-figure-out-tasks-it-was-never-taught/)).
+  The result is significant because it suggests robots could be deployed in new environments
+  and improved through plain-language coaching without retraining.'
+citations:
+- title: 'π0.7: A Steerable Robotic Foundation Model'
+  url: https://www.pi.website/blog/pi07
+- title: Physical Intelligence, a hot robotics startup, says its new robot brain can
+    figure out tasks it was never taught
+  url: https://techcrunch.com/2026/04/16/physical-intelligence-a-hot-robotics-startup-says-its-new-robot-brain-can-figure-out-tasks-it-was-never-taught/

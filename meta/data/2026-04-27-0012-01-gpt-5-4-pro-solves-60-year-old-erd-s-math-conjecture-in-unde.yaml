@@ -1,0 +1,24 @@
+---
+title: GPT-5.4 Pro Solves 60-Year-Old Erdős Math Conjecture in Under Two Hours
+collected_at: '2026-04-27T00:12:00Z'
+slug: gpt-5-4-pro-solves-60-year-old-erd-s-math-conjecture-in-unde
+index: 1
+article: 'In April 2026, OpenAI''s GPT-5.4 Pro solved [Erdős Problem #1196](https://www.erdosproblems.com/forum/thread/1196),
+  a conjecture about primitive sets posed in 1968 by Erdős, Sárközy, and Szemerédi,
+  completing a proof in roughly 80 minutes. The session was run by 23-year-old Liam
+  Price and Cambridge undergraduate Kevin Barreto; the model applied Markov chain
+  techniques via the von Mangoldt function—a connection human mathematicians had overlooked
+  for decades. Terence Tao called the result "a meaningful contribution" that "reveals
+  a previously undescribed connection between the anatomy of integers and Markov process
+  theory," and Oxford mathematician Jared Lichtman described it as the first AI result
+  at the level of Erdős''s Book, [as reported by Scientific American](https://www.scientificamerican.com/article/amateur-armed-with-chatgpt-vibe-maths-a-60-year-old-problem/).
+  The case is notable because the proof is genuinely novel—not a literature retrieval—and
+  was extended by Tao into the seed of a broader theory within 24 hours.'
+citations:
+- title: Amateur armed with ChatGPT 'vibe-maths' a 60-year-old problem
+  url: https://www.scientificamerican.com/article/amateur-armed-with-chatgpt-vibe-maths-a-60-year-old-problem/
+- title: OpenAI's GPT-5.4 Pro reportedly solves a longstanding open Erdős math problem
+    in under two hours
+  url: https://the-decoder.com/openais-gpt-5-4-pro-reportedly-solves-a-longstanding-open-erdos-math-problem-in-under-two-hours/
+- title: 'Erdős Problem #1196 — Discussion thread'
+  url: https://www.erdosproblems.com/forum/thread/1196

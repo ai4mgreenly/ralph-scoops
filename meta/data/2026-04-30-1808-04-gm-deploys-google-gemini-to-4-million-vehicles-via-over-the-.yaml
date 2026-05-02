@@ -1,0 +1,21 @@
+---
+title: GM Deploys Google Gemini to 4 Million Vehicles via Over-the-Air Update
+collected_at: '2026-04-30T18:08:00Z'
+slug: gm-deploys-google-gemini-to-4-million-vehicles-via-over-the-
+index: 4
+article: General Motors [announced](https://news.gm.com/home.detail.html/Pages/news/us/en/2026/apr/0428-Google-Gemini.html)
+  on April 28, 2026, that it is rolling out Google Gemini to approximately four million
+  model year 2022-and-newer Cadillac, Chevrolet, Buick, and GMC vehicles with Google
+  Built-in via an OTA update—one of the largest fleet deployments of a frontier LLM
+  to date. Gemini replaces Google Assistant with free-form conversational handling
+  that maintains context across multi-part queries and can answer vehicle-specific
+  questions using the car's own manual. GM describes this as an interim step toward
+  a proprietary vehicle AI assistant expected later in 2026.
+citations:
+- title: GM brings Google Gemini to millions of vehicles on the road — GM Newsroom
+  url: https://news.gm.com/home.detail.html/Pages/news/us/en/2026/apr/0428-Google-Gemini.html
+- title: Google's Gemini AI assistant is hitting the road in millions of vehicles
+    — TechCrunch
+  url: https://techcrunch.com/2026/04/30/googles-gemini-ai-assistant-is-hitting-the-road-in-millions-of-vehicles/
+- title: GM brings Gemini AI to 4 million vehicles via OTA — The Next Web
+  url: https://thenextweb.com/news/gm-google-gemini-four-million-vehicles-in-car-ai

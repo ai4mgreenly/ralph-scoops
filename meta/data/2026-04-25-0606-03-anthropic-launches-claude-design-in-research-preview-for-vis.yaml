@@ -1,0 +1,19 @@
+---
+title: Anthropic launches Claude Design in research preview for visual prototyping
+  and slides
+collected_at: '2026-04-25T06:06:00Z'
+slug: anthropic-launches-claude-design-in-research-preview-for-vis
+index: 3
+article: Anthropic Labs released [Claude Design](https://www.anthropic.com/news/claude-design-anthropic-labs)
+  on April 17 as a research preview for Pro, Max, Team, and Enterprise subscribers.
+  The tool — powered by Claude Opus 4.7 — generates prototypes, slides, and one-pagers
+  from text prompts, reads a team's codebase and design files to build a consistent
+  design system, and exports to Canva, PDF, PPTX, or standalone HTML. Finished designs
+  can be handed off to Claude Code in a single instruction. Anthropic positions it
+  as bridging the gap between an idea and a first visual artifact rather than replacing
+  dedicated design tools like Figma.
+citations:
+- title: Introducing Claude Design by Anthropic Labs
+  url: https://www.anthropic.com/news/claude-design-anthropic-labs
+- title: Anthropic launches Claude Design, a new product for creating quick visuals
+  url: https://techcrunch.com/2026/04/17/anthropic-launches-claude-design-a-new-product-for-creating-quick-visuals/

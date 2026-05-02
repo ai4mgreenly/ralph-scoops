@@ -1,0 +1,24 @@
+---
+title: OpenAI Expands Codex to General-Purpose Desktop Agent With Computer Use, Browser,
+  and Memory
+collected_at: '2026-04-23T06:07:00Z'
+slug: openai-expands-codex-to-general-purpose-desktop-agent-with-c
+index: 4
+article: OpenAI released a major Codex update on April 16, 2026 under the banner "Codex
+  for (almost) everything," transforming the app from an agentic coding tool into
+  a general-purpose AI workspace that can control a Mac desktop, browse the web via
+  an in-app browser, generate images with gpt-image-1.5, retain memory across sessions,
+  schedule future autonomous tasks, and connect to 90+ external services including
+  Jira, Microsoft 365, Notion, and Slack. Multiple agents can run in parallel on macOS
+  without interrupting the user's own work; Windows support was not announced. The
+  update arrived as OpenAI reported more than 3 million weekly active Codex developers—nearly
+  double the count from early March—and intensifies competition with Anthropic's Claude
+  Code.
+citations:
+- title: Codex for (almost) everything
+  url: https://openai.com/index/codex-for-almost-everything/
+- title: OpenAI takes aim at Anthropic with beefed-up Codex that gives it more power
+    over your desktop
+  url: https://techcrunch.com/2026/04/16/openai-takes-aim-at-anthropic-with-beefed-up-codex-that-gives-it-more-power-over-your-desktop/
+- title: OpenAI Codex Update Adds Computer Use, Image Generation, and Memory on Mac
+  url: https://www.macrumors.com/2026/04/16/openai-codex-mac-update/

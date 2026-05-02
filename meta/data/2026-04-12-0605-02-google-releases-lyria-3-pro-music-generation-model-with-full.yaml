@@ -1,0 +1,20 @@
+---
+title: Google releases Lyria 3 Pro music generation model with full-length song support
+collected_at: '2026-04-12T06:05:00Z'
+slug: google-releases-lyria-3-pro-music-generation-model-with-full
+index: 2
+article: Google DeepMind on March 25 released [Lyria 3 and Lyria 3 Pro](https://deepmind.google/models/lyria/),
+  its most capable music generation models to date. Lyria 3 (clip) generates up to
+  30-second tracks; Lyria 3 Pro produces full songs up to 3 minutes with structured
+  composition — intros, verses, choruses, and bridges — and multilingual vocals. Both
+  accept text and image prompts and embed SynthID watermarks in all output. The models
+  are available via the [Gemini API in paid preview](https://blog.google/innovation-and-ai/technology/developers-tools/lyria-3-developers/),
+  Google AI Studio, Vertex AI, and the Gemini app for paid subscribers.
+citations:
+- title: Lyria 3 — Google DeepMind
+  url: https://deepmind.google/models/lyria/
+- title: Lyria 3 expands to more Google products, adds more features — Google Blog
+  url: https://blog.google/innovation-and-ai/technology/ai/lyria-3-pro/
+- title: Build with Lyria 3, our newest music generation model — Google Developers
+    Blog
+  url: https://blog.google/innovation-and-ai/technology/developers-tools/lyria-3-developers/

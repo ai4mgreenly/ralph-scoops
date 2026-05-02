@@ -1,0 +1,24 @@
+---
+title: NVIDIA launches Ising, first open-source AI models for quantum error correction
+  and calibration
+collected_at: '2026-04-14T18:04:00Z'
+slug: nvidia-launches-ising-first-open-source-ai-models-for-quantu
+index: 1
+article: 'NVIDIA released [Ising](https://nvidianews.nvidia.com/news/nvidia-launches-ising-the-worlds-first-open-ai-models-to-accelerate-the-path-to-useful-quantum-computers)
+  on April 14, the first family of open-source AI models targeting practical quantum
+  computing. The suite has two components: Ising Calibration, a vision-language model
+  that automates quantum processor calibration and cuts turnaround from days to hours;
+  and Ising Decoding, 3D CNN models for real-time quantum error correction that are
+  up to 2.5× faster and 3× more accurate than the open-source pyMatching baseline.
+  Early adopters include IonQ, Infleqtion, Harvard, Fermilab, Sandia National Laboratories,
+  and roughly a dozen other labs and universities.'
+citations:
+- title: NVIDIA Launches Ising, the World's First Open AI Models to Accelerate the
+    Path to Useful Quantum Computers — NVIDIA Newsroom
+  url: https://nvidianews.nvidia.com/news/nvidia-launches-ising-the-worlds-first-open-ai-models-to-accelerate-the-path-to-useful-quantum-computers
+- title: NVIDIA Launches Ising, the World's First Open AI Models to Accelerate the
+    Path to Useful Quantum Computers — GlobeNewswire
+  url: https://www.globenewswire.com/news-release/2026/04/14/3273572/0/en/NVIDIA-Launches-Ising-the-World-s-First-Open-AI-Models-to-Accelerate-the-Path-to-Useful-Quantum-Computers
+- title: Nvidia unveils Ising AI models for quantum error correction and calibration
+    — SiliconANGLE
+  url: https://siliconangle.com/2026/04/14/nvidia-unveils-ising-ai-models-quantum-error-correction-calibration/

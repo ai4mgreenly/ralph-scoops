@@ -1,0 +1,19 @@
+---
+title: Anthropic launches Claude Code Routines in research preview
+collected_at: '2026-04-14T18:04:00Z'
+slug: anthropic-launches-claude-code-routines-in-research-preview
+index: 2
+article: Anthropic shipped [Routines](https://code.claude.com/docs/en/routines) as
+  a research preview on April 14, a Claude Code feature that packages a prompt, repository
+  access, and MCP connectors into automations that run on Anthropic-managed cloud
+  infrastructure. Routines support three trigger types — scheduled cadences (hourly
+  through weekly), API webhooks, and GitHub events such as pull request opens or workflow
+  completions — and run fully autonomously without requiring a local machine to be
+  online. Plan limits cap daily runs at 5 (Pro), 15 (Max), or 25 (Team/Enterprise);
+  extra usage can be enabled via metered overage.
+citations:
+- title: Automate work with routines — Claude Code Docs
+  url: https://code.claude.com/docs/en/routines
+- title: Anthropic adds routines to redesigned Claude Code, here's how it works —
+    9to5Mac
+  url: https://9to5mac.com/2026/04/14/anthropic-adds-repeatable-routines-feature-to-claude-code-heres-how-it-works/

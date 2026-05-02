@@ -1,0 +1,21 @@
+---
+title: Alibaba releases Qwen3.6-27B, a 27B dense open-weight model outperforming its
+  397B MoE on coding
+collected_at: '2026-04-23T00:05:00Z'
+slug: alibaba-releases-qwen3-6-27b-a-27b-dense-open-weight-model-o
+index: 4
+article: Alibaba's Qwen team released [Qwen3.6-27B](https://huggingface.co/Qwen/Qwen3.6-27B)
+  on April 22 under Apache 2.0—a 27-billion-parameter dense model with a 262,144-token
+  native context window (extensible to 1,010,000 with YaRN) and hybrid Gated DeltaNet/Gated
+  Attention architecture. Despite weighing roughly 55 GB versus the prior flagship's
+  807 GB, it outperforms the Qwen3.5-397B-A17B MoE on every major agentic coding benchmark,
+  posting 77.2% on SWE-bench Verified, 86.2% on MMLU-Pro, and 87.8% on GPQA Diamond.
+  It is available on Hugging Face and ModelScope in BF16 and FP8 variants.
+citations:
+- title: Qwen/Qwen3.6-27B on Hugging Face
+  url: https://huggingface.co/Qwen/Qwen3.6-27B
+- title: 'Alibaba Qwen Team Releases Qwen3.6-27B: A Dense Open-Weight Model Outperforming
+    397B MoE on Agentic Coding Benchmarks'
+  url: https://www.marktechpost.com/2026/04/22/alibaba-qwen-team-releases-qwen3-6-27b-a-dense-open-weight-model-outperforming-397b-moe-on-agentic-coding-benchmarks/
+- title: 'Qwen3.6-27B: Flagship-Level Coding in a 27B Dense Model'
+  url: https://simonwillison.net/2026/Apr/22/qwen36-27b/

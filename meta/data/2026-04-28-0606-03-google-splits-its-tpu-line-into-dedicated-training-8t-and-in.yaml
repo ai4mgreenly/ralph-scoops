@@ -1,0 +1,23 @@
+---
+title: Google splits its TPU line into dedicated training (8t) and inference (8i)
+  chips at Cloud Next
+collected_at: '2026-04-28T06:06:00Z'
+slug: google-splits-its-tpu-line-into-dedicated-training-8t-and-in
+index: 3
+article: 'Announced at Google Cloud Next on April 22, Google''s [eighth-generation
+  TPUs](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/eighth-generation-tpu-agentic-era/)
+  mark the first time it has split its flagship accelerator into two specialized chips:
+  the TPU 8t scales to 9,600-chip superpods with 2 petabytes of shared HBM and 121
+  ExaFlops for model training, while the TPU 8i prioritizes low-latency inference
+  with 384MB of on-chip SRAM (3× the prior generation) optimized for serving agentic
+  workloads. Google claims 80% better price-performance for the 8i and up to 2.8×
+  gain for the 8t versus the prior Ironwood generation. Both chips target availability
+  later in 2026 via Google''s AI Hypercomputer.'
+citations:
+- title: 'Our eighth generation TPUs: two chips for the agentic era — Google Blog'
+  url: https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/eighth-generation-tpu-agentic-era/
+- title: Google Cloud launches two new AI chips to compete with Nvidia — TechCrunch
+  url: https://techcrunch.com/2026/04/22/google-cloud-next-new-tpu-ai-chips-compete-with-nvidia/
+- title: Google unveils chips for AI training and inference in latest shot at Nvidia
+    — CNBC
+  url: https://www.cnbc.com/2026/04/22/google-launches-training-and-inference-tpus-in-latest-shot-at-nvidia.html

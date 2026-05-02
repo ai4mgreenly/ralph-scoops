@@ -1,0 +1,25 @@
+---
+title: Meta launches Muse Spark, first proprietary reasoning model under Alexandr
+  Wang
+collected_at: '2026-04-11T20:55:00Z'
+slug: meta-launches-muse-spark-first-proprietary-reasoning-model-u
+index: 2
+article: Meta debuted [Muse Spark](https://fortune.com/2026/04/08/meta-unveils-muse-spark-mark-zuckerberg-ai-push/),
+  its first model from Meta Superintelligence Labs and its first reasoning model,
+  nine months after hiring Alexandr Wang as chief AI officer via a $14.3 billion Scale
+  AI stake deal. The model scores 89.5% on GPQA Diamond and claims efficiency gains
+  of over an order of magnitude less compute than predecessor models, though Meta
+  acknowledged gaps in coding and long-horizon tasks. Unlike the Llama series, Muse
+  Spark is proprietary—rolling out across WhatsApp, Instagram, Facebook, and Ray-Ban
+  glasses with no public open-weight release planned.
+citations:
+- title: Meta unveils Muse Spark, its first new AI model since hiring Alexandr Wang
+    — Fortune
+  url: https://fortune.com/2026/04/08/meta-unveils-muse-spark-mark-zuckerberg-ai-push/
+- title: Meta debuts new AI model, attempting to catch Google, OpenAI after spending
+    billions — CNBC
+  url: https://www.cnbc.com/2026/04/08/meta-debuts-first-major-ai-model-since-14-billion-deal-to-bring-in-alexandr-wang.html
+- title: Meta to soon release first AI models from Superintelligence unit — Axios
+  url: https://www.axios.com/2026/04/06/meta-open-source-ai-models
+- title: Goodbye, Llama? Meta launches new proprietary AI model Muse Spark — VentureBeat
+  url: https://venturebeat.com/technology/goodbye-llama-meta-launches-new-proprietary-ai-model-muse-spark-first-since

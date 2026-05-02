@@ -1,0 +1,24 @@
+---
+title: Critical Command-Injection Flaws Found in MCP SDKs; Anthropic Declines Architectural
+  Fix
+collected_at: '2026-04-19T06:10:00Z'
+slug: critical-command-injection-flaws-found-in-mcp-sdks-anthropic
+index: 1
+article: Security researchers at Ox Security disclosed a [systemic vulnerability in
+  Anthropic's Model Context Protocol](https://www.ox.security/blog/the-mother-of-all-ai-supply-chains-critical-systemic-vulnerability-at-the-core-of-the-mcp/)
+  affecting the STDIO transport layer across Python, TypeScript, Java, and Rust SDKs,
+  enabling arbitrary OS command execution without authentication. The flaw affects
+  over 200 open-source projects with 150 million combined downloads, 7,000+ publicly
+  accessible servers, and an estimated 200,000 vulnerable instances; popular tools
+  including LangFlow, GPT Researcher, Windsurf, Claude Code, and Cursor are affected.
+  Anthropic characterized the behavior as "expected" and declined architectural changes,
+  instead releasing updated security guidance recommending caution around STDIO adapters
+  — a response researchers called insufficient. [The Register's coverage](https://www.theregister.com/2026/04/16/anthropic_mcp_design_flaw/)
+  notes 10+ high and critical CVEs have been issued for affected tools.
+citations:
+- title: The Mother of All AI Supply Chains – OX Security MCP Vulnerability Report
+  url: https://www.ox.security/blog/the-mother-of-all-ai-supply-chains-critical-systemic-vulnerability-at-the-core-of-the-mcp/
+- title: Anthropic MCP Design Flaw – The Register
+  url: https://www.theregister.com/2026/04/16/anthropic_mcp_design_flaw/
+- title: Systemic Flaw in MCP Exposes 150M+ Downloads – Infosecurity Magazine
+  url: https://www.infosecurity-magazine.com/news/systemic-flaw-mcp-expose-150/

@@ -1,0 +1,26 @@
+---
+title: Anthropic unveils Claude Mythos Preview with Project Glasswing cybersecurity
+  initiative
+collected_at: '2026-04-11T20:55:00Z'
+slug: anthropic-unveils-claude-mythos-preview-with-project-glasswi
+index: 1
+article: Anthropic released [Claude Mythos Preview](https://red.anthropic.com/2026/mythos-preview/),
+  a frontier model that autonomously finds and exploits zero-day vulnerabilities,
+  and launched [Project Glasswing](https://www.anthropic.com/glasswing) to deploy
+  it defensively. The model discovered thousands of high-severity flaws in major operating
+  systems and browsers—including bugs up to 27 years old—writing exploits in hours
+  that human pentesters estimated would take weeks. Anthropic is restricting public
+  access; 12 founding partners (Amazon, Apple, Google, Microsoft, CrowdStrike, and
+  others) receive controlled access under the initiative, backed by $100 million in
+  model credits and $4 million in open-source security donations.
+citations:
+- title: Claude Mythos Preview — red.anthropic.com
+  url: https://red.anthropic.com/2026/mythos-preview/
+- title: Project Glasswing — Anthropic
+  url: https://www.anthropic.com/glasswing
+- title: Anthropic debuts preview of powerful new AI model Mythos in new cybersecurity
+    initiative — TechCrunch
+  url: https://techcrunch.com/2026/04/07/anthropic-mythos-ai-model-preview-security/
+- title: Anthropic withholds Mythos Preview model because its hacking is too powerful
+    — Axios
+  url: https://www.axios.com/2026/04/07/anthropic-mythos-preview-cybersecurity-risks

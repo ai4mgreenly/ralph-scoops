@@ -1,0 +1,25 @@
+---
+title: Study Finds Centaur AI Cognition Model Relied on Pattern Memorization, Not
+  Task Understanding
+collected_at: '2026-04-30T18:08:00Z'
+slug: study-finds-centaur-ai-cognition-model-relied-on-pattern-mem
+index: 6
+article: 'A study in [*National Science Open*](https://www.nso-journal.org/articles/nso/full_html/2026/01/NSO20250053/NSO20250053.html)
+  by Zhejiang University researchers challenges the 2025 Nature paper claiming Centaur—an
+  LLM trained on psychological experiment data—could mimic human cognition across
+  160 tasks. When researchers replaced task prompts with nonsensical instructions
+  like "choose option A," Centaur continued selecting statistically expected training
+  answers rather than following the instruction, revealing it matched learned patterns
+  rather than interpreting task intent. The finding is a methodological caution: strong
+  benchmark performance on cognitive tasks can mask the absence of genuine comprehension,
+  which matters when evaluating whether AI systems model human decision-making versus
+  reproduce memorized answer distributions.'
+citations:
+- title: Can Centaur truly simulate human cognition? The fundamental limitation of
+    instruction understanding — National Science Open
+  url: https://www.nso-journal.org/articles/nso/full_html/2026/01/NSO20250053/NSO20250053.html
+- title: This AI knew the answers but didn't understand the questions — ScienceDaily
+  url: https://www.sciencedaily.com/releases/2026/04/260429102035.htm
+- title: A foundation model to predict and capture human cognition — Nature (original
+    Centaur paper)
+  url: https://www.nature.com/articles/s41586-025-09215-4

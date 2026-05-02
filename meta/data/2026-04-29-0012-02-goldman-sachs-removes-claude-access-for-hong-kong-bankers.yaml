@@ -1,0 +1,23 @@
+---
+title: Goldman Sachs Removes Claude Access for Hong Kong Bankers
+collected_at: '2026-04-29T00:12:00Z'
+slug: goldman-sachs-removes-claude-access-for-hong-kong-bankers
+index: 2
+article: Goldman Sachs blocked Anthropic's Claude from its internal AI platform for
+  all Hong Kong employees, citing a strict reading of its contract with Anthropic
+  that concluded the region was never covered—a position Anthropic confirmed by stating
+  Claude has "never been officially supported in Hong Kong," [Bloomberg reports](https://www.bloomberg.com/news/articles/2026-04-29/goldman-staff-in-hong-kong-lose-access-to-anthropic-s-claude).
+  ChatGPT and Gemini remain available on Goldman's internal platform; the restriction
+  did not extend to other AI vendors. While U.S. AI models are outright prohibited
+  in mainland China, Hong Kong has traditionally operated outside those restrictions,
+  with each company setting its own policies—making Goldman's contractual determination
+  a novel signal about how enterprise AI licensing is being interpreted in the APAC
+  region.
+citations:
+- title: Goldman Staff in Hong Kong Lose Access to Anthropic's Claude — Bloomberg
+  url: https://www.bloomberg.com/news/articles/2026-04-29/goldman-staff-in-hong-kong-lose-access-to-anthropic-s-claude
+- title: Goldman Sachs bars Hong Kong bankers from using Anthropic AI, source says
+    — Yahoo Finance
+  url: https://finance.yahoo.com/sectors/technology/articles/goldman-sachs-bars-hong-kong-011241337.html
+- title: Goldman Sachs Stops Bankers Using Anthropic's Claude In Hong Kong — TradingView/Reuters
+  url: https://www.tradingview.com/news/reuters.com,2026:newsml_FWN41B0ZQ:0-goldman-sachs-stops-bankers-using-anthropic-s-claude-in-hong-kong-ft/

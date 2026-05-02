@@ -1,0 +1,24 @@
+---
+title: Meta and Broadcom Sign Multi-Gigawatt MTIA Custom AI Chip Deal, Hock Tan Leaves
+  Meta Board
+collected_at: '2026-04-23T06:07:00Z'
+slug: meta-and-broadcom-sign-multi-gigawatt-mtia-custom-ai-chip-de
+index: 2
+article: Meta and Broadcom announced an expanded partnership on April 14, 2026 to
+  co-develop multiple generations of Meta's MTIA (Meta Training and Inference Accelerator)
+  custom AI silicon, with an initial commitment exceeding 1 gigawatt and a stated
+  roadmap to sustained multi-gigawatt deployment. The chips will be manufactured on
+  a 2nm process and built on Broadcom's XPU platform; Broadcom will also supply high-bandwidth
+  Ethernet networking for Meta's AI clusters. As part of the deal's scale, Broadcom
+  CEO Hock Tan transitioned off Meta's Board of Directors and into an advisory role.
+  The partnership extends through 2029 and covers both inference/recommendation workloads
+  and generative AI applications across Meta's apps.
+citations:
+- title: Meta Partners With Broadcom to Co-Develop Custom AI Silicon
+  url: https://about.fb.com/news/2026/04/meta-partners-with-broadcom-to-co-develop-custom-ai-silicon/
+- title: Broadcom Announces Extended Partnership with Meta to Deploy Technology to
+    Support Multi-Gigawatts of Meta's Custom Silicon, MTIA
+  url: https://investors.broadcom.com/news-releases/news-release-details/broadcom-announces-extended-partnership-meta-deploy-technology
+- title: Meta commits to 1 gigawatt of custom chips with Broadcom as Hock Tan decides
+    to leave board
+  url: https://www.cnbc.com/2026/04/14/meta-commits-to-one-gigawatt-of-custom-chips-with-broadcom-as-hock-tan-agrees-to-leave-board.html

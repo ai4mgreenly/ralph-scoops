@@ -1,0 +1,17 @@
+---
+title: Google Releases Gemini 3.1 Pro, Scores 77% on ARC-AGI-2
+collected_at: '2026-04-14T06:04:00Z'
+slug: google-releases-gemini-3-1-pro-scores-77-on-arc-agi-2
+index: 1
+article: Google launched [Gemini 3.1 Pro](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-1-pro/)
+  on February 19, 2026, rolling it out globally through the Gemini app and NotebookLM
+  in early April. The model scored 77.1% on ARC-AGI-2, up from 3 Pro's 31.1%, and
+  reached 80.6% on SWE-Bench Verified, nearly matching Anthropic's Claude Opus 4.6.
+  It supports a 1M-token context window with full multimodal input and is available
+  to Gemini Pro and Ultra subscribers, via the Gemini API, and through Vertex AI for
+  enterprise users.
+citations:
+- title: 'Gemini 3.1 Pro: A smarter model for your most complex tasks — Google Blog'
+  url: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-1-pro/
+- title: Google launches Gemini 3.1 Pro, an LLM for complex reasoning — Techzine
+  url: https://techzine.eu/news/applications/138941/google-launches-gemini-3-1-pro-an-llm-for-complex-reasoning/

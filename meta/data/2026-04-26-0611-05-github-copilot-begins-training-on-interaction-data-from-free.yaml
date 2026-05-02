@@ -1,0 +1,23 @@
+---
+title: GitHub Copilot begins training on interaction data from Free, Pro, and Pro+
+  users by default
+collected_at: '2026-04-26T06:11:00Z'
+slug: github-copilot-begins-training-on-interaction-data-from-free
+index: 5
+article: A [GitHub data policy update](https://github.blog/news-insights/company-news/updates-to-github-copilot-interaction-data-usage-policy/)
+  that took effect April 24, 2026, allows GitHub to use prompts, outputs, code snippets,
+  filenames, and repository structure from Copilot Free, Pro, and Pro+ users to train
+  AI models unless users actively opt out in settings at /settings/copilot/features.
+  Copilot Business and Enterprise users are excluded, and users who had already opted
+  out of product-improvement data collection retain that preference. The data may
+  be shared with GitHub's corporate affiliates including Microsoft but not with third-party
+  AI model providers.
+citations:
+- title: Updates to GitHub Copilot interaction data usage policy — GitHub Blog
+  url: https://github.blog/news-insights/company-news/updates-to-github-copilot-interaction-data-usage-policy/
+- title: 'Updates to our Privacy Statement and Terms of Service: How we use your data
+    — GitHub Changelog'
+  url: https://github.blog/changelog/2026-03-25-updates-to-our-privacy-statement-and-terms-of-service-how-we-use-your-data/
+- title: 'FAQ: Privacy Statement update on Copilot data use for model training — GitHub
+    Community'
+  url: https://github.com/orgs/community/discussions/188488

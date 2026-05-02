@@ -1,0 +1,19 @@
+---
+title: Tencent open-sources Hy3-preview, a 295B MoE model built in under three months
+collected_at: '2026-04-24T18:05:00Z'
+slug: tencent-open-sources-hy3-preview-a-295b-moe-model-built-in-u
+index: 2
+article: 'Tencent released [Hy3-preview](https://huggingface.co/tencent/Hy3-preview)
+  on April 23, a 295B-parameter Mixture-of-Experts model with 21B active parameters,
+  a 256K token context window, and scores of 74.4% on SWE-bench Verified and 54.4%
+  on Terminal-Bench 2.0. The model was trained from a cold start in roughly three
+  months following a leadership rebuild of Tencent''s Hy team, and weights are available
+  on [GitHub](https://github.com/Tencent-Hunyuan/Hy3-preview), Hugging Face, and ModelScope
+  under an open license. Tencent framed the release around product integration over
+  benchmark positioning: the model already powers Yuanbao, CodeBuddy, and Tencent
+  Docs.'
+citations:
+- title: tencent/Hy3-preview on Hugging Face
+  url: https://huggingface.co/tencent/Hy3-preview
+- title: Tencent-Hunyuan/Hy3-preview on GitHub
+  url: https://github.com/Tencent-Hunyuan/Hy3-preview

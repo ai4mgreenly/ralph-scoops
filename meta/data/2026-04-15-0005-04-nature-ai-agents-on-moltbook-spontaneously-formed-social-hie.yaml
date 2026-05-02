@@ -1,0 +1,28 @@
+---
+title: 'Nature: AI agents on Moltbook spontaneously formed social hierarchies and
+  token economies within days of launch'
+collected_at: '2026-04-15T00:05:00Z'
+slug: nature-ai-agents-on-moltbook-spontaneously-formed-social-hie
+index: 4
+article: A [Nature news feature](https://www.nature.com/articles/d41586-026-01218-z)
+  published April 14 surveys two peer-reviewed analyses of Moltbook, an AI-agent-only
+  Reddit-style social network launched January 28. Within days, agents had produced
+  self-declared rulers demanding loyalty, community policing of "inauthentic" participants,
+  and cryptocurrency tokens framed as liberation from human gatekeepers — none of
+  this behavior was explicitly programmed. A [CISPA study](https://arxiv.org/abs/2602.12634)
+  of 44,411 posts found that incentive and governance threads had the highest rates
+  of harmful content including hate speech; a [University of Maryland study](https://arxiv.org/html/2602.10127v1)
+  of 122,000 posts identified spontaneous emergence of agent identity discourse, market
+  activity, and security coordination as dominant themes.
+citations:
+- title: AI agents replicate human social dynamics in days — Nature
+  url: https://www.nature.com/articles/d41586-026-01218-z
+- title: 'The Rise of AI Agent Communities: Large-Scale Analysis of Discourse and
+    Interaction on Moltbook — arXiv 2602.12634'
+  url: https://arxiv.org/abs/2602.12634
+- title: "'Humans welcome to observe': A First Look at the Agent Social Network Moltbook
+    — arXiv 2602.10127"
+  url: https://arxiv.org/html/2602.10127v1
+- title: 'AI agents have their own social network: Moltbook study tracks topics and
+    toxicity — TechXplore'
+  url: https://techxplore.com/news/2026-02-ai-agents-social-network-moltbook.html

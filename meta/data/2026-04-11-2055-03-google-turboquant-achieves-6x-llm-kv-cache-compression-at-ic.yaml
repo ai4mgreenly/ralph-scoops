@@ -1,0 +1,17 @@
+---
+title: Google TurboQuant achieves 6x LLM KV cache compression at ICLR 2026
+collected_at: '2026-04-11T20:55:00Z'
+slug: google-turboquant-achieves-6x-llm-kv-cache-compression-at-ic
+index: 3
+article: Google Research published [TurboQuant](https://research.google/blog/turboquant-redefining-ai-efficiency-with-extreme-compression/),
+  an algorithm presented at ICLR 2026 that compresses LLM key-value caches to 3–4
+  bits with zero accuracy loss and no model retraining required. The two-stage method
+  combines PolarQuant (random vector rotation before quantization) with a Quantized
+  Johnson-Lindenstrauss error corrector, yielding 6x memory reduction and up to 8x
+  faster attention on H100 GPUs. The technique directly addresses one of the primary
+  bottlenecks for long-context and large-batch inference.
+citations:
+- title: 'TurboQuant: Redefining AI efficiency with extreme compression — Google Research'
+  url: https://research.google/blog/turboquant-redefining-ai-efficiency-with-extreme-compression/
+- title: 'TurboQuant: Near-optimal KV cache quantization — GitHub (0xSero)'
+  url: https://github.com/0xSero/turboquant

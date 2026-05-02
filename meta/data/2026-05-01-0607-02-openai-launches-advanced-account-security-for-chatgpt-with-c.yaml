@@ -1,0 +1,21 @@
+---
+title: OpenAI launches Advanced Account Security for ChatGPT with custom Yubico hardware
+  keys
+collected_at: '2026-05-01T06:07:00Z'
+slug: openai-launches-advanced-account-security-for-chatgpt-with-c
+index: 2
+article: OpenAI introduced Advanced Account Security on April 30, an opt-in program
+  targeting high-risk users — journalists, researchers, political dissidents — that
+  requires two passkeys or hardware security keys to log in and permanently disables
+  password-based recovery. [Custom co-branded YubiKeys](https://www.yubico.com/press-releases/openai-and-yubico-partner-to-bring-custom-phishing-resistant-yubikeys-to-openai-users/)
+  (a C NFC and a C Nano) are sold as a $68 two-pack, roughly half the retail price
+  of comparable hardware. OpenAI's CISO framed the move as extending internally used
+  protections to the broader user base; Yubico's CEO described it as "a new model
+  for phishing-resistant security at scale for the AI ecosystem."
+citations:
+- title: OpenAI and Yubico Partner to Bring Custom Phishing-Resistant YubiKeys to
+    OpenAI Users — Yubico
+  url: https://www.yubico.com/press-releases/openai-and-yubico-partner-to-bring-custom-phishing-resistant-yubikeys-to-openai-users/
+- title: OpenAI announces new advanced security for ChatGPT accounts, including a
+    partnership with Yubico — TechCrunch
+  url: https://techcrunch.com/2026/04/30/openai-announces-new-advanced-security-for-chatgpt-accounts-including-a-partnership-with-yubico/

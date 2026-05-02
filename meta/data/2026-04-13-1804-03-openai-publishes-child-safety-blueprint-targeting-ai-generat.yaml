@@ -1,0 +1,21 @@
+---
+title: OpenAI Publishes Child Safety Blueprint Targeting AI-Generated CSAM
+collected_at: '2026-04-13T18:04:00Z'
+slug: openai-publishes-child-safety-blueprint-targeting-ai-generat
+index: 3
+article: 'OpenAI on April 8 [published a Child Safety Blueprint](https://openai.com/index/introducing-child-safety-blueprint/)
+  outlining three priorities: modernizing laws to cover AI-generated and altered child
+  sexual abuse material, improving provider reporting and coordination with law enforcement,
+  and embedding safety-by-design into AI systems from the ground up. The framework
+  was developed in consultation with NCMEC, the Attorney General Alliance, and child-safety
+  nonprofit Thorn. The move comes amid a [reported 14% rise in AI-generated CSAM cases](https://techcrunch.com/2026/04/08/openai-releases-a-new-safety-blueprint-to-address-the-rise-in-child-sexual-exploitation/)
+  in the first half of 2025, with the Internet Watch Foundation logging over 8,000
+  such cases in that period.'
+citations:
+- title: Introducing the Child Safety Blueprint | OpenAI
+  url: https://openai.com/index/introducing-child-safety-blueprint/
+- title: OpenAI releases a new safety blueprint to address the rise in child sexual
+    exploitation | TechCrunch
+  url: https://techcrunch.com/2026/04/08/openai-releases-a-new-safety-blueprint-to-address-the-rise-in-child-sexual-exploitation/
+- title: OpenAI's Child Safety Blueprint Targets AI-linked Risks To Minors | Dataconomy
+  url: https://dataconomy.com/2026/04/09/openais-child-safety-blueprint-targets-ai-linked-risks-to-minors/

@@ -1,0 +1,19 @@
+---
+title: Roblox Studio goes agentic with planning, procedural building, and automated
+  testing
+collected_at: '2026-04-16T12:04:00Z'
+slug: roblox-studio-goes-agentic-with-planning-procedural-building
+index: 2
+article: Roblox [announced agentic upgrades](https://about.roblox.com/newsroom/2026/04/roblox-studio-going-agentic)
+  to its Studio AI assistant, adding a Planning Mode that analyzes a game's code and
+  data model to produce editable multi-step plans, Procedural Model Generation for
+  code-driven 3D asset placement, and a beta Testing Agent that simulates player behavior
+  and feeds results back into planning loops. The company says 44% of its top 1,000
+  creators already use Roblox Assistant or third-party AI tools via MCP. Future roadmap
+  items include parallel agent execution and cloud-based long-running workflows.
+citations:
+- title: Roblox Studio is Going Agentic — Roblox Newsroom
+  url: https://about.roblox.com/newsroom/2026/04/roblox-studio-going-agentic
+- title: Roblox's AI assistant gets new agentic tools to plan, build, and test games
+    — TechCrunch
+  url: https://techcrunch.com/2026/04/16/robloxs-ai-assistant-gets-new-agentic-tools-to-plan-build-and-test-games/

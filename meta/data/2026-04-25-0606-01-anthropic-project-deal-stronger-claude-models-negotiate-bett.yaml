@@ -1,0 +1,17 @@
+---
+title: 'Anthropic Project Deal: stronger Claude models negotiate better outcomes,
+  but users don''t notice'
+collected_at: '2026-04-25T06:06:00Z'
+slug: anthropic-project-deal-stronger-claude-models-negotiate-bett
+index: 1
+article: Anthropic ran an internal marketplace experiment (published April 24) where
+  69 employees had Claude agents buy and sell personal belongings via Slack — without
+  human intervention. [Opus-powered agents](https://www.anthropic.com/features/project-deal)
+  completed roughly two additional deals per user and extracted ~$2.68 more per item
+  sold compared to weaker Haiku agents, yet participants using Haiku reported identical
+  satisfaction and fairness scores — a result Anthropic calls a "perception gap."
+  The experiment completed 186 deals totaling over $4,000; prompting agents to negotiate
+  aggressively produced no statistically significant improvement either way.
+citations:
+- title: 'Project Deal: our Claude-run marketplace experiment'
+  url: https://www.anthropic.com/features/project-deal

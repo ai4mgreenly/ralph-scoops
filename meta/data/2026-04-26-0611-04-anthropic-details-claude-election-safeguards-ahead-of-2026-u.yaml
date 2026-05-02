@@ -1,0 +1,16 @@
+---
+title: Anthropic details Claude election safeguards ahead of 2026 US midterms
+collected_at: '2026-04-26T06:11:00Z'
+slug: anthropic-details-claude-election-safeguards-ahead-of-2026-u
+index: 4
+article: Anthropic published an update on April 24 detailing how Claude is prepared
+  for the 2026 US midterm election cycle, including [evaluation results and new guardrails](https://www.anthropic.com/news/election-safeguards-update).
+  Opus 4.7 and Sonnet 4.6 scored 95% and 96% on political impartiality evaluations
+  and responded appropriately to 100% and 99.8% of election-misuse test prompts; both
+  models refused nearly every task in a new category of test that simulated autonomous
+  influence operations — multi-step campaigns run without human prompting. Election-related
+  queries now surface a TurboVote banner, and Anthropic is partnering with The Future
+  of Free Speech and the Collective Intelligence Project on broader behavioral review.
+citations:
+- title: An update on our election safeguards — Anthropic
+  url: https://www.anthropic.com/news/election-safeguards-update

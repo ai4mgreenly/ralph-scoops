@@ -1,0 +1,23 @@
+---
+title: Meta to Record Employee Keystrokes and Mouse Movements to Train AI Models
+collected_at: '2026-04-22T00:05:00Z'
+slug: meta-to-record-employee-keystrokes-and-mouse-movements-to-tr
+index: 3
+article: Meta is rolling out an internal tool called Model Capability Initiative (MCI)
+  that [captures employees' mouse movements, clicks, keystrokes, and periodic screen
+  snapshots](https://techcrunch.com/2026/04/21/meta-will-record-employees-keystrokes-and-use-it-to-train-its-ai-models/)
+  while they work in certain apps, with the data used to train computer-use AI agents.
+  The company says safeguards protect sensitive content and the data will not be used
+  for performance evaluations. The move reflects a broader race to build training
+  sets for AI that can operate computers autonomously, following similar data-collection
+  approaches by other labs mining Slack archives and old startup communications.
+citations:
+- title: Meta will record employees' keystrokes and use it to train its AI models
+    – TechCrunch
+  url: https://techcrunch.com/2026/04/21/meta-will-record-employees-keystrokes-and-use-it-to-train-its-ai-models/
+- title: Meta Plans to Turn Its Employees' Clicks and Keystrokes into AI Training
+    Data – Gizmodo
+  url: https://gizmodo.com/meta-plans-to-turn-its-employees-clicks-and-keystrokes-into-ai-training-data-2000749176
+- title: Meta will start tracking employees' screens and keystrokes to train AI tools
+    – Fortune
+  url: https://fortune.com/2026/04/21/meta-will-start-tracking-employees-screens-and-keystrokes-to-train-ai/

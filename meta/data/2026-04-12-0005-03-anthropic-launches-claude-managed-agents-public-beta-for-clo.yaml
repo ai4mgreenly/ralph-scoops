@@ -1,0 +1,22 @@
+---
+title: Anthropic launches Claude Managed Agents public beta for cloud-hosted agent
+  deployment
+collected_at: '2026-04-12T00:05:00Z'
+slug: anthropic-launches-claude-managed-agents-public-beta-for-clo
+index: 3
+article: Anthropic launched Claude Managed Agents on April 8, 2026, a hosted platform
+  that handles containerization, sandboxing, state management, and error recovery
+  so developers can ship production agents without building that infrastructure themselves.
+  The [underlying architecture](https://www.anthropic.com/engineering/managed-agents)
+  decouples the model harness from execution sandboxes so each component can be upgraded
+  independently, with time-to-first-token dropping ~60% at p50. Pricing is standard
+  Claude API token rates plus $0.08 per session-hour; early customers include Notion,
+  Rakuten, and Asana, several of which have already shipped agent-powered features.
+  Anthropic claims the service reduces time-to-production from months to days.
+citations:
+- title: 'Scaling Managed Agents: Decoupling the brain from the hands — Anthropic
+    Engineering'
+  url: https://www.anthropic.com/engineering/managed-agents
+- title: Anthropic launches Claude Managed Agents to speed up AI agent development
+    — SiliconANGLE
+  url: https://siliconangle.com/2026/04/08/anthropic-launches-claude-managed-agents-speed-ai-agent-development/

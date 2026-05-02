@@ -1,0 +1,23 @@
+---
+title: Amazon Bedrock AgentCore Adds Managed Harness, CLI, and Pre-Built Skills for
+  AI Agents
+collected_at: '2026-04-27T18:11:00Z'
+slug: amazon-bedrock-agentcore-adds-managed-harness-cli-and-pre-bu
+index: 2
+article: 'AWS on April 22 added three features to [Bedrock AgentCore](https://aws.amazon.com/about-aws/whats-new/2026/04/agentcore-new-features-to-build-agents-faster/):
+  a managed harness (preview) that deploys a working agent in three API calls with
+  no orchestration code, handling compute, authentication, and persistent filesystem
+  automatically—including mid-task suspend and resume; an infrastructure-as-code CLI
+  supporting CDK (Terraform coming) for promoting prototypes to production; and pre-built
+  skills giving coding assistants up-to-date AgentCore guidance. The [managed harness
+  reduces setup from days to minutes](https://aws.amazon.com/blogs/machine-learning/get-to-your-first-working-agent-in-minutes-announcing-new-features-in-amazon-bedrock-agentcore/),
+  while the skills initially ship for Kiro Power with Claude Code, Codex, and Cursor
+  support following the next week. All features are available at no additional charge
+  across 14 AWS regions.'
+citations:
+- title: 'Get to your first working agent in minutes: Announcing new features in Amazon
+    Bedrock AgentCore'
+  url: https://aws.amazon.com/blogs/machine-learning/get-to-your-first-working-agent-in-minutes-announcing-new-features-in-amazon-bedrock-agentcore/
+- title: Amazon Bedrock AgentCore adds new features to help developers build agents
+    faster
+  url: https://aws.amazon.com/about-aws/whats-new/2026/04/agentcore-new-features-to-build-agents-faster/

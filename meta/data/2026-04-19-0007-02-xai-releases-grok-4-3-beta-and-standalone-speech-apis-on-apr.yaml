@@ -1,0 +1,31 @@
+---
+title: xAI Releases Grok 4.3 Beta and Standalone Speech APIs on April 17
+collected_at: '2026-04-19T00:07:00Z'
+slug: xai-releases-grok-4-3-beta-and-standalone-speech-apis-on-apr
+index: 2
+article: 'xAI released two distinct products on April 17: [Grok 4.3 beta](https://piunikaweb.com/2026/04/17/xai-grok-4-3-beta-supergrok-heavy/),
+  available exclusively to SuperGrok Heavy subscribers at $300/month, adds native
+  PDF generation, PowerPoint slide creation, spreadsheet output, and video input over
+  the prior Grok 4.20, along with a 2-million-token context window and expanded Grok
+  Computer desktop automation access. Separately, xAI launched standalone [Speech-to-Text](https://docs.x.ai/developers/model-capabilities/audio/speech-to-text)
+  and [Text-to-Speech APIs](https://docs.x.ai/developers/model-capabilities/audio/text-to-speech),
+  pricing STT at $0.10/hour batch and $0.20/hour streaming across 25 languages with
+  speaker diarization, and TTS at $4.20 per million characters with five named voices
+  and prosody control tags—rates positioned to undercut ElevenLabs, Deepgram, and
+  AssemblyAI. The audio APIs draw on the same technology powering Grok Voice, Tesla
+  in-car assistants, and Starlink customer support. A persistent lack of memory across
+  sessions remains a noted gap for the heavy-tier model.'
+citations:
+- title: xAI rolls out Grok 4.3 beta for SuperGrok Heavy subscribers — PiunikaWeb
+  url: https://piunikaweb.com/2026/04/17/xai-grok-4-3-beta-supergrok-heavy/
+- title: 'Grok 4.3 Beta Is Live: Features, Review & Is $300 Worth It? — Build Fast
+    With AI'
+  url: https://www.buildfastwithai.com/blogs/grok-4-3-beta-features-review
+- title: xAI Release Notes — xAI Docs
+  url: https://docs.x.ai/developers/release-notes
+- title: Text to Speech — xAI Docs
+  url: https://docs.x.ai/developers/model-capabilities/audio/text-to-speech
+- title: Speech to Text — xAI Docs
+  url: https://docs.x.ai/developers/model-capabilities/audio/speech-to-text
+- title: xAI Release Notes April 2026 — Releasebot
+  url: https://releasebot.io/updates/xai

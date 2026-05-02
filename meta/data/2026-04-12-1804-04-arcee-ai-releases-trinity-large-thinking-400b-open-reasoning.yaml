@@ -1,0 +1,20 @@
+---
+title: 'Arcee AI Releases Trinity-Large-Thinking: 400B Open Reasoning Model at $0.90/M
+  Output Tokens'
+collected_at: '2026-04-12T18:04:00Z'
+slug: arcee-ai-releases-trinity-large-thinking-400b-open-reasoning
+index: 4
+article: 'Arcee AI released [Trinity-Large-Thinking](https://www.arcee.ai/blog/trinity-large-thinking)
+  on April 1 — a 400B sparse MoE reasoning model under Apache 2.0 that activates only
+  13B parameters per token. It ranks #2 on PinchBench (91.9 vs. Claude Opus 4.6''s
+  93.3) while priced at $0.90 per million output tokens, roughly 96% cheaper than
+  Opus 4.6''s $25/M. [VentureBeat](https://venturebeat.com/technology/arcees-new-open-source-trinity-large-thinking-is-the-rare-powerful-u-s-made)
+  notes it is built specifically for long-horizon agent loops and multi-turn tool
+  calling rather than pure benchmark performance, supporting a 262K-token context
+  window.'
+citations:
+- title: 'Trinity-Large-Thinking: Scaling an Open Source Frontier Agent — Arcee AI'
+  url: https://www.arcee.ai/blog/trinity-large-thinking
+- title: 'Arcee''s Trinity-Large-Thinking: powerful U.S.-made AI model for enterprise
+    download — VentureBeat'
+  url: https://venturebeat.com/technology/arcees-new-open-source-trinity-large-thinking-is-the-rare-powerful-u-s-made

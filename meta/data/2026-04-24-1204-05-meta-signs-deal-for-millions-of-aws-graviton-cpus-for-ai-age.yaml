@@ -1,0 +1,17 @@
+---
+title: Meta signs deal for millions of AWS Graviton CPUs for AI agent inference
+collected_at: '2026-04-24T12:04:00Z'
+slug: meta-signs-deal-for-millions-of-aws-graviton-cpus-for-ai-age
+index: 5
+article: 'Amazon [announced on April 24](https://techcrunch.com/2026/04/24/in-another-wild-turn-for-ai-chips-meta-signs-deal-for-millions-of-amazon-ai-cpus/)
+  that Meta has signed a deal for millions of AWS Graviton ARM-based CPUs — not GPUs
+  — to power AI agent workloads including real-time reasoning, code execution, and
+  multi-step agent coordination. The deal signals a growing split in AI infrastructure:
+  GPUs dominate model training, but agentic workloads favor high-core-count CPUs optimized
+  for latency-sensitive tasks. Amazon framed the deal as a competitive win against
+  Nvidia''s Vera CPU and Google Cloud, which holds a separate multi-billion-dollar
+  cloud agreement with Meta from 2025.'
+citations:
+- title: In another wild turn for AI chips, Meta signs deal for millions of Amazon
+    AI CPUs
+  url: https://techcrunch.com/2026/04/24/in-another-wild-turn-for-ai-chips-meta-signs-deal-for-millions-of-amazon-ai-cpus/

@@ -1,0 +1,19 @@
+---
+title: Hacktivist group 313 Team takes down Ubuntu and Canonical infrastructure for
+  20+ hours
+collected_at: '2026-05-02T00:06:00Z'
+slug: hacktivist-group-313-team-takes-down-ubuntu-and-canonical-in
+index: 3
+article: A hacktivist group calling itself the Islamic Cyber Resistance in Iraq 313
+  Team launched a sustained DDoS attack against Canonical on May 1, disrupting Ubuntu's
+  security API, package mirrors, and several websites for over 20 hours and preventing
+  users from installing or updating packages. [TechCrunch](https://techcrunch.com/2026/05/01/ubuntu-services-hit-by-outages-after-ddos-attack/)
+  and [The Register](https://www.theregister.com/2026/05/01/canonical_confirms_ubuntu_infrastructure_under/)
+  reported the group claimed to be using Beamed, a DDoS-for-hire service capable of
+  exceeding 3.5 Tbps, and posted extortion demands on Telegram instructing Canonical
+  to make contact or face continued attacks.
+citations:
+- title: Ubuntu services hit by outages after DDoS attack
+  url: https://techcrunch.com/2026/05/01/ubuntu-services-hit-by-outages-after-ddos-attack/
+- title: Pro-Iran group turns Ubuntu DDoS into shakedown
+  url: https://www.theregister.com/2026/05/01/canonical_confirms_ubuntu_infrastructure_under/

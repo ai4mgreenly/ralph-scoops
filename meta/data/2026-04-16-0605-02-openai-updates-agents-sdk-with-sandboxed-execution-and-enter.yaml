@@ -1,0 +1,20 @@
+---
+title: OpenAI updates Agents SDK with sandboxed execution and enterprise workspace
+  harness
+collected_at: '2026-04-16T06:05:00Z'
+slug: openai-updates-agents-sdk-with-sandboxed-execution-and-enter
+index: 2
+article: OpenAI [updated its Agents SDK](https://openai.com/index/the-next-evolution-of-the-agents-sdk/)
+  on April 15 to add sandboxed code execution and a more capable orchestration harness
+  for enterprise deployments. The sandbox isolates agents inside a controlled compute
+  environment, limiting file and code access to a defined workspace scope. The new
+  harness adds configurable memory, file-system tools, and a Manifest abstraction
+  for portable workspace descriptions; it integrates with Blaxel, Cloudflare, and
+  Vercel as sandbox providers. The update ships in Python first, with TypeScript support
+  planned, and is available to all API customers at standard pricing.
+citations:
+- title: The next evolution of the Agents SDK | OpenAI
+  url: https://openai.com/index/the-next-evolution-of-the-agents-sdk/
+- title: OpenAI updates its Agents SDK to help enterprises build safer, more capable
+    agents | TechCrunch
+  url: https://techcrunch.com/2026/04/15/openai-updates-its-agents-sdk-to-help-enterprises-build-safer-more-capable-agents/

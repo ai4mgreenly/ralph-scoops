@@ -1,0 +1,20 @@
+---
+title: Nebius acquires AI inference startup Eigen AI for ~$643M
+collected_at: '2026-05-01T06:07:00Z'
+slug: nebius-acquires-ai-inference-startup-eigen-ai-for-643m
+index: 5
+article: Nebius agreed on May 1 to [acquire Eigen AI](https://nebius.com/newsroom/nebius-agrees-to-acquire-eigen-ai-strengthening-nebius-token-factory-as-a-frontier-inference-platform)
+  for approximately $643M in cash and Class A shares, calculated on a 30-day weighted
+  average stock price. Eigen AI, founded by MIT Han Lab alumni, optimizes full-stack
+  inference across post-training, compression, context engineering, and GPU kernels
+  for major open-source models including Llama, Qwen, and DeepSeek. Nebius says the
+  deal embeds Eigen's optimization stack directly into Token Factory, removing a bottleneck
+  that forced customers to bring their own inference engineering; popular models like
+  GPT-OSS-120B and Qwen3 Coder 480B had already ranked in the top three fastest implementations
+  in AA benchmark tracking under the earlier partnership.
+citations:
+- title: Nebius agrees to acquire Eigen AI, strengthening Nebius Token Factory as
+    a frontier inference platform — Nebius Newsroom
+  url: https://nebius.com/newsroom/nebius-agrees-to-acquire-eigen-ai-strengthening-nebius-token-factory-as-a-frontier-inference-platform
+- title: Eigen AI — full-stack inference optimization
+  url: https://www.eigenai.com/

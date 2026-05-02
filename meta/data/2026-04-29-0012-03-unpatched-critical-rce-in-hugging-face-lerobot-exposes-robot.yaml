@@ -1,0 +1,22 @@
+---
+title: Unpatched Critical RCE in Hugging Face LeRobot Exposes Robotics Systems (CVE-2026-25874)
+collected_at: '2026-04-29T00:12:00Z'
+slug: unpatched-critical-rce-in-hugging-face-lerobot-exposes-robot
+index: 3
+article: 'Researcher Valentin Lobstein of VulnCheck disclosed [CVE-2026-25874](https://thehackernews.com/2026/04/critical-cve-2026-25874-leaves-hugging.html),
+  a CVSS-9.3 vulnerability in Hugging Face''s LeRobot framework: the async inference
+  PolicyServer uses Python''s `pickle.loads()` to deserialize attacker-controlled
+  data over unauthenticated, unencrypted gRPC endpoints, enabling unauthenticated
+  remote code execution on both server and client. A second researcher had independently
+  reported the same flaw in December 2025 without resolution. No patch exists; Hugging
+  Face has acknowledged the affected code "needs to be almost entirely refactored"
+  and plans a fix in version 0.6.0. The risk is amplified because LeRobot typically
+  runs with elevated privileges and direct access to physical robotics hardware, making
+  exploitation a physical-safety concern, not just a data-security one.'
+citations:
+- title: Critical Unpatched Flaw Leaves Hugging Face LeRobot Open to Unauthenticated
+    RCE — The Hacker News
+  url: https://thehackernews.com/2026/04/critical-cve-2026-25874-leaves-hugging.html
+- title: 'CVE-2026-25874: Hugging Face LeRobot Unauthenticated RCE via Pickle Deserialization
+    — Resecurity'
+  url: https://www.resecurity.com/blog/article/cve-2026-25874-hugging-face-lerobot-unauthenticated-rce-via-pickle-deserialization

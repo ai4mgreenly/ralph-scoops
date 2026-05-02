@@ -1,0 +1,22 @@
+---
+title: DeepL launches Voice suite with Zoom/Teams integration and developer API
+collected_at: '2026-04-16T06:05:00Z'
+slug: deepl-launches-voice-suite-with-zoom-teams-integration-and-d
+index: 1
+article: DeepL released its real-time voice translation product on April 16, adding
+  add-ons for [Zoom and Microsoft Teams](https://www.deepl.com/en/press-release/deepl_launches_voice_api_for_real_time_speech_transcription_and_translation)
+  that let listeners hear translated speech or follow translated text in real-time
+  while others speak their native language. The suite also covers mobile and web one-on-one
+  conversations, group workshop sessions joinable via QR code, and a [Voice API](https://www.deepl.com/en/press-release/deepl_launches_voice_api_for_real_time_speech_transcription_and_translation)
+  for businesses building call-center and other integrations. Meeting add-ons are
+  in early access via a waitlist; the API is generally available. The current pipeline
+  runs speech-to-text → translation → text-to-speech; DeepL says it is working toward
+  an end-to-end model that skips the text step entirely.
+citations:
+- title: DeepL launches Voice API for real-time speech transcription and translation
+  url: https://www.deepl.com/en/press-release/deepl_launches_voice_api_for_real_time_speech_transcription_and_translation
+- title: DeepL, known for text translation, now wants to translate your voice | TechCrunch
+  url: https://techcrunch.com/2026/04/16/deepl-known-for-text-translation-now-wants-to-translate-your-voice/
+- title: 'DeepL unveils next frontier for Language AI with voice translation solution:
+    DeepL Voice | Martech360'
+  url: https://martech360.com/news/deepl-unveils-next-frontier-for-language-ai-with-voice-translation-solution-deepl-voice/

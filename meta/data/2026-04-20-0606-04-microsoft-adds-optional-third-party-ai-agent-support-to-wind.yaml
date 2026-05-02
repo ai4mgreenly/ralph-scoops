@@ -1,0 +1,21 @@
+---
+title: Microsoft adds optional third-party AI agent support to Windows 11 taskbar
+  via MCP
+collected_at: '2026-04-20T06:06:00Z'
+slug: microsoft-adds-optional-third-party-ai-agent-support-to-wind
+index: 4
+article: 'Windows 11 Build 26200.8313, released to the Release Preview Channel on
+  April 17, introduces taskbar AI agents as an opt-in feature: users can pin and invoke
+  autonomous agents — including third-party apps — directly from the taskbar, monitor
+  progress by hovering, and trigger them via an "@" prefix in the optional Copilot
+  search bar. The integration uses [Model Context Protocol](https://www.windowslatest.com/2026/04/18/microsoft-confirms-ai-agents-are-still-coming-to-the-windows-11-taskbar-as-it-prepares-for-public-rollout/),
+  and Microsoft 365 Researcher is the first supported agent. Microsoft emphasized
+  agents will not be installed or surfaced by default and that it is reducing Copilot
+  entry points in tools like Snipping Tool, Photos, and Notepad.'
+citations:
+- title: Microsoft confirms AI agents are still coming to the Windows 11 taskbar as
+    it prepares for public rollout — Windows Latest
+  url: https://www.windowslatest.com/2026/04/18/microsoft-confirms-ai-agents-are-still-coming-to-the-windows-11-taskbar-as-it-prepares-for-public-rollout/
+- title: 'Windows 11 Taskbar Agents: Microsoft''s New AI Platform for Delegating Work
+    — Windows News'
+  url: https://windowsnews.ai/article/windows-11-taskbar-agents-microsofts-new-ai-platform-for-delegating-work.414334

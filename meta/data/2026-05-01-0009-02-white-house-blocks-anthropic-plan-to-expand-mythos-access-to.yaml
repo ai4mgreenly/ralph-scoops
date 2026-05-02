@@ -1,0 +1,29 @@
+---
+title: White House Blocks Anthropic Plan to Expand Mythos Access to 70 Additional
+  Companies
+collected_at: '2026-05-01T00:09:00Z'
+slug: white-house-blocks-anthropic-plan-to-expand-mythos-access-to
+index: 2
+article: 'The Trump administration told Anthropic it opposes expanding Mythos — the
+  company''s restricted-access cybersecurity model — from approximately 50 to 120
+  organizations, according to [The Next Web](https://thenextweb.com/news/white-house-opposes-anthropic-mythos-expansion)
+  and [France 24](https://www.france24.com/en/live-news/20260430-white-house-against-anthropic-expanding-mythos-model-access-report)
+  citing Bloomberg and the Wall Street Journal. The White House cited two concerns:
+  security risk from a model that autonomously discovered thousands of zero-day vulnerabilities
+  in testing and succeeded on 73% of expert capture-the-flag tasks, and compute constraints
+  that would degrade NSA access if 70 additional companies joined. The block comes
+  as Anthropic is simultaneously raising a reported $40–50 billion round at a $900
+  billion-plus valuation partly to scale Mythos infrastructure, and as the administration
+  separately drafts an executive order to reverse the Pentagon''s supply-chain-risk
+  designation of the company.'
+citations:
+- title: Trump administration blocks Anthropic's Mythos rollout — The Next Web
+  url: https://thenextweb.com/news/white-house-opposes-anthropic-mythos-expansion
+- title: 'White House against Anthropic expanding Mythos model access: report — France
+    24'
+  url: https://www.france24.com/en/live-news/20260430-white-house-against-anthropic-expanding-mythos-model-access-report
+- title: White House Opposes Plan to Expand Access to Mythos — Political Wire
+  url: https://politicalwire.com/2026/04/30/white-house-opposes-plan-to-expand-access-to-mythos/
+- title: AI hacking fears jolt Washington as Anthropic unveils Mythos — Washington
+    Post
+  url: https://www.washingtonpost.com/technology/2026/04/24/anthropic-mythos-ai-washington-cybersecurity-hacking-risk/

@@ -1,0 +1,28 @@
+---
+title: OpenAI releases Privacy Filter, an open-weight on-device PII redaction model
+collected_at: '2026-04-24T00:06:00Z'
+slug: openai-releases-privacy-filter-an-open-weight-on-device-pii-
+index: 2
+article: OpenAI published [Privacy Filter](https://openai.com/index/introducing-openai-privacy-filter/)
+  on April 23 under the Apache 2.0 license — a 1.5B-parameter model (50M active) that
+  detects and redacts personally identifiable information entirely on-device so sensitive
+  data never reaches the cloud. The model covers eight PII categories (names, addresses,
+  emails, phone numbers, URLs, dates, account numbers, secrets) and achieves a 96%
+  F1 score on the PII-Masking-300k benchmark with a 128K-token context window. Code
+  and weights are available on [GitHub](https://github.com/openai/privacy-filter)
+  and [Hugging Face](https://huggingface.co/openai/privacy-filter). OpenAI cautioned
+  the model may under-redact ambiguous references in high-sensitivity domains like
+  legal and medical workflows.
+citations:
+- title: Introducing OpenAI Privacy Filter | OpenAI
+  url: https://openai.com/index/introducing-openai-privacy-filter/
+- title: GitHub - openai/privacy-filter
+  url: https://github.com/openai/privacy-filter
+- title: openai/privacy-filter · Hugging Face
+  url: https://huggingface.co/openai/privacy-filter
+- title: OpenAI launches Privacy Filter, an open source, on-device data sanitization
+    model | VentureBeat
+  url: https://venturebeat.com/data/openai-launches-privacy-filter-an-open-source-on-device-data-sanitization-model-that-removes-personal-information-from-enterprise-datasets
+- title: OpenAI tackles a bad habit people have when interacting with AI | Help Net
+    Security
+  url: https://www.helpnetsecurity.com/2026/04/23/openai-privacy-filter-personally-identifiable-information/

@@ -1,0 +1,20 @@
+---
+title: Xiaomi launches MiMo-V2.5 with native video and audio understanding and 1M-token
+  context
+collected_at: '2026-04-24T18:05:00Z'
+slug: xiaomi-launches-mimo-v2-5-with-native-video-and-audio-unders
+index: 4
+article: Xiaomi released [MiMo-V2.5](https://mimo.xiaomi.com/mimo-v2-5) and [MiMo-V2.5-Pro](https://mimo.xiaomi.com/mimo-v2-5-pro)
+  on April 22, adding native multimodal perception across video, image, and audio
+  to its reasoning model line, with a 1-million-token context window and no surcharge
+  for long-context calls. The Pro variant scores 57.2% on SWE-bench Pro and 87.7%
+  on Video-MME, the latter comparable to Gemini 3 Pro per Xiaomi's benchmarks. Pricing
+  starts at $0.40 per million input tokens for the standard model, positioning it
+  as a cost-competitive option in the multimodal agentic space.
+citations:
+- title: MiMo-V2.5 — Xiaomi
+  url: https://mimo.xiaomi.com/mimo-v2-5
+- title: MiMo-V2.5-Pro — Xiaomi
+  url: https://mimo.xiaomi.com/mimo-v2-5-pro
+- title: Xiaomi Releases MiMo-V2.5-Pro and MiMo-V2.5 (MarkTechPost)
+  url: https://www.marktechpost.com/2026/04/22/xiaomi-releases-mimo-v2-5-pro-and-mimo-v2-5-matching-frontier-model-benchmarks-at-significantly-lower-token-cost/

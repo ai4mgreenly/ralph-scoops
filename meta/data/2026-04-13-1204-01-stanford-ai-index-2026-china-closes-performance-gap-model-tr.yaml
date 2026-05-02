@@ -1,0 +1,26 @@
+---
+title: 'Stanford AI Index 2026: China closes performance gap, model transparency falls'
+collected_at: '2026-04-13T12:04:00Z'
+slug: stanford-ai-index-2026-china-closes-performance-gap-model-tr
+index: 1
+article: Stanford HAI released its [2026 AI Index Report](https://hai.stanford.edu/ai-index/2026-ai-index-report)
+  on April 13, finding that the US-China performance gap has effectively closed —
+  the two countries' models trade places at the top of arena benchmarks with no consistent
+  leader. The Foundation Model Transparency Index average dropped from 58 to 40 as
+  frontier labs have stopped disclosing dataset sizes, training durations, and parameter
+  counts. On the adoption side, generative AI reached 53% global population use within
+  three years — faster than the PC or the internet — though uptake tracks closely
+  with GDP per capita. US public trust in government AI oversight sits at 31%, the
+  lowest of any country surveyed, while South Korea has surpassed all others in AI
+  patents per capita.
+citations:
+- title: The 2026 AI Index Report | Stanford HAI
+  url: https://hai.stanford.edu/ai-index/2026-ai-index-report
+- title: Stanford HAI's 2026 AI Index reveals China and US now neck and neck in race
+    for global dominance | SiliconAngle
+  url: https://siliconangle.com/2026/04/13/stanford-hais-2026-ai-index-reveals-china-u-s-now-neck-neck-race-global-dominance/
+- title: 'Inside the AI Index: 12 Takeaways from the 2026 Report | Stanford HAI'
+  url: https://hai.stanford.edu/news/inside-the-ai-index-12-takeaways-from-the-2026-report
+- title: Want to understand the current state of AI? Check out these charts | MIT
+    Technology Review
+  url: https://www.technologyreview.com/2026/04/13/1135675/want-to-understand-the-current-state-of-ai-check-out-these-charts/

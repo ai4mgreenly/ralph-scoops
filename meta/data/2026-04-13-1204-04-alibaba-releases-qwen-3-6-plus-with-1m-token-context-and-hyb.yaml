@@ -1,0 +1,23 @@
+---
+title: Alibaba releases Qwen 3.6-Plus with 1M-token context and hybrid linear-MoE
+  architecture
+collected_at: '2026-04-13T12:04:00Z'
+slug: alibaba-releases-qwen-3-6-plus-with-1m-token-context-and-hyb
+index: 4
+article: Alibaba released [Qwen 3.6-Plus](https://www.alibabacloud.com/blog/alibaba-unveils-qwen3-6-plus-to-accelerate-agentic-ai-deployment-for-enterprises-and-alibaba%E2%80%99s-ai-applications_603000)
+  on April 2, the flagship of its Qwen series, combining linear attention with sparse
+  mixture-of-experts routing and a default 1-million-token context window aimed at
+  repository-level engineering. The model can interpret UI screenshots and hand-drawn
+  wireframes to generate frontend code, and integrates natively into Alibaba's enterprise
+  automation platform Wukong and its Qwen Chat app. Qwen 3.6-Plus is compatible with
+  Claude Code and Cline for agentic workflows and is available through Alibaba Cloud's
+  Model Studio.
+citations:
+- title: Alibaba Unveils Qwen3.6-Plus to Accelerate Agentic AI Deployment | Alibaba
+    Cloud Blog
+  url: https://www.alibabacloud.com/blog/alibaba-unveils-qwen3-6-plus-to-accelerate-agentic-ai-deployment-for-enterprises-and-alibaba%E2%80%99s-ai-applications_603000
+- title: Alibaba Releases Qwen 3.6-Plus AI Model With Enhanced Coding Capabilities
+    | Caixin Global
+  url: https://www.caixinglobal.com/2026-04-02/alibaba-releases-qwen-36-plus-ai-model-with-enhanced-coding-capabilities-102430395.html
+- title: Alibaba Launches Qwen3.6-Plus For Enterprise AI Applications | Dataconomy
+  url: https://dataconomy.com/2026/04/02/alibaba-launches-qwen3-6-plus-for-enterprise-ai-applications/

@@ -1,0 +1,19 @@
+---
+title: Anthropic overtakes OpenAI in Q1 2026 LLM revenue share despite 7x fewer users
+collected_at: '2026-05-01T06:07:00Z'
+slug: anthropic-overtakes-openai-in-q1-2026-llm-revenue-share-desp
+index: 3
+article: 'Counterpoint Research''s Q1 2026 Global LLM Adoption and Revenue Snapshot
+  shows [Anthropic at 31.4% of global LLM revenue versus OpenAI''s 29%](https://www.theregister.com/2026/04/30/openai_anthropic_top_lines_research_counterpoint/),
+  the first time Anthropic has led the table. The gap is a function of monetization:
+  Anthropic extracts $16.20 average monthly revenue per active user versus OpenAI''s
+  $2.20, with a user base of roughly 134 million versus OpenAI''s ~900 million. Anthropic''s
+  annualized run-rate has reached ~$30B — up from roughly $1B a year ago — driven
+  by enterprise API contracts and cloud provider deals; eight of the Fortune 10 are
+  now Claude customers.'
+citations:
+- title: Fewer users, fatter wallets is why Anthropic tops OpenAI in LLM revenue stakes
+    — The Register
+  url: https://www.theregister.com/2026/04/30/openai_anthropic_top_lines_research_counterpoint/
+- title: 'Anthropic Passed OpenAI in Revenue: $30B ARR April 2026 — The AI Corner'
+  url: https://www.the-ai-corner.com/p/anthropic-30b-arr-passed-openai-revenue-2026

@@ -1,0 +1,19 @@
+---
+title: Anthropic launches Claude for Word beta, completing Office suite coverage
+collected_at: '2026-04-12T06:05:00Z'
+slug: anthropic-launches-claude-for-word-beta-completing-office-su
+index: 4
+article: Anthropic on April 11 released [Claude for Word in public beta](https://www.artificiallawyer.com/2026/04/11/anthropic-targets-lawyers-with-claude-for-word/)
+  — a native sidebar add-in for Microsoft Word that joins existing Claude integrations
+  for Excel and PowerPoint. The add-in reads multi-section documents, processes comment
+  threads, and makes edits that surface as tracked changes reviewable by users. Anthropic's
+  launch materials lead with legal contract review use cases (summarizing commercial
+  terms, flagging non-standard provisions, redlining), though the tool targets any
+  enterprise document workflow. Access is currently restricted to [Team and Enterprise
+  plan customers](https://cybersecuritynews.com/claude-beta-for-word/) ($25/seat/month
+  and up).
+citations:
+- title: Anthropic Targets Lawyers With Claude For Word — Artificial Lawyer
+  url: https://www.artificiallawyer.com/2026/04/11/anthropic-targets-lawyers-with-claude-for-word/
+- title: Anthropic Launches Claude Beta for Word — CybersecurityNews
+  url: https://cybersecuritynews.com/claude-beta-for-word/

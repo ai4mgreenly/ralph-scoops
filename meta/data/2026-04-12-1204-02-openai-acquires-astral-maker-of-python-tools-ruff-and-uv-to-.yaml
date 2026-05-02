@@ -1,0 +1,21 @@
+---
+title: OpenAI acquires Astral, maker of Python tools Ruff and uv, to integrate with
+  Codex
+collected_at: '2026-04-12T12:04:00Z'
+slug: openai-acquires-astral-maker-of-python-tools-ruff-and-uv-to-
+index: 2
+article: 'OpenAI [announced on March 19](https://openai.com/index/openai-to-acquire-astral/)
+  that it will acquire Astral, the startup behind Ruff, uv, and ty — open-source Python
+  tooling with hundreds of millions of monthly downloads. Founder Charlie Marsh and
+  the Astral team will join OpenAI''s Codex team, with the stated goal of extending
+  Codex from code generation into the full development lifecycle: planning, modifying
+  codebases, running tools, verifying results, and ongoing maintenance. OpenAI pledged
+  to keep the tools open source. The deal remains subject to regulatory approval.'
+citations:
+- title: OpenAI to acquire Astral — OpenAI
+  url: https://openai.com/index/openai-to-acquire-astral/
+- title: Astral to join OpenAI — Astral Blog
+  url: https://astral.sh/blog/openai
+- title: OpenAI to acquire developer tooling startup Astral in boost for Codex team
+    — CNBC
+  url: https://www.cnbc.com/2026/03/19/openai-to-acquire-developer-tooling-startup-astral.html

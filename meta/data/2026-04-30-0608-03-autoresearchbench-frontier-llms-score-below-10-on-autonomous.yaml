@@ -1,0 +1,23 @@
+---
+title: 'AutoResearchBench: Frontier LLMs Score Below 10% on Autonomous Scientific
+  Literature Discovery'
+collected_at: '2026-04-30T06:08:00Z'
+slug: autoresearchbench-frontier-llms-score-below-10-on-autonomous
+index: 3
+article: 'Researchers at the Beijing Academy of Artificial Intelligence introduced
+  [AutoResearchBench](https://arxiv.org/abs/2604.25256), a 1,000-instance benchmark
+  testing AI agents against a controlled corpus of over 3 million full-text scientific
+  papers. The benchmark defines two task types: Deep Research (locate a specific target
+  paper through multi-step investigation) and Wide Research (comprehensively collect
+  all papers matching given criteria). Despite frontier LLMs having largely saturated
+  general web-browsing benchmarks like BrowseComp, they reach only 9.39% accuracy
+  on Deep Research and 9.31% intersection-over-union on Wide Research, with many baselines
+  below 5%. The results quantify a substantial gap between general agentic search
+  capability and the fine-grained comprehension, evidence verification, and search-termination
+  reasoning required for genuine scientific literature work.'
+citations:
+- title: 'AutoResearchBench: Benchmarking AI Agents on Complex Scientific Literature
+    Discovery (arXiv 2604.25256)'
+  url: https://arxiv.org/abs/2604.25256
+- title: AutoResearchBench GitHub
+  url: https://github.com/CherYou/AutoResearchBench

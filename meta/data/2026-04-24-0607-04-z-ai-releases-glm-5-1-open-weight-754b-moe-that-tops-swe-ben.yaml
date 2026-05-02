@@ -1,0 +1,27 @@
+---
+title: Z.ai releases GLM-5.1, open-weight 754B MoE that tops SWE-Bench Pro
+collected_at: '2026-04-24T06:07:00Z'
+slug: z-ai-releases-glm-5-1-open-weight-754b-moe-that-tops-swe-ben
+index: 4
+article: 'Z.ai (formerly Zhipu AI) [released GLM-5.1](https://z.ai/blog/glm-5.1) on
+  April 7 — a 754-billion-parameter Mixture-of-Experts model (roughly 40B active parameters
+  per token) under an MIT license, with a 200K-token context window and up to 131K
+  output tokens. It scored 58.4% on SWE-Bench Pro, edging GPT-5.4 (57.7%) and Claude
+  Opus 4.6 (57.3%), and is explicitly engineered for long-horizon agentic coding:
+  the model can sustain hundreds of iterations and thousands of tool calls without
+  strategy drift, with the company [documenting tasks running up to eight hours](https://the-decoder.com/zhipu-ais-glm-5-1-can-rethink-its-own-coding-strategy-across-hundreds-of-iterations/).
+  Weights are available on [Hugging Face](https://huggingface.co/zai-org/GLM-5.1)
+  and ModelScope, with inference support via vLLM and SGLang. On general reasoning
+  and knowledge tasks it trails Google and OpenAI''s top models.'
+citations:
+- title: 'GLM-5.1: Towards Long-Horizon Tasks | Z.ai Blog'
+  url: https://z.ai/blog/glm-5.1
+- title: zai-org/GLM-5.1 · Hugging Face
+  url: https://huggingface.co/zai-org/GLM-5.1
+- title: 'GLM-5: From Vibe Coding to Agentic Engineering | GitHub'
+  url: https://github.com/zai-org/GLM-5
+- title: Zhipu AI's GLM-5.1 can rethink its own coding strategy across hundreds of
+    iterations | The Decoder
+  url: https://the-decoder.com/zhipu-ais-glm-5-1-can-rethink-its-own-coding-strategy-across-hundreds-of-iterations/
+- title: Z.AI Introduces GLM-5.1 | MarkTechPost
+  url: https://www.marktechpost.com/2026/04/08/z-ai-introduces-glm-5-1-an-open-weight-754b-agentic-model-that-achieves-sota-on-swe-bench-pro-and-sustains-8-hour-autonomous-execution/

@@ -1,0 +1,595 @@
+#!/usr/bin/env ruby
+# frozen_string_literal: true
+
+require 'json'
+require 'optparse'
+require 'time'
+require 'fileutils'
+
+class Ralph
+  VERSION = '0.1.0'
+
+  SCHEMA = JSON.generate(
+    type: 'object',
+    properties: { status: { type: 'string', enum: %w[DONE CONTINUE] } },
+    required: %w[status]
+  )
+
+  # USD per million tokens. Aliases resolve to latest:
+  #   haiku → 4.5, sonnet → 4.6, opus → 4.7. Refresh from
+  #   https://platform.claude.com/docs/en/docs/about-claude/pricing
+  MODEL_PRICING = {
+    'haiku'  => { input: 1.00, output: 5.00,  cache_read: 0.10, cache_create: 1.25 },
+    'sonnet' => { input: 3.00, output: 15.00, cache_read: 0.30, cache_create: 3.75 },
+    'opus'   => { input: 5.00, output: 25.00, cache_read: 0.50, cache_create: 6.25 }
+  }.freeze
+
+  MAX_RETRIES = 3
+
+  def initialize(prompt_path:, model:, effort:, duration:,
+                 config_dir:, one_m_context:, claudeai_mcp:,
+                 skip_permissions:, tools:, workdir:)
+    @prompt_path = File.expand_path(prompt_path)
+    @model = model
+    @effort = effort
+    @duration_seconds = parse_duration(duration)
+    @config_dir = config_dir ? File.expand_path(config_dir) : nil
+    @one_m_context = one_m_context
+    @claudeai_mcp = claudeai_mcp
+    @skip_permissions = skip_permissions
+    @tools = tools
+    @workdir = workdir ? File.expand_path(workdir) : nil
+
+    @start_time = Time.now
+    @iteration = 0
+    @exit_reason = nil
+
+    @timing = { llm: 0.0, tool: 0.0 }
+    @event_counts = { 'system' => 0, 'assistant' => 0, 'user' => 0, 'result' => 0, 'rate_limit_event' => 0 }
+    @block_counts = { 'text' => 0, 'thinking' => 0, 'redacted_thinking' => 0, 'tool_use' => 0, 'tool_result' => 0 }
+    @unknown_events = Hash.new(0)
+    @tokens = { input: 0, output: 0, cache_read: 0, cache_create: 0 }
+    @cost = 0.0
+    @tool_calls = {}
+  end
+
+  def run
+    bootstrap
+    prompt = File.read(@prompt_path)
+    Dir.chdir(@workdir) if @workdir
+    display_header
+
+    loop do
+      if time_expired?
+        @exit_reason = :timeout
+        display_stats
+        break
+      end
+
+      @iteration += 1
+      status = run_iteration(prompt)
+      @exit_reason = :done if status == 'DONE'
+
+      display_stats
+      break if @exit_reason
+    end
+  end
+
+  def interrupt!
+    @exit_reason = :interrupted
+  end
+
+  private
+
+  def bootstrap
+    fatal "prompt not found: #{@prompt_path}" unless File.exist?(@prompt_path)
+    FileUtils.mkdir_p(@config_dir) if @config_dir
+  end
+
+  def run_iteration(prompt)
+    env = build_env
+    cmd = build_cmd
+    result = nil
+    last_event_time = Time.now
+    @tool_calls.clear
+
+    IO.popen([env, *cmd], 'r+') do |io|
+      send_user(io, prompt)
+
+      retry_count = 0
+      loop do
+        result, last_event_time = read_until_result(io, last_event_time)
+        parsed = parse_status(result)
+        break if parsed[:ok]
+        break if retry_count >= MAX_RETRIES
+
+        retry_count += 1
+        send_user(io, build_correction(parsed[:error]))
+      end
+
+      io.close_write
+    end
+
+    parsed = parse_status(result)
+    parsed[:ok] ? parsed[:status] : nil
+  end
+
+  def build_env
+    env = {}
+    env['CLAUDE_CONFIG_DIR'] = @config_dir if @config_dir
+    env['CLAUDE_CODE_DISABLE_1M_CONTEXT'] = @one_m_context ? '0' : '1'
+    env['ENABLE_CLAUDEAI_MCP_SERVERS'] = @claudeai_mcp ? 'true' : 'false'
+    env
+  end
+
+  def build_cmd
+    args = ['claude']
+    args << '--dangerously-skip-permissions' if @skip_permissions
+    args += ['-p',
+             '--model',  @model,
+             '--effort', @effort]
+    args += ['--tools', @tools] if @tools
+    args += ['--verbose',
+             '--input-format',  'stream-json',
+             '--output-format', 'stream-json',
+             '--replay-user-messages',
+             '--json-schema',   SCHEMA]
+    args
+  end
+
+  def send_user(io, text)
+    msg = {
+      type: 'user',
+      message: { role: 'user', content: [{ type: 'text', text: text }] }
+    }
+    io.puts(JSON.generate(msg))
+    io.flush
+  end
+
+  def read_until_result(io, last_event_time)
+    result = nil
+
+    io.each_line do |line|
+      event = begin
+        JSON.parse(line)
+      rescue JSON::ParserError
+        emit_raw(line)
+        next
+      end
+
+      tally_event(event)
+
+      case event['type']
+      when 'assistant'
+        @timing[:llm] += (Time.now - last_event_time)
+        last_event_time = Time.now
+        capture_tool_calls(event)
+        emit_assistant(event)
+      when 'user'
+        @timing[:tool] += (Time.now - last_event_time)
+        last_event_time = Time.now
+        emit_user(event)
+      when 'result'
+        result = event
+        track_usage(event)
+        emit_result(event)
+        break
+      when 'system'
+        emit_system(event)
+      when 'rate_limit_event'
+        emit_rate_limit(event)
+      else
+        emit_raw(line)
+      end
+    end
+
+    [result, last_event_time]
+  end
+
+  def capture_tool_calls(event)
+    content = event.dig('message', 'content') || []
+    content.each do |b|
+      next unless b['type'] == 'tool_use'
+
+      @tool_calls[b['id']] = { name: b['name'], input: b['input'] || {} }
+    end
+  end
+
+  def tally_event(event)
+    type = event['type']
+    if @event_counts.key?(type)
+      @event_counts[type] += 1
+    else
+      @unknown_events[type] += 1
+    end
+
+    return unless %w[assistant user].include?(type)
+
+    blocks = event.dig('message', 'content') || []
+    blocks.each do |b|
+      btype = b['type']
+      if @block_counts.key?(btype)
+        @block_counts[btype] += 1
+      else
+        @block_counts[btype] = (@block_counts[btype] || 0) + 1
+      end
+    end
+  end
+
+  def emit_raw(line)
+    print line
+    puts
+    $stdout.flush
+  end
+
+  def emit_decorated(text)
+    puts "\e[90m#{text}\e[0m"
+    puts
+    $stdout.flush
+  end
+
+  def emit_assistant(event)
+    blocks = event.dig('message', 'content') || []
+    if blocks.empty?
+      emit_decorated('↑ assistant (empty)')
+      return
+    end
+
+    blocks.each do |b|
+      case b['type']
+      when 'text'       then emit_assistant_text(b)
+      when 'tool_use'   then emit_assistant_tool_use(b)
+      when 'thinking'   then emit_assistant_thinking(b)
+      else emit_decorated("↑ assistant [#{b['type']}]")
+      end
+    end
+  end
+
+  def emit_assistant_text(block)
+    text = (block['text'] || '').rstrip
+    return if text.empty?
+
+    text.each_line { |l| puts "  #{l.rstrip}" }
+    puts
+    $stdout.flush
+  end
+
+  def emit_assistant_tool_use(block)
+    parts = ['→', block['name']]
+    param = format_call_param(block['name'], block['input'] || {})
+    parts << param unless param.empty?
+    emit_decorated(parts.join('  '))
+  end
+
+  def emit_assistant_thinking(block)
+    text = block['thinking'] || ''
+    emit_decorated("… thinking (#{text.length} chars)")
+  end
+
+  def emit_result(event)
+    bits = []
+    status = event.dig('structured_output', 'status')
+    bits << "status=#{status}" if status
+    bits << "turns=#{event['num_turns']}" if event['num_turns']
+    bits << "duration=#{format_ms(event['duration_ms'])}" if event['duration_ms']
+    bits << "cost=$#{format('%.4f', event['total_cost_usd'])}" if event['total_cost_usd']
+    marker = event['is_error'] ? '✗' : '✓'
+    line = bits.empty? ? "#{marker} result" : "#{marker} result  #{bits.join('  ')}"
+    emit_decorated(line)
+  end
+
+  def emit_system(event)
+    subtype = event['subtype'] || 'system'
+    bits = []
+    bits << "model=#{event['model']}" if event['model']
+    bits << "cwd=#{event['cwd']}" if event['cwd']
+    bits << "perm=#{event['permissionMode']}" if event['permissionMode']
+    bits << "tools=#{event['tools'].length}" if event['tools'].is_a?(Array)
+    line = bits.empty? ? "# #{subtype}" : "# #{subtype}  #{bits.join('  ')}"
+    emit_decorated(line)
+  end
+
+  def emit_rate_limit(event)
+    info = event['rate_limit_info'] || {}
+    bits = []
+    bits << "type=#{info['rateLimitType']}" if info['rateLimitType']
+    bits << "status=#{info['status']}" if info['status']
+    bits << "util=#{(info['utilization'] * 100).round(1)}%" if info['utilization']
+    bits << "resets=#{Time.at(info['resetsAt']).utc.iso8601}" if info['resetsAt']
+    bits << 'overage' if info['isUsingOverage']
+    line = bits.empty? ? '⚠ rate_limit' : "⚠ rate_limit  #{bits.join('  ')}"
+    emit_decorated(line)
+  end
+
+  def format_ms(ms)
+    return "#{ms}ms" if ms < 1000
+    return "#{(ms / 1000.0).round(1)}s" if ms < 60_000
+
+    s = ms / 1000
+    m, sec = s.divmod(60)
+    "#{m}m#{sec}s"
+  end
+
+  def emit_user(event)
+    blocks = event.dig('message', 'content') || []
+    if blocks.empty?
+      emit_decorated('← user (empty)')
+      return
+    end
+
+    blocks.each do |b|
+      case b['type']
+      when 'tool_result'
+        emit_tool_result(b, event['tool_use_result'])
+      when 'text'
+        emit_user_text(b)
+      else
+        emit_decorated("← user [#{b['type']}]")
+      end
+    end
+  end
+
+  def emit_user_text(block)
+    text = (block['text'] || '').gsub(/\s+/, ' ').strip
+    label = text.length > 80 ? "kickoff (#{block['text'].to_s.length} chars)" : text
+    emit_decorated("→ #{label}")
+  end
+
+  def emit_tool_result(block, structured)
+    call = @tool_calls.delete(block['tool_use_id']) || { name: 'unknown', input: {} }
+    status = block['is_error'] ? 'ERR' : 'ok'
+    parts = ['←', call[:name]]
+    param = format_call_param(call[:name], call[:input])
+    parts << param unless param.empty?
+    parts << status
+    summary = format_result_summary(call[:name], block, structured)
+    parts << summary unless summary.empty?
+    emit_decorated(parts.join('  '))
+  end
+
+  def format_call_param(name, input)
+    return '' unless input.is_a?(Hash) && !input.empty?
+
+    key = case name
+          when 'Bash'                       then 'command'
+          when 'Read', 'Write', 'Edit',
+               'NotebookEdit'               then 'file_path'
+          when 'Glob', 'Grep'               then 'pattern'
+          else input.keys.first
+          end
+
+    val = input[key]
+    return "#{input.keys.first}=…" if val.nil?
+
+    str = val.to_s.gsub(/\s+/, ' ').strip
+    str = str[0, 59] + '…' if str.length > 60
+    "#{key}=#{str.inspect}"
+  end
+
+  def format_result_summary(name, block, structured)
+    if structured.is_a?(Hash) && name == 'Bash'
+      stdout_len = (structured['stdout'] || '').bytesize
+      stderr_len = (structured['stderr'] || '').bytesize
+      bits = []
+      bits << "stdout=#{format_bytes(stdout_len)}" if stdout_len.positive?
+      bits << "stderr=#{format_bytes(stderr_len)}" if stderr_len.positive?
+      bits << 'interrupted' if structured['interrupted']
+      return bits.join(' ')
+    end
+
+    "size=#{format_bytes(content_bytes(block))}"
+  end
+
+  def content_bytes(block)
+    c = block['content']
+    case c
+    when String then c.bytesize
+    when Array  then c.sum { |x| (x['text'] || '').to_s.bytesize }
+    else 0
+    end
+  end
+
+  def format_bytes(n)
+    return '0b' if n.zero?
+    return "#{n}b" if n < 1024
+    return "#{(n / 1024.0).round(1)}kb" if n < 1024 * 1024
+
+    "#{(n / (1024.0 * 1024)).round(1)}mb"
+  end
+
+  def parse_status(result)
+    return { ok: false, error: 'no result' } if result.nil?
+
+    structured = result['structured_output']
+    return { ok: false, error: 'no structured_output' } if structured.nil?
+
+    status = structured['status']
+    return { ok: false, error: 'no status field' } if status.nil?
+    return { ok: false, error: "invalid status #{status.inspect}" } unless %w[DONE CONTINUE].include?(status)
+
+    { ok: true, status: status }
+  end
+
+  def build_correction(err)
+    case err
+    when 'no structured_output'
+      'You must use the StructuredOutput tool. Return: {"status":"DONE"} or {"status":"CONTINUE"}.'
+    when 'no status field'
+      'Missing "status" field. Return: {"status":"DONE"} or {"status":"CONTINUE"}.'
+    else
+      "Invalid output (#{err}). Use StructuredOutput tool with: {\"status\":\"DONE\"} or {\"status\":\"CONTINUE\"}."
+    end
+  end
+
+  def track_usage(event)
+    usage = event['usage']
+    return unless usage
+
+    input        = usage['input_tokens'] || 0
+    output       = usage['output_tokens'] || 0
+    cache_read   = usage['cache_read_input_tokens'] || 0
+    cache_create = usage['cache_creation_input_tokens'] || 0
+
+    @tokens[:input]        += input
+    @tokens[:output]       += output
+    @tokens[:cache_read]   += cache_read
+    @tokens[:cache_create] += cache_create
+
+    pricing = MODEL_PRICING[@model]
+    return unless pricing
+
+    @cost += (input        * pricing[:input] +
+              output       * pricing[:output] +
+              cache_read   * pricing[:cache_read] +
+              cache_create * pricing[:cache_create]) / 1_000_000.0
+  end
+
+  def display_header
+    duration = @duration_seconds == Float::INFINITY ? 'unlimited' : format_elapsed(@duration_seconds.to_i)
+    puts "ralph v#{VERSION}"
+    puts "model=#{@model} effort=#{@effort} duration=#{duration}"
+    puts
+  end
+
+  def display_stats
+    elapsed = (Time.now - @start_time).to_i
+    other_time = [elapsed - @timing[:llm] - @timing[:tool], 0].max
+    total_tokens = @tokens.values.sum
+
+    puts
+    puts '=' * 70
+    puts "exit:        #{@exit_reason}" if @exit_reason
+    puts "iterations:  #{@iteration}"
+    puts
+    puts 'events:'
+    @event_counts.each { |k, v| puts "  #{k.ljust(18)} #{v}" }
+    @unknown_events.each { |k, v| puts "  #{k.ljust(18)} #{v}" } unless @unknown_events.empty?
+    puts
+    puts 'blocks:'
+    @block_counts.each { |k, v| puts "  #{k.ljust(18)} #{v}" }
+    puts
+    puts 'tokens:'
+    puts "  input:        #{format_number(@tokens[:input])}"
+    puts "  cache read:   #{format_number(@tokens[:cache_read])}"
+    puts "  cache create: #{format_number(@tokens[:cache_create])}"
+    puts "  output:       #{format_number(@tokens[:output])}"
+    puts "  total:        #{format_number(total_tokens)}"
+    puts
+    puts "cost:        $#{format('%.4f', @cost)}"
+    puts
+    puts 'time:'
+    puts "  llm:    #{format_elapsed(@timing[:llm].to_i)}"
+    puts "  tools:  #{format_elapsed(@timing[:tool].to_i)}"
+    puts "  other:  #{format_elapsed(other_time.to_i)}"
+    puts "  total:  #{format_elapsed(elapsed)}"
+    puts '=' * 70
+  end
+
+  def format_number(n)
+    n.to_s.reverse.gsub(/(\d{3})(?=\d)/, '\\1,').reverse
+  end
+
+  def format_elapsed(s)
+    h, rem = s.divmod(3600)
+    m, sec = rem.divmod(60)
+    if h.positive?
+      "#{h}h #{m}m #{sec}s"
+    elsif m.positive?
+      "#{m}m #{sec}s"
+    else
+      "#{sec}s"
+    end
+  end
+
+  def parse_duration(d)
+    return Float::INFINITY if d.nil?
+
+    val = d.to_i
+    case d[-1]
+    when 'h' then val * 3600
+    when 'm' then val * 60
+    else val
+    end
+  end
+
+  def time_expired?
+    return false if @duration_seconds == Float::INFINITY
+
+    (Time.now - @start_time) >= @duration_seconds
+  end
+
+  def fatal(msg)
+    warn "ralph: #{msg}"
+    exit 1
+  end
+end
+
+DEFAULT_CONFIG_DIR = File.expand_path('../config', __dir__)
+
+options = {
+  model: 'opus',
+  effort: 'medium',
+  duration: nil,
+  config_dir: DEFAULT_CONFIG_DIR,
+  one_m_context: true,
+  claudeai_mcp: false,
+  skip_permissions: true,
+  tools: nil,
+  workdir: nil
+}
+
+OptionParser.new do |opts|
+  opts.banner = <<~B
+    Usage: ralph PROMPT_PATH [options]
+
+    Runs claude in a loop until DONE or budget exhausted.
+  B
+
+  opts.on('--model=MODEL', %w[haiku sonnet opus],
+          'haiku|sonnet|opus (default: opus)') { |m| options[:model] = m }
+  opts.on('--effort=LEVEL', %w[low medium high xhigh max],
+          'low|medium|high|xhigh|max (default: medium)') { |e| options[:effort] = e }
+  opts.on('--duration=DURATION',
+          'wall-clock budget, e.g. 4h, 90m (default: unlimited)') { |d| options[:duration] = d }
+  opts.on('--config-dir=PATH',
+          "set CLAUDE_CONFIG_DIR (default: meta/config alongside this script)") { |p| options[:config_dir] = p }
+  opts.on('--[no-]1m-context',
+          'enable 1M context window (default: enabled)') { |v| options[:one_m_context] = v }
+  opts.on('--enable-claudeai-mcp-servers',
+          'enable Claude.ai-managed MCP servers (default: disabled)') { options[:claudeai_mcp] = true }
+  opts.on('--[no-]dangerously-skip-permissions',
+          'pass --dangerously-skip-permissions to claude (default: passed)') { |v| options[:skip_permissions] = v }
+  opts.on('--tools=LIST',
+          'pass --tools through to claude (default: all built-in tools)') { |t| options[:tools] = t }
+  opts.on('--workdir=PATH',
+          'cd to PATH before running (default: current directory)') { |w| options[:workdir] = w }
+  opts.on('-h', '--help') { puts opts; exit }
+  opts.on('-v', '--version') { puts "ralph #{Ralph::VERSION}"; exit }
+end.parse!
+
+prompt_path = ARGV.shift
+if prompt_path.nil?
+  warn 'ralph: PROMPT_PATH is required'
+  exit 1
+end
+
+ralph = Ralph.new(
+  prompt_path: prompt_path,
+  model: options[:model],
+  effort: options[:effort],
+  duration: options[:duration],
+  config_dir: options[:config_dir],
+  one_m_context: options[:one_m_context],
+  claudeai_mcp: options[:claudeai_mcp],
+  skip_permissions: options[:skip_permissions],
+  tools: options[:tools],
+  workdir: options[:workdir]
+)
+
+begin
+  ralph.run
+rescue Interrupt
+  ralph.interrupt!
+  warn "\ninterrupted"
+  exit 130
+end

@@ -1,0 +1,21 @@
+---
+title: YouTube Tests 'Ask YouTube' Conversational AI Search for US Premium Subscribers
+collected_at: '2026-04-28T12:08:00Z'
+slug: youtube-tests-ask-youtube-conversational-ai-search-for-us-pr
+index: 2
+article: YouTube is running an opt-in experiment called ["Ask YouTube"](https://techcrunch.com/2026/04/28/youtube-is-testing-an-ai-powered-search-feature-that-shows-guided-answers/)
+  that replaces the standard video-grid search with AI-generated text summaries, curated
+  video segments with timestamps, and a persistent follow-up thread—letting users
+  query complex multi-step topics like trip itineraries or historical events and refine
+  results conversationally. The feature is available now through June 8 to US Premium
+  subscribers aged 18+ via youtube.com/new; [Engadget notes](https://www.engadget.com/apps/youtube-is-testing-an-ai-search-mode-that-feels-more-like-a-conversation-075057461.html)
+  that early testing showed mixed accuracy, with some queries returning factually
+  inaccurate summaries. Google says it plans to extend access to non-Premium users
+  after the experiment.
+citations:
+- title: YouTube is testing an AI-powered search feature that shows guided answers
+    — TechCrunch
+  url: https://techcrunch.com/2026/04/28/youtube-is-testing-an-ai-powered-search-feature-that-shows-guided-answers/
+- title: YouTube is testing an AI search mode that 'feels more like a conversation'
+    — Engadget
+  url: https://www.engadget.com/apps/youtube-is-testing-an-ai-search-mode-that-feels-more-like-a-conversation-075057461.html

@@ -1,0 +1,24 @@
+---
+title: Anthropic Breaks With OpenAI Over Illinois AI Liability Bills
+collected_at: '2026-04-19T00:07:00Z'
+slug: anthropic-breaks-with-openai-over-illinois-ai-liability-bill
+index: 3
+article: Anthropic and OpenAI have taken opposing positions on a pair of Illinois
+  state AI liability bills, marking one of the first public splits between the two
+  companies on policy. OpenAI backs [SB 3444](https://fortune.com/2026/04/17/illinois-openai-anthropic-ai-catastrophe-liability-bills/),
+  which would largely shield frontier AI developers from liability for catastrophic
+  harms—including mass casualties or property damage exceeding $1 billion—by requiring
+  proof of intentional or reckless conduct, a bar legal experts call unusually high
+  for dangerous technologies. Anthropic opposes SB 3444 as a "get-out-of-jail-free
+  card" and instead supports SB 3261, which mandates public safety and child protection
+  plans, establishes a catastrophic-incident reporting system, and preserves liability
+  for child harm. The standoff is playing out as [both companies simultaneously expand
+  in Illinois](https://www.techbuzz.ai/articles/anthropic-breaks-with-openai-on-illinois-ai-liability-law)
+  and as Illinois becomes a focal point for state-level AI governance debates ahead
+  of the EU AI Act entering full enforcement in August 2026.
+citations:
+- title: Illinois is OpenAI and Anthropic's latest battleground as state tries to
+    assess liability for catastrophes caused by AI — Fortune
+  url: https://fortune.com/2026/04/17/illinois-openai-anthropic-ai-catastrophe-liability-bills/
+- title: Anthropic Breaks With OpenAI on Illinois AI Liability Law — TechBuzz AI
+  url: https://www.techbuzz.ai/articles/anthropic-breaks-with-openai-on-illinois-ai-liability-law

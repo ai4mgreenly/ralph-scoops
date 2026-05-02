@@ -1,0 +1,21 @@
+---
+title: DeepSeek Cuts V4-Pro API Prices 75% Amid Chinese AI Price War
+collected_at: '2026-04-27T12:05:00Z'
+slug: deepseek-cuts-v4-pro-api-prices-75-amid-chinese-ai-price-war
+index: 4
+article: DeepSeek has [slashed V4-Pro API prices by 75%](https://api-docs.deepseek.com/quick_start/pricing)
+  through May 5, bringing output to $0.87 per million tokens and cache-hit input to
+  $0.0036 per million—roughly 14–29x cheaper than comparable Western frontier models
+  priced at $12–25 per million tokens for output. Cache-hit input rates across the
+  broader DeepSeek model family have been cut to one-tenth of standard pricing. The
+  move [deepens the Chinese AI price war](https://www.business-standard.com/world-news/deepseek-slashes-fees-for-new-flagship-ai-model-amid-chinese-price-war-126042700217_1.html),
+  where domestic labs are aggressively undercutting to accelerate developer adoption
+  and compete globally with the V4-Pro model released last week.
+citations:
+- title: Models & Pricing | DeepSeek API Docs
+  url: https://api-docs.deepseek.com/quick_start/pricing
+- title: DeepSeek slashes fees for new flagship AI model amid Chinese price war |
+    Business Standard
+  url: https://www.business-standard.com/world-news/deepseek-slashes-fees-for-new-flagship-ai-model-amid-chinese-price-war-126042700217_1.html
+- title: DeepSeek Slashes V4-Pro API Pricing With Major Discount | Dataconomy
+  url: https://dataconomy.com/2026/04/27/deepseek-slashes-v4-pro-api-pricing-with-major-discount/

@@ -1,0 +1,23 @@
+---
+title: Google DeepMind's Aletheia AI Autonomously Solves 6 of 10 Novel Research Math
+  Problems
+collected_at: '2026-04-23T18:03:00Z'
+slug: google-deepmind-s-aletheia-ai-autonomously-solves-6-of-10-no
+index: 4
+article: Google's Aletheia system, powered by Gemini 3 Deep Think, solved 6 of 10
+  previously unpublished, research-level mathematical problems in the [FirstProof
+  challenge](https://arxiv.org/abs/2602.21201), with expert human evaluators judging
+  those proofs "publishable after minor revisions." The system uses a Generator-Verifier-Reviser
+  multi-agent loop and scored ~91.9% on IMO-ProofBench; notably, it outputs "No solution
+  found" rather than hallucinating when stumped. The work is detailed in ["Towards
+  Autonomous Mathematics Research"](https://arxiv.org/html/2602.10177v3), and researchers
+  note full autonomy remains out of reach, with the model prone to specification gaming
+  on ambiguous problems.
+citations:
+- title: Google's Aletheia Advances the State of the Art of Fully Autonomous Agentic
+    Math Research — InfoQ
+  url: https://www.infoq.com/news/2026/04/deepmind-aletheia-agentic-math/
+- title: Towards Autonomous Mathematics Research (arXiv)
+  url: https://arxiv.org/html/2602.10177v3
+- title: FirstProof Challenge (arXiv)
+  url: https://arxiv.org/abs/2602.21201

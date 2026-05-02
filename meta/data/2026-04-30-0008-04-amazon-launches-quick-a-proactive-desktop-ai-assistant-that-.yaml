@@ -1,0 +1,22 @@
+---
+title: Amazon Launches Quick, a Proactive Desktop AI Assistant That Works Across All
+  Your Apps
+collected_at: '2026-04-30T00:08:00Z'
+slug: amazon-launches-quick-a-proactive-desktop-ai-assistant-that-
+index: 4
+article: At its What's Next with AWS 2026 event, Amazon launched [Amazon Quick](https://www.aboutamazon.com/news/aws/amazon-quick-desktop-ai-assistant)
+  as a native desktop app for Windows and Mac that monitors calendar, email, files,
+  and connected apps to proactively surface insights and draft responses without waiting
+  to be prompted. The assistant integrates with Google Workspace, Microsoft 365, Zoom,
+  Salesforce, Slack, Airtable, and Dropbox, and can generate documents, presentations,
+  and images directly in chat. Free and Plus tiers are available with no AWS account
+  required, and Amazon says it does not use Quick data to train other models. The
+  launch puts AWS directly in competition with Microsoft Copilot and Google Gemini
+  for the [enterprise AI assistant market](https://siliconangle.com/2026/04/28/amazon-revamps-quick-proactive-desktop-app-gets-work-done/).
+citations:
+- title: AWS Launches Amazon Quick Desktop AI Assistant — About Amazon
+  url: https://www.aboutamazon.com/news/aws/amazon-quick-desktop-ai-assistant
+- title: Top Announcements of the What's Next with AWS, 2026 — AWS News Blog
+  url: https://aws.amazon.com/blogs/aws/top-announcements-of-the-whats-next-with-aws-2026/
+- title: Amazon Revamps Quick as a Proactive Desktop App That Gets Work Done — SiliconANGLE
+  url: https://siliconangle.com/2026/04/28/amazon-revamps-quick-proactive-desktop-app-gets-work-done/

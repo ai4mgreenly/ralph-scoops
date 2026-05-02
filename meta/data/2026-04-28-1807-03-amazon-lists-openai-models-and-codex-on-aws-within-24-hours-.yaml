@@ -1,0 +1,19 @@
+---
+title: Amazon Lists OpenAI Models and Codex on AWS Within 24 Hours of Microsoft Exclusivity
+  Ending
+collected_at: '2026-04-28T18:07:00Z'
+slug: amazon-lists-openai-models-and-codex-on-aws-within-24-hours-
+index: 3
+article: Less than a day after OpenAI and Microsoft announced the end of their exclusive
+  cloud arrangement, Amazon made [OpenAI's latest reasoning models, Codex, and a new
+  Bedrock Managed Agents service](https://techcrunch.com/2026/04/28/amazon-is-already-offering-new-openai-products-on-aws/)
+  available through AWS—acting on the $50 billion investment deal Amazon signed with
+  OpenAI earlier this year. The move marks OpenAI's first significant distribution
+  outside Azure and signals a shift to a multi-cloud strategy; Amazon CEO Andy Jassy
+  called the development "a very interesting announcement." The Bedrock Managed Agents
+  service lets customers build OpenAI-powered agents with built-in steering and security
+  controls, positioning AWS directly against Azure AI Foundry in the enterprise agentic
+  market.
+citations:
+- title: Amazon is already offering new OpenAI products on AWS — TechCrunch
+  url: https://techcrunch.com/2026/04/28/amazon-is-already-offering-new-openai-products-on-aws/

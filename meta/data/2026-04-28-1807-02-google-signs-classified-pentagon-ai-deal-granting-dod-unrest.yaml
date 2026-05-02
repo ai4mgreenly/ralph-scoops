@@ -1,0 +1,26 @@
+---
+title: Google Signs Classified Pentagon AI Deal Granting DoD Unrestricted Gemini Access
+collected_at: '2026-04-28T18:07:00Z'
+slug: google-signs-classified-pentagon-ai-deal-granting-dod-unrest
+index: 2
+article: Google signed a classified agreement with the Department of Defense allowing
+  Gemini to be used for "any lawful government purpose" on classified networks, becoming
+  the third major AI company—after OpenAI and xAI—to do so, and filling the slot left
+  when [Anthropic was blacklisted](https://techcrunch.com/2026/04/28/google-expands-pentagons-access-to-its-ai-after-anthropics-refusal/)
+  for refusing equivalent terms. The contract requires Google to adjust its AI safety
+  settings at the government's request and explicitly gives Google "no right to control
+  or veto" how the DoD uses the models; non-binding language discourages autonomous
+  weapons and domestic mass surveillance but is unenforceable. More than 600 Google
+  employees, including some DeepMind executives, signed an open letter opposing the
+  deal before it was signed, according to [Bloomberg](https://www.bloomberg.com/news/articles/2026-04-28/google-allows-pentagon-to-use-its-ai-in-classified-military-work);
+  Google did not respond to requests for comment.
+citations:
+- title: Google expands Pentagon's access to its AI after Anthropic's refusal — TechCrunch
+  url: https://techcrunch.com/2026/04/28/google-expands-pentagons-access-to-its-ai-after-anthropics-refusal/
+- title: Google Grants Pentagon Access to AI for Classified Military Projects — Bloomberg
+  url: https://www.bloomberg.com/news/articles/2026-04-28/google-allows-pentagon-to-use-its-ai-in-classified-military-work
+- title: Google and the Pentagon sign classified deal for DoD access to Gemini — Engadget
+  url: https://www.engadget.com/ai/google-and-the-pentagon-sign-classified-deal-to-give-the-department-of-defense-unfettered-access-to-its-ai-models-155211834.html
+- title: Google's updated Pentagon deal uses Gemini for 'any lawful government purpose'
+    — 9to5Google
+  url: https://9to5google.com/2026/04/28/googles-updated-pentagon-deal-uses-gemini-for-any-lawful-government-purpose-with-classified-data/

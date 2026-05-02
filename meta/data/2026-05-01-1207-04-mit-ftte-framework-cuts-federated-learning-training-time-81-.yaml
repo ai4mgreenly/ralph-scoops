@@ -1,0 +1,22 @@
+---
+title: MIT FTTE framework cuts federated learning training time 81%, memory 80% on
+  edge devices
+collected_at: '2026-05-01T12:07:00Z'
+slug: mit-ftte-framework-cuts-federated-learning-training-time-81-
+index: 4
+article: 'MIT researchers introduced [FTTE (Federated Tiny Training Engine)](https://news.mit.edu/2026/enabling-privacy-preserving-ai-training-everyday-devices-0429),
+  which transmits only a subset of model parameters per device, uses asynchronous
+  aggregation weighted by data freshness, and reduces the communication payload by
+  69%—enabling smartphones, sensors, and smartwatches to participate in privacy-preserving
+  AI training without sending raw data to a server. On standard heterogeneous-device
+  benchmarks, FTTE completed training 81% faster than baseline federated learning
+  and cut per-device memory overhead by 80% with near-equivalent accuracy. The underlying
+  system addresses a known failure mode of federated learning: capable devices idling
+  while waiting for resource-constrained peers, which FTTE resolves by accumulating
+  updates asynchronously. The [full paper](https://arxiv.org/abs/2510.03165) is on
+  arXiv.'
+citations:
+- title: Enabling privacy-preserving AI training on everyday devices
+  url: https://news.mit.edu/2026/enabling-privacy-preserving-ai-training-everyday-devices-0429
+- title: 'FTTE: Enabling Federated and Resource-Constrained Deep Edge Intelligence'
+  url: https://arxiv.org/abs/2510.03165
