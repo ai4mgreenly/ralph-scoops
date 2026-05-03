@@ -1,0 +1,34 @@
+#!/usr/bin/env bash
+# Record a bullet ID as verified in ./verified.jsonl. Idempotent:
+# if the ID is already present, do nothing. Otherwise append a new
+# row capturing the basis, current iteration, and timestamp.
+#
+# Usage: meta/bin/record-verified R-XXX-XXXXXXX "<basis command>"
+set -euo pipefail
+
+ID="${1:?id required}"
+BASIS="${2:?basis required}"
+
+SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
+REPO_ROOT="$(dirname "$(dirname "$SCRIPT_DIR")")"
+cd "$REPO_ROOT"
+
+if [ -f verified.jsonl ] && \
+   jq -e --arg id "$ID" 'select(.id == $id)' verified.jsonl >/dev/null 2>&1; then
+    exit 0
+fi
+
+if [ -f devlog.jsonl ]; then
+    ITER=$(tail -n 1 devlog.jsonl | jq -r '.iteration // 0')
+else
+    ITER=0
+fi
+TS=$(date -u +%Y-%m-%dT%H:%M:%SZ)
+
+jq -nc \
+    --arg id "$ID" \
+    --arg basis "$BASIS" \
+    --argjson iter "$ITER" \
+    --arg ts "$TS" \
+    '{id:$id, basis:$basis, verified_at_iter:$iter, verified_at:$ts}' \
+    >> verified.jsonl

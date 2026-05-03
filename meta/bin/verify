@@ -1,6 +1,11 @@
 #!/usr/bin/env bash
-# Diff bullet IDs in the spec against IDs verified elsewhere (tests, devlog).
-# IDs look like R-NAMESPACE-XXXXXXX where XXXXXXX is base32hex (0-9, A-V).
+# Diff bullet IDs in the spec against IDs recorded in
+# ./verified.jsonl. IDs look like R-NAMESPACE-XXXXXXX where
+# XXXXXXX is base32hex (0-9, A-V).
+#
+# Read-only — never modifies verified.jsonl. Orphans (IDs in
+# verified.jsonl whose bullets no longer exist in the spec) are
+# reported as informational; they do not block DONE.
 set -euo pipefail
 
 SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
@@ -15,22 +20,34 @@ count() {
 }
 
 spec_ids=$(grep -hoE "$ID_PATTERN" $SPEC_GLOB 2>/dev/null | sort -u || true)
-verified_ids=$(grep -rhoE \
-    --exclude-dir=meta --exclude-dir=.git --exclude-dir=node_modules \
-    "$ID_PATTERN" . 2>/dev/null | sort -u || true)
+if [ -f verified.jsonl ]; then
+    verified_ids=$(jq -r '.id // empty' verified.jsonl 2>/dev/null | sort -u || true)
+else
+    verified_ids=""
+fi
 
-work=$(comm -23 <(printf '%s\n' "$spec_ids") <(printf '%s\n' "$verified_ids"))
-orphans=$(comm -13 <(printf '%s\n' "$spec_ids") <(printf '%s\n' "$verified_ids"))
-mapped=$(comm -12 <(printf '%s\n' "$spec_ids") <(printf '%s\n' "$verified_ids"))
+if [ -z "$spec_ids" ]; then
+    work=""
+    mapped=""
+    orphans="$verified_ids"
+elif [ -z "$verified_ids" ]; then
+    work="$spec_ids"
+    mapped=""
+    orphans=""
+else
+    work=$(comm -23 <(echo "$spec_ids") <(echo "$verified_ids"))
+    orphans=$(comm -13 <(echo "$spec_ids") <(echo "$verified_ids"))
+    mapped=$(comm -12 <(echo "$spec_ids") <(echo "$verified_ids"))
+fi
 
 echo "spec:     $(count "$spec_ids")"
 echo "mapped:   $(count "$mapped")"
 echo "work:     $(count "$work")"
-echo "orphans:  $(count "$orphans")"
+echo "orphans:  $(count "$orphans")  (informational; does not block DONE)"
 
 if [ -n "$work" ]; then
     echo
-    echo "WORK TO DO (in spec, not verified):"
+    echo "WORK TO DO (in spec, not in verified.jsonl):"
     while IFS= read -r id; do
         ctx=$(grep -hF "$id" $SPEC_GLOB 2>/dev/null | head -1 | sed -E 's/^[[:space:]]*-[[:space:]]*//')
         echo "  $id  ${ctx:0:100}"
@@ -39,9 +56,8 @@ fi
 
 if [ -n "$orphans" ]; then
     echo
-    echo "ORPHANS (verified but not in spec — likely stale):"
+    echo "ORPHANS (in verified.jsonl, no longer in spec — bullet was deleted or edited):"
     while IFS= read -r id; do
-        loc=$(grep -rln "$id" --exclude-dir=meta --exclude-dir=.git . 2>/dev/null | head -1)
-        echo "  $id  $loc"
+        echo "  $id"
     done <<< "$orphans"
 fi

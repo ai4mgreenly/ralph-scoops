@@ -29,8 +29,9 @@ You may NOT write anywhere inside `meta/`.
     in the live store, copy or transform it into the live location
     (somewhere at the repo root, in whatever shape you choose).
   - `meta/bin/` — harness scripts. **Run** the documented ones
-    (`meta/bin/newid`, `meta/bin/verify`) as instructed below; do
-    not read their source or modify them.
+    (`meta/bin/newid`, `meta/bin/verify`,
+    `meta/bin/record-verified`) as instructed below; do not read
+    their source or modify them.
   - `meta/config/` — harness internals. Do not read or modify.
 
 ## OODA loop
@@ -97,37 +98,42 @@ retired, a fresh one is assigned via `meta/bin/newid`); this is
 how the verification system notices that a previously-pinned test
 may now be stale.
 
-`meta/bin/verify` is the mechanical source of truth for
-verification status. It greps the spec for all bullet IDs and
-greps everywhere else in the repo for the same pattern, then
-reports:
+`./verified.jsonl` at the repo root is the cumulative ledger of
+which bullets have been verified. One JSON object per line;
+**append-only from the loop's side** (use `>>` shell redirection
+via Bash, never `Write` or `Edit` — the file may be tailed). Each
+row records `{id, basis, verified_at_iter, verified_at}`.
 
-- **work** — IDs in the spec, not referenced anywhere else. These
+When you observe a test passing that pins a bullet — or any other
+mechanically-checkable predicate that proves the bullet — record
+it via:
+
+    meta/bin/record-verified R-XXX-XXXXXXX "<basis command>"
+
+The script is idempotent: if the ID is already in
+`verified.jsonl`, nothing happens. The `basis` is the shell
+command that proved the verification (`go test ./web -run
+TestReadmeMentionsMetaData`, `grep -q meta/data/ README.md`,
+etc.) — it is documentation/audit info, not re-executed.
+
+`meta/bin/verify` reads the spec and `verified.jsonl` and reports:
+
+- **work** — IDs in the spec, not in `verified.jsonl`. These
   bullets still need verification.
-- **orphans** — IDs referenced in code/devlog but no longer in the
-  spec. Either the bullet was deleted (delete the reference) or
-  the bullet was edited and got a new ID (re-pin under the new
-  ID).
-- **mapped** — IDs in both. Done; do not re-walk.
+- **mapped** — IDs in both. Done.
+- **orphans** — IDs in `verified.jsonl` whose bullets no longer
+  exist in the spec (deleted or edited → new ID). Informational —
+  does not block DONE; the orphan rows just sit in the file as a
+  history of what was verified previously.
 
-There are two ways to make a bullet "mapped":
+You may also add a `// pins: R-XXX-XXXXXXX` comment above the
+test in your test file if you find it useful as documentation —
+it has no effect on verification.
 
-1. **Code test.** Write or identify a test that pins the bullet's
-   behavior. Add the ID as a comment in the test file, e.g.
-   `// pins: R-WEB-D7RBQ48` directly above the test function. The
-   verify script greps for the ID; the comment satisfies the grep.
-
-2. **Agent verification.** For bullets that are not unit-testable
-   but can be judged by reading files (e.g. "README documents the
-   command for running the test suite"), record the verification
-   in this iteration's `evidence` field including the bullet ID
-   and the basis (see schema below). The ID in `evidence` also
-   satisfies the grep.
-
-After a wipe of the implementation, `verify` reports every spec ID
-as `work` — no test files or devlog entries reference any IDs
-anymore. Begin at iteration 1; the spec is the only durable thing,
-and the loop rebuilds verifications from it.
+After a wipe of the implementation, `verified.jsonl` is gone (it
+lives at the repo root, not in `meta/`), and `verify` reports
+every spec ID as `work`. Begin at iteration 1 and rebuild
+verifications from scratch; the spec is the only durable thing.
 
 ## Devlog entry schema
 
@@ -142,7 +148,7 @@ fields, all required:
 | `orient`     | string  | Where in the build you are: starting, scaffolding, mid-feature, filling gaps, testing, auditing. |
 | `decide`     | string  | The smallest next action you chose, and why it is the smallest. |
 | `act`        | string  | What you actually did: files touched, commands run, decisions made. |
-| `evidence`   | string  | Test output excerpt, file paths, command results — anything that proves the action landed. When verifying a spec bullet by agent reasoning (no code test), include the bullet's ID and the basis here, e.g. `R-REA-D7RBQ1O — README.md:32 references meta/data/`. (For code-test verifications, the ID lives in the test file as a `// pins: R-XXX-XXXXXXX` comment; this field can just reference that test.) The verify script greps for `R-XXX-XXXXXXX` patterns wherever they appear. |
+| `evidence`   | string  | Test output excerpt, file paths, command results — anything that proves the action landed. Verifications are recorded separately via `meta/bin/record-verified` (see "Spec IDs and verification" above), not here. |
 | `next`       | string  | One or two sentences written for the next iteration: what to pick up, what state was left in flight, any earlier-iteration references they will need (e.g. "see iteration 7 for design X"). |
 | `spec_issues` | string | Contradictions, ambiguities, or material gaps you noticed in `meta/requirements/` during this iteration. Use `"none"` when nothing notable came up. The human revising the spec reads this field across iterations to find quality issues. |
 
@@ -177,27 +183,32 @@ the build is done. Run it; read the result.
 DONE means all of:
 
 1. `./test.sh` passes.
-2. `meta/bin/verify` reports `work: 0` and `orphans: 0`.
-3. The mappings are *strong* — each test that pins a bullet would
-   actually fail if the bullet's behavior were broken. The verify
-   script can only check that an ID is *referenced*, not that the
-   reference is meaningful; that judgment is yours.
+2. `meta/bin/verify` reports `work: 0`. (Orphans are
+   informational and do not block DONE.)
+3. The mappings are *strong* — each test (or basis) recorded in
+   `verified.jsonl` would actually fail if the bullet's behavior
+   were broken. Verify can only check that an ID is *recorded*,
+   not that the recorded basis is meaningful or currently
+   passing; that judgment is yours, backed by `./test.sh`.
 
 If any of these is false, return CONTINUE and pick the smallest
-action toward DONE: write or strengthen one test, address one
-orphan, or fix one failing test. A single iteration handles one
-bullet; a sweeping "fix everything" pass is not the loop's shape.
+action toward DONE: write or strengthen one test, record a
+verification, or fix one failing test. A single iteration handles
+one bullet; a sweeping "fix everything" pass is not the loop's
+shape.
 
-### Strong mappings, not just present mappings
+### Strong mappings, not just recorded mappings
 
-Tagging a test with `// pins: R-XXX-XXXXXXX` makes verify happy
-but does not make the mapping true. The test must fail when the
-bullet's behavior breaks. When you tag a test with an ID, ask
+Recording a verification via `meta/bin/record-verified` makes
+verify count the bullet as mapped, but recording is not the same
+as proving. The basis you record must actually fail when the
+bullet's behavior breaks. When you record a verification, ask
 yourself: *if I wrote a deliberately broken implementation of
 this bullet — literal `[back]` for the back link, a divider
 painted with `border-bottom` instead of `<hr>`, etc. — which
-assertion in this test would fire?* If you cannot name one, the
-test is weak; strengthen it before tagging.
+assertion in this test (or which check in this basis) would
+fire?* If you cannot name one, the verification is weak;
+strengthen the test or basis before recording.
 
 Common weak-mapping patterns, drawn from past failures of this
 loop:
@@ -225,15 +236,19 @@ computed-value behavior.
 
 ### Handling orphans
 
-If `verify` reports orphans (IDs referenced in tests/devlog but
-not in spec), two cases:
+Orphans are IDs in `verified.jsonl` whose bullets no longer exist
+in the spec. They do not block DONE; they just sit in the file as
+a record that a previous version of the spec had this bullet and
+you verified it once. Two cases worth considering:
 
-- **Bullet was deleted.** Delete the test (or let the devlog
-  reference age out — it is harmless and cannot be edited).
-- **Bullet was edited.** It now has a new ID; the old reference
-  is stale. Re-evaluate whether the existing test still pins the
-  bullet's *new* behavior. If yes, update the comment to the new
-  ID. If the meaning changed, fix the test before re-tagging.
+- **Bullet was deleted.** The orphan row is harmless. The
+  underlying test (if any) may no longer be needed — judgment
+  call whether to delete it.
+- **Bullet was edited.** It now has a new ID, which appears in
+  `work`. If the existing test still pins the bullet's *new*
+  behavior, run `meta/bin/record-verified` with the new ID to
+  mark it verified. If the meaning changed, fix the test (or
+  basis) before recording.
 
 ## You are doing one iteration
 

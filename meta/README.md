@@ -84,9 +84,15 @@ For example, an exploratory run on a cheaper model with a hard cap:
   `date +%s`). Use when authoring a new testable bullet in the spec
   or replacing the ID on an edited bullet. Calls within the same
   second collide; sleep 1 if generating in bulk.
-- `meta/bin/verify` — diffs spec bullet IDs against IDs referenced
-  in the implementation (test files, devlog). Reports `work` (in
-  spec, not verified), `orphans` (verified, not in spec), `mapped`
-  (both). The loop consults this every iteration to decide what to
-  work on; run it manually any time to see the build's verification
-  state.
+- `meta/bin/verify` — diffs spec bullet IDs against IDs recorded
+  in `./verified.jsonl`. Reports `work` (in spec, not verified),
+  `orphans` (verified previously but bullet no longer in spec —
+  informational), `mapped` (both). Read-only — never modifies
+  `verified.jsonl`. The loop consults this every iteration to
+  decide what to work on; run it manually any time to see the
+  build's verification state.
+- `meta/bin/record-verified ID "<basis>"` — appends a verification
+  row to `./verified.jsonl` for the given bullet ID. Idempotent:
+  no-op if the ID is already present. The basis is a shell command
+  documenting what proved the verification (e.g. `go test -run
+  TestX`); it is recorded for audit, not re-executed by `verify`.
