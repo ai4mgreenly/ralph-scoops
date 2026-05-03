@@ -54,6 +54,9 @@ this spec were shorthand for "this is a button," not literal text.
 On the first page the `prev` button is absent or inactive; on the
 last page the `next` button is absent or inactive.
 
+The default page size is **10 stories per page** when the request
+does not specify one.
+
 ## Detail page
 
 Each story has a permanent URL. The detail page shows:
@@ -104,12 +107,70 @@ index page 1. The implementer chooses the mechanism (query
 parameter on the detail URL, `Referer` header, in-page history
 script, etc.); only the behavior is specified.
 
+## Site banner
+
+Every page renders a banner at the top — above all other content,
+including the detail page's `back` link — that displays the site
+name `Ralph Scoops`. The banner has a black background and the
+site-name text is rendered in a very light gray, so it reads as a
+subdued mark against the dark bar rather than as primary content.
+The banner spans the full viewport width even when the main
+content container is constrained and centered.
+
+The site-name text is **horizontally centered** within the banner
+and rendered at a banner-prominent size — at least **1.5rem
+(24px)** with **weight 600** — so it reads as the page header
+rather than as ordinary running text.
+
+## Typography
+
+Typography is tuned for long-form reading. Concrete values:
+
+- **Body face**: Source Serif 4, loaded from Google Fonts at the
+  weights `400` and `600`, with a fallback stack of
+  `Charter, Georgia, Cambria, "Times New Roman", serif`. The
+  Google Fonts stylesheet is referenced from the page head via a
+  `<link rel="stylesheet" href="https://fonts.googleapis.com/...">`
+  tag.
+- **Root size**: `html { font-size: 16px }`. Body copy is
+  `1.1875rem` (19px). Below a 480px viewport, body copy drops to
+  `1.0625rem` (17px).
+- **Heading scale** (modular ratio 1.2): h1 `2rem` (32px), h2
+  `1.625rem` (26px), h3 `1.375rem` (22px), h4 `1.1875rem` (19px),
+  meta/small text `1rem` (16px).
+- **Line-height**: `1.6` (unitless) on body; `1.2` on headings.
+- **Reading column**: the inner content column on both index and
+  detail pages has `max-width: 42rem` (~672px) and is
+  horizontally centered within the 1024px outer container. The
+  outer container holds the column plus margins; the prose itself
+  never stretches to 1024px.
+- **Spacing**: paragraphs get `margin: 0 0 1em`; h2 takes
+  `margin-top: 2em`; h3 takes `margin-top: 1.6em`; the article
+  body gets `padding-block: 48px` on viewports ≥ 768px and
+  `32px` below; horizontal page padding follows
+  `padding-inline: clamp(20px, 4vw, 48px)` on the main container
+  and on the banner so the wordmark column-aligns with the prose.
+- **Color palette** (all grayscale, equal RGB components):
+  - background `#fdfdfd`
+  - body text `#1a1a1a`
+  - headings `#0d0d0d`
+  - muted/meta text `#595959`
+  - banner background `#0d0d0d`
+  - banner text `#e6e6e6`
+
 ## Styling and responsiveness
 
 Pages are styled for comfortable blog reading: a readable font, a
 generous line-height, a constrained content width so lines do not
 stretch uncomfortably wide on a large monitor, adequate spacing
 between rows in the index and between paragraphs in the article.
+
+The main content container is sized for a 13-inch laptop display:
+its rendered width never exceeds **1024 pixels**, and on viewports
+wider than that the container is horizontally centered so the
+unused space splits evenly into left and right margins. Narrower
+viewports (phone- and tablet-width) may use the full available
+width as before.
 
 The palette is monochrome: all text is rendered in shades of black
 or gray — no chromatic hues anywhere, including in links and
@@ -207,3 +268,84 @@ control and article remain legible at narrow widths.
 - [R-WEB-D7RBQB0] At a 375px viewport, the rendered detail page has no element
   extending past the viewport horizontally and the page has no
   horizontal scroll.
+- [R-WEB-D7RGOV0] At a viewport wider than 1024px (e.g. 1440px), the main
+  content container's rendered width is at most 1024px on both
+  the index page and the detail page, and the container is
+  horizontally centered — the rendered left and right margins
+  outside the container are equal (within 1px). At viewports of
+  1024px or narrower, the container may occupy the full available
+  width.
+- [R-WEB-D7RGUA8] Both the index page and the detail page render a banner at
+  the top of the page — appearing in the DOM before any other
+  visible content (including the detail page's `back` link) —
+  whose visible text contains exactly `Ralph Scoops` (with that
+  capitalization and a single ASCII space between the words).
+  The banner's computed `background-color` is black (RGB `0,0,0`
+  or visually indistinguishable from it), and the site-name
+  text's computed `color` is a very light gray (equal red,
+  green, and blue components, each at least `0xC0`/192). The
+  banner element spans the full viewport width regardless of the
+  main content container's width constraint.
+- [R-WEB-D7RGTAG] Every page response includes, in `<head>`, a
+  `<link rel="stylesheet">` whose `href` resolves to
+  `https://fonts.googleapis.com/css2` and whose query string
+  requests `Source Serif 4` at weights `400` and `600`. The
+  served CSS sets the `body` element's `font-family` to a stack
+  whose first declared family is `"Source Serif 4"`, followed
+  (in order) by at least `Charter`, `Georgia`, `Cambria`,
+  `"Times New Roman"`, and a generic `serif`. The body computed
+  `font-weight` is `400`; headings (`h1`–`h4`) and `strong`
+  compute to `600`.
+- [R-WEB-D7RGTAO] At a viewport ≥ 768px, the computed `font-size` on `body`
+  is exactly `19px` (`1.1875rem` against a `16px` root); on
+  `h1` `32px`; on `h2` `26px`; on `h3` `22px`; on `h4` `19px`.
+  The computed `line-height` on `body` is `1.6` × `font-size`
+  (within 0.5px); on `h1`–`h4` it is `1.2` × `font-size` (within
+  0.5px). At a viewport of 375px, the computed `font-size` on
+  `body` is `17px` (`1.0625rem`).
+- [R-WEB-D7RGTB0] On both the index page and the detail page, at a 1440px
+  viewport, the rendered content column that holds the prose
+  (story rows on the index, article body on the detail page) has
+  a computed `max-width` of `42rem` (672px ± 1px) and is
+  horizontally centered within the 1024px outer container — the
+  rendered left and right margins between the column and the
+  outer container's content edges are equal within 1px. The
+  prose column's rendered width never exceeds 672px on either
+  page at any viewport ≥ 768px.
+- [R-WEB-D7RGTB8] The page renders the following exact computed colors (all
+  channels equal):
+  - `body` `background-color`: `rgb(253,253,253)` (`#fdfdfd`).
+  - `body` text `color`: `rgb(26,26,26)` (`#1a1a1a`).
+  - `h1`, `h2`, `h3`, `h4` `color`: `rgb(13,13,13)` (`#0d0d0d`).
+  - Muted/meta elements (the index date/time column and the
+    detail page's date/time line) `color`: `rgb(89,89,89)`
+    (`#595959`).
+  - Banner `background-color`: `rgb(13,13,13)` (`#0d0d0d`).
+  - Banner site-name text `color`: `rgb(230,230,230)` (`#e6e6e6`).
+- [R-WEB-D7RGTBG] Computed spacing on rendered pages matches:
+  - Body `<p>`: `margin-block-start: 0`,
+    `margin-block-end` ≈ 1em (within 1px of the body
+    `font-size`).
+  - `<h2>`: `margin-block-start` ≈ 2em (within 1px of `2 ×
+    body font-size`).
+  - `<h3>`: `margin-block-start` ≈ 1.6em (within 1px).
+  - The main content container's `padding-inline` follows
+    `clamp(20px, 4vw, 48px)`: at a 375px viewport it is `20px`
+    (within 1px); at a 1440px viewport it is `48px` (within
+    1px). The banner element's `padding-inline` matches the
+    main container's at the same viewport so the wordmark's
+    inner edge column-aligns with the prose column edges.
+  - The article body's `padding-block` is `48px` (within 1px)
+    at a viewport ≥ 768px and `32px` (within 1px) at a 375px
+    viewport.
+- [R-WEB-D7RGTBO] The banner's site-name text is horizontally centered within
+  the banner — its computed `text-align` is `center` (or its
+  rendered horizontal midpoint is within 1px of the banner's
+  horizontal midpoint) — and is rendered at a banner-prominent
+  size: computed `font-size` ≥ `24px` (`1.5rem`) and computed
+  `font-weight` ≥ `600`.
+- [R-WEB-D7RGTEO] When the index is requested without an explicit page-size
+  parameter, the rendered page contains at most 10 story rows.
+  With a live store of 11 or more stories, the default
+  (no-parameter) request to the index renders exactly 10 rows
+  and a pagination control reading `page 1 of M` with `M ≥ 2`.

@@ -4,7 +4,7 @@ This repo holds an autonomous build loop. On a fresh checkout, only
 `meta/` exists — the application it builds (`ralph-scoops`) is
 generated into the repo root by repeated runs of the loop. See
 `meta/requirements/OVERVIEW.md` for what is being built and
-`meta/PROMPT.md` for how the agent inside the loop is instructed to
+`meta/RALPH.md` for how the agent inside the loop is instructed to
 work.
 
 ## Prerequisites
@@ -49,9 +49,9 @@ aren't there or ignore ones that are.
 
 The minimum invocation, with all defaults:
 
-    meta/bin/ralph meta/PROMPT.md
+    meta/bin/ralph meta/RALPH.md
 
-This drives `claude` in a loop, sending `meta/PROMPT.md` as the user
+This drives `claude` in a loop, sending `meta/RALPH.md` as the user
 message each iteration, until the agent returns `{"status":"DONE"}` or
 the loop is interrupted. The iteration log is `./devlog.jsonl` at the
 repo root, appended one JSON line per iteration. Re-running `ralph`
@@ -71,7 +71,7 @@ real cost on a long build. Common flags to constrain or tune a run:
 
 For example, an exploratory run on a cheaper model with a hard cap:
 
-    meta/bin/ralph --model haiku --duration 30m meta/PROMPT.md
+    meta/bin/ralph --model haiku --duration 30m meta/RALPH.md
 
 ## Helper scripts
 
