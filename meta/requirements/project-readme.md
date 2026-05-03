@@ -23,9 +23,9 @@ of the project's user-facing documentation.
 
 ## Tests
 
-- `README.md` exists at the repo root.
-- `README.md` describes ralph-scoops's purpose in at least one
+- [R-REA-D7RBQ0O] `README.md` exists at the repo root.
+- [R-REA-D7RBQ10] `README.md` describes ralph-scoops's purpose in at least one
   paragraph.
-- `README.md` documents the command(s) for running the application
+- [R-REA-D7RBQ1G] `README.md` documents the command(s) for running the application
   locally and for running the test suite.
-- `README.md` mentions `meta/data/` as the seed source.
+- [R-REA-D7RBQ1O] `README.md` mentions `meta/data/` as the seed source.

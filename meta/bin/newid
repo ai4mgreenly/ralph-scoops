@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+set -euo pipefail
+printf '%08x' "$(date +%s)" | xxd -r -p | basenc --base32hex | tr -d '='
+echo

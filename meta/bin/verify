@@ -1,0 +1,47 @@
+#!/usr/bin/env bash
+# Diff bullet IDs in the spec against IDs verified elsewhere (tests, devlog).
+# IDs look like R-NAMESPACE-XXXXXXX where XXXXXXX is base32hex (0-9, A-V).
+set -euo pipefail
+
+SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
+REPO_ROOT="$(dirname "$(dirname "$SCRIPT_DIR")")"
+cd "$REPO_ROOT"
+
+SPEC_GLOB="meta/requirements/*.md"
+ID_PATTERN='R-[A-Z][A-Z0-9]*-[0-9A-V]{7}'
+
+count() {
+    if [ -z "$1" ]; then echo 0; else printf '%s\n' "$1" | wc -l; fi
+}
+
+spec_ids=$(grep -hoE "$ID_PATTERN" $SPEC_GLOB 2>/dev/null | sort -u || true)
+verified_ids=$(grep -rhoE \
+    --exclude-dir=meta --exclude-dir=.git --exclude-dir=node_modules \
+    "$ID_PATTERN" . 2>/dev/null | sort -u || true)
+
+work=$(comm -23 <(printf '%s\n' "$spec_ids") <(printf '%s\n' "$verified_ids"))
+orphans=$(comm -13 <(printf '%s\n' "$spec_ids") <(printf '%s\n' "$verified_ids"))
+mapped=$(comm -12 <(printf '%s\n' "$spec_ids") <(printf '%s\n' "$verified_ids"))
+
+echo "spec:     $(count "$spec_ids")"
+echo "mapped:   $(count "$mapped")"
+echo "work:     $(count "$work")"
+echo "orphans:  $(count "$orphans")"
+
+if [ -n "$work" ]; then
+    echo
+    echo "WORK TO DO (in spec, not verified):"
+    while IFS= read -r id; do
+        ctx=$(grep -hF "$id" $SPEC_GLOB 2>/dev/null | head -1 | sed -E 's/^[[:space:]]*-[[:space:]]*//')
+        echo "  $id  ${ctx:0:100}"
+    done <<< "$work"
+fi
+
+if [ -n "$orphans" ]; then
+    echo
+    echo "ORPHANS (verified but not in spec — likely stale):"
+    while IFS= read -r id; do
+        loc=$(grep -rln "$id" --exclude-dir=meta --exclude-dir=.git . 2>/dev/null | head -1)
+        echo "  $id  $loc"
+    done <<< "$orphans"
+fi

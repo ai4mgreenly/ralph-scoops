@@ -51,13 +51,13 @@ the intent above is sufficient guidance.
 
 ## Tests
 
-- The collector triggers a run at each of 00:00, 06:00, 12:00,
+- [R-COL-D7RBPVG] The collector triggers a run at each of 00:00, 06:00, 12:00,
   18:00 local time when running on the default schedule.
-- The collector does not fire a run on startup; it waits for the
+- [R-COL-D7RBPVO] The collector does not fire a run on startup; it waits for the
   next scheduled slot.
-- The cadence is configurable via a documented mechanism (e.g.
+- [R-COL-D7RBQ00] The cadence is configurable via a documented mechanism (e.g.
   command-line flag, configuration file, environment variable).
-- A scheduled run consults the existing live store for covered
+- [R-COL-D7RBQ08] A scheduled run consults the existing live store for covered
   source URLs before invoking `claude`.
-- A run that returns zero stories writes nothing and produces no
+- [R-COL-D7RBQ0G] A run that returns zero stories writes nothing and produces no
   errors.

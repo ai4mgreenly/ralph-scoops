@@ -1,3 +1,10 @@
-# Persistent CLAUDE_CONFIG_DIR for the builder, populated on first login.
+# Track only the harness. Everything ralph builds at the repo root
+# is a generated artifact and stays out of git.
+/*
+!/.gitignore
+!/meta/
+
+# Within meta/, the project-scoped CLAUDE_CONFIG_DIR is populated at
+# login time and contains credentials — keep it untracked.
 meta/config/*
 !meta/config/.keep
