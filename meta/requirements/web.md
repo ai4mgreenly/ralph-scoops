@@ -54,6 +54,17 @@ this spec were shorthand for "this is a button," not literal text.
 On the first page the `prev` button is absent or inactive; on the
 last page the `next` button is absent or inactive.
 
+The pagination control's three visible parts — the `prev` pill,
+the `page N of M` text, and the `next` pill — are centered as a
+group within the main content container. The group's left and
+right edges (the leftmost edge of `prev` and the rightmost edge
+of `next`) sit equidistant from the container's content edges;
+wrapping the group in a centered container while leaving the
+visible children left-aligned within that container does not
+count as centering. A clear vertical gap separates the group from
+the last story row above it so it does not sit flush against the
+final row's divider.
+
 The default page size is **10 stories per page** when the request
 does not specify one.
 
@@ -65,11 +76,33 @@ Each story has a permanent URL. The detail page shows:
 - date and time the story was collected (`collected_at`),
   rendered in the same font and the same subdued gray color used
   for the date/time column on the index
-- the article body, rendered from its markdown source; every URL
-  in the article (markdown links and bare URLs) renders as an
+- the article body, rendered from its markdown source. Standard
+  CommonMark constructs in the source render to their semantic
+  HTML equivalents — bold (`**text**` / `__text__`) as
+  `<strong>`, italic (`*text*` / `_text_`) as `<em>`, inline
+  code (`` `code` ``) as `<code>`, unordered lists (`- item`)
+  as `<ul><li>`, ordered lists (`1. item`) as `<ol><li>`,
+  blockquotes (`> text`) as `<blockquote>`, and paragraphs
+  separated by blank lines as separate `<p>` tags. Every URL in
+  the source — markdown links and bare URLs — renders as an
   active HTML link
 - the citations list — each `{title, url}` rendered as an active
   link
+
+A small section header reading exactly `Citations` introduces the
+citations list. The header sits after the divider that follows the
+article body and before the first citation entry. It is rendered
+at the meta/small text size (`1rem` / 16px) in the muted/meta
+gray (`#595959`) — smaller and more subdued than the article body
+so the section reads as a footnote-style label rather than a
+peer of the article's prose. The header does not add a divider;
+the post-article divider remains exactly one line, and the header
+simply labels the section that follows.
+
+Each citation entry — its `{title, url}` rendered as an active
+link — uses smaller text than the `Citations` header (`0.875rem` /
+14px) and the same muted/meta gray (`#595959`). The grayscale link
+rules from elsewhere on the site still apply to citation links.
 
 A subdued horizontal divider — the same style used between rows
 on the index — is rendered after the article body and after each
@@ -91,11 +124,17 @@ URL scheme for the detail page is the implementer's choice
 (`/story/<id>`, `/s/<slug>`, etc.).
 
 A back link is rendered at the top of the detail page, before the
-story title. The back link is styled as the same small pill/button
-used for the index pagination's `prev` and `next` controls; its
-label is exactly `back`. No square brackets appear in the rendered
-output — the brackets in earlier drafts of this spec were
-shorthand for "this is a button," not literal text.
+story title. The back link spans the full width of the content
+column with its label horizontally centered within the button. It
+keeps the rounded button affordance (background, border-radius)
+of the index pagination's `prev` and `next` controls, but is wider
+rather than the small pill those controls use. Its computed
+background color matches the computed background color of the
+`prev` and `next` pills on the index pagination, so the three
+button-style controls read as a coherent set across pages. Its
+label is exactly `back`. No square brackets appear in the
+rendered output — the brackets in earlier drafts of this spec
+were shorthand for "this is a button," not literal text.
 
 Following the back link returns the visitor to the same page of
 the index from which they navigated — clicking a title on index
@@ -106,6 +145,13 @@ URL without first visiting the index), the back link returns to
 index page 1. The implementer chooses the mechanism (query
 parameter on the detail URL, `Referer` header, in-page history
 script, etc.); only the behavior is specified.
+
+All major content blocks on the detail page — the `back` link,
+the story title, the date/time line, the article body, the
+`Citations` header, and the citations list — share the same
+horizontal extent, aligned to the prose reading column. The
+article body is not rendered narrower than any other content
+block on the page.
 
 ## Site banner
 
@@ -121,6 +167,19 @@ The site-name text is **horizontally centered** within the banner
 and rendered at a banner-prominent size — at least **1.5rem
 (24px)** with **weight 600** — so it reads as the page header
 rather than as ordinary running text.
+
+A clear vertical gap separates the banner from whatever content
+appears first on the page below it — the first story row on the
+index, the `back` link on the detail page — so the banner does
+not sit flush against that content.
+
+The site-name text in the banner is itself an active link whose
+target is the index's first page (the no-parameter index URL).
+Following the link from any page — index or detail — returns the
+visitor to index page 1. The link does not change the banner's
+visual treatment: the text remains horizontally centered, in the
+banner's light-gray color, and carries no underline in its
+default state.
 
 ## Typography
 
@@ -231,17 +290,33 @@ control and article remain legible at narrow widths.
   full article body, and citations.
 - [R-WEB-D7RBQ80] The detail page includes a back link rendered before the story
   title in the page's DOM.
-- [R-WEB-D7RBQ88] The back link on the detail page is styled as the same
-  pill/button used for the pagination `prev` and `next` controls
-  on the index. Its label reads exactly `back` — no `[` or `]`
-  characters appear in the rendered back link.
+- [R-WEB-D7RI4R8] The back link on the detail page is rendered as a button
+  (rounded-corner background, visible button affordance) that
+  spans the full width of the content column. Its label, exactly
+  `back`, is horizontally centered within the button — the
+  rendered horizontal midpoint of the label text is within 1px
+  of the button's horizontal midpoint. No `[` or `]` characters
+  appear in the rendered back link.
 - [R-WEB-D7RBQ8G] Following the back link from a detail page that was entered by
   clicking a story title on index page N returns the visitor to
   index page N.
 - [R-WEB-D7RBQ8O] Following the back link from a detail page entered directly
   (without a referring index page) returns the visitor to index
   page 1.
-- [R-WEB-D7RBQ90] URLs in the article body render as active HTML `<a>` links.
+- [R-WEB-D7RJRHO] On the detail page, every link expressed in the article
+  body's markdown source renders as an active HTML `<a>`
+  element. Specifically: (a) for every markdown link of the
+  form `[label](url)` in the source — where `label` contains
+  no `[` or `]` and `url` contains no unescaped `(` or `)` —
+  the rendered article body contains an `<a>` element whose
+  `href` attribute equals `url` and whose visible text content
+  equals `label`, and the literal substrings `[label]` and
+  `(url)` do not appear in the rendered text content of the
+  article body; (b) for every bare URL in the source (a URL
+  not enclosed in markdown link syntax), the rendered article
+  body contains an `<a>` element whose `href` and visible
+  text both equal the URL. Verifying against a fixture article
+  containing both forms is the intended shape of the test.
 - [R-WEB-D7RBQ98] Each citation in the citations list renders as an active link to
   its `url`.
 - [R-WEB-D7RBQ9G] On the detail page, the date/time element renders in the same
@@ -349,3 +424,85 @@ control and article remain legible at narrow widths.
   With a live store of 11 or more stories, the default
   (no-parameter) request to the index renders exactly 10 rows
   and a pagination control reading `page 1 of M` with `M ≥ 2`.
+- [R-WEB-D7RJPJG] On the index page at a viewport ≥ 768px, the visible
+  pagination group — the `prev` pill, the `page N of M` text,
+  and the `next` pill — is horizontally centered as a group
+  within the main content container. Measured by the union
+  bounding box from the leftmost rendered pixel of the `prev`
+  pill to the rightmost rendered pixel of the `next` pill, the
+  group's horizontal midpoint is within 1px of the main content
+  container's content-area horizontal midpoint. Equivalently:
+  the rendered horizontal distance from the container's
+  content-left edge to the leftmost edge of `prev` equals
+  (within 1px) the distance from the rightmost edge of `next`
+  to the container's content-right edge. A wrapping element
+  that is itself centered but whose visible children are
+  left-aligned within it does not satisfy this requirement.
+- [R-WEB-D7RHLR8] On the index page, a vertical gap of at least 24px separates
+  the bottom edge of the last rendered story row (including any
+  divider that belongs to it) from the top edge of the
+  pagination control.
+- [R-WEB-D7RHLRG] On both the index page and the detail page, a vertical gap
+  of at least 24px separates the bottom edge of the banner
+  element from the top edge of the first content element below
+  it (the first story row on the index, the `back` link on the
+  detail page).
+- [R-WEB-D7RHLRO] On the detail page, a heading element whose tag is one of
+  `h2`, `h3`, or `h4` and whose visible text is exactly
+  `Citations` (with that capitalization) is rendered between
+  the divider that follows the article body and the first
+  citation entry. No additional horizontal line of any kind
+  appears between the post-article divider and the `Citations`
+  heading, or between the `Citations` heading and the first
+  citation entry.
+- [R-WEB-D7RHLS0] On the detail page at a viewport ≥ 768px, the rendered
+  horizontal extent of the `back` link, the story title, the
+  date/time line, the article body, the `Citations` heading,
+  and each citation entry all share the same left content edge
+  and the same right content edge (within 1px), and none
+  renders with a narrower content width than the article body.
+- [R-WEB-D7RI4RG] On the detail page at a viewport ≥ 768px, the `Citations`
+  heading element's computed `font-size` is `16px` (`1rem`
+  against a `16px` root) — smaller than the article body's
+  `19px` and smaller than `h2`–`h4` on the same page.
+- [R-WEB-D7RI4RO] On the detail page, the `Citations` heading element's
+  computed `color` is `rgb(89,89,89)` (`#595959`) — the same
+  muted/meta gray used for the date/time elements.
+- [R-WEB-D7RI4S0] On the detail page at a viewport ≥ 768px, every citation
+  entry's link text has a computed `font-size` of `14px`
+  (`0.875rem` against a `16px` root), strictly less than the
+  `Citations` heading element's computed `font-size`.
+- [R-WEB-D7RI4S8] On the detail page, every citation entry's link text has a
+  computed `color` whose red, green, and blue components are
+  equal and whose value is `rgb(89,89,89)` (`#595959`) in its
+  default state.
+- [R-WEB-D7RIOO0] The computed `background-color` of the index page's
+  pagination `prev` pill, the index page's pagination `next`
+  pill, and the detail page's `back` link button are all equal
+  to each other (within rounding noise on a single computed
+  RGB value).
+- [R-WEB-D7RJS70] On every page (index and detail), the banner's site-name
+  text is wrapped in (or otherwise behaves as) an HTML `<a>`
+  element whose `href` resolves to the index's first page (the
+  no-parameter index URL such as `/`). Following the link from
+  any page lands on the index with the first page of stories
+  rendered (the pagination control reads `page 1 of M`). The
+  link wrapping does not change the rendered banner text's
+  appearance: the deepest rendered text element containing the
+  visible string `Ralph Scoops` has a computed `color` of
+  `rgb(230,230,230)` (`#e6e6e6`) in both its default and
+  `:hover` states, and carries no `text-decoration` underline
+  in its default state (an underline may appear only on
+  `:hover`). Querying the banner's outer element's computed
+  color is not sufficient — the assertion is on the text-bearing
+  inner element.
+- [R-WEB-D7RIOOG] When the source markdown for a story's article body contains
+  bold (`**…**` or `__…__`), italic (`*…*` or `_…_`), inline
+  code (`` `…` ``), an unordered list (`- item`), an ordered
+  list (`1. item`), a blockquote (`> text`), and paragraphs
+  separated by blank lines, the rendered detail page contains,
+  inside the article-body element, at least one `<strong>`,
+  one `<em>`, one `<code>`, one `<ul>` with at least one
+  `<li>` child, one `<ol>` with at least one `<li>` child,
+  one `<blockquote>`, and at least two distinct `<p>`
+  elements — one per source paragraph.

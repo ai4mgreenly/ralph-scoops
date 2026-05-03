@@ -7,20 +7,25 @@ via the `claude` CLI and persists new stories to the live store (see
 ## Cadence
 
 The collector triggers runs based on **wall-clock time**, at four
-fixed local-time slots: **00:00, 06:00, 12:00, 18:00** local. This
-matches the cadence of `magpie`, the predecessor project.
+fixed local-time slots: **05:00, 11:00, 17:00, 23:00** local —
+every six hours, starting at 05:00.
 
 The schedule is wall-clock anchored, not "every six hours from
-start." If the process starts at 09:30 the first run is at 12:00,
+start." If the process starts at 09:30 the first run is at 11:00,
 not 15:30.
 
 The cadence must be configurable so a developer can shorten it for
 local iteration (e.g. an interval-based override that fires every N
 seconds). The wall-clock schedule is the default.
 
-The process **does not fire a run on startup**. It waits for the
-next scheduled slot. A separate one-shot mode is the way to
-trigger an immediate run for testing.
+On startup, the collector inspects the live store. If the most-
+recent story's `collected_at` is older than six hours — or the
+store contains no stories at all — the collector fires one run
+immediately, then resumes the wall-clock schedule. If the most-
+recent story is within the last six hours, the collector does
+**not** fire a run on startup; it waits for the next scheduled
+slot. A separate one-shot mode remains available for forcing an
+immediate run during testing.
 
 ## Behavior of a run
 
@@ -51,10 +56,18 @@ the intent above is sufficient guidance.
 
 ## Tests
 
-- [R-COL-D7RBPVG] The collector triggers a run at each of 00:00, 06:00, 12:00,
-  18:00 local time when running on the default schedule.
-- [R-COL-D7RBPVO] The collector does not fire a run on startup; it waits for the
-  next scheduled slot.
+- [R-COL-D7RHLQ0] The collector triggers a run at each of 05:00, 11:00, 17:00,
+  23:00 local time when running on the default schedule.
+- [R-COL-D7RHLQ8] On startup, if the live store's most-recent story has a
+  `collected_at` within the last six hours, the collector does
+  not fire a run; it waits for the next scheduled slot.
+- [R-COL-D7RHLQG] On startup, if the live store's most-recent story has a
+  `collected_at` older than six hours, the collector fires
+  exactly one run immediately, then resumes the wall-clock
+  schedule.
+- [R-COL-D7RHLQO] On startup with an empty live store (no stories), the
+  collector fires exactly one run immediately, then resumes the
+  wall-clock schedule.
 - [R-COL-D7RBQ00] The cadence is configurable via a documented mechanism (e.g.
   command-line flag, configuration file, environment variable).
 - [R-COL-D7RBQ08] A scheduled run consults the existing live store for covered

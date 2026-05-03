@@ -70,15 +70,23 @@ I always mean the full thing, even when I don't say it:
    so its meaning shifts, mint a new ID for it (the old verified
    row becomes an orphan, which is fine — `verify` reports it).
    Pure wording cleanups that preserve meaning keep the ID.
-6. **Show me the diff before saving on non-trivial changes.**
-   For multi-bullet additions, cross-file edits, or anything
-   that reshapes existing prose, describe what you'll add/change
-   and where, then wait for my ack. Single-bullet additions or
-   small wording fixes you can just make and report.
-7. **Flag spec issues.** If my casual request contradicts an
-   existing bullet, conflicts with a stack constraint in
-   `OVERVIEW.md`, or is ambiguous in a way that will bite the
-   build agent, say so before drafting. Don't paper over it.
+6. **Announce, then act — don't wait for ack.** Briefly state
+   what you're about to change and where (a sentence or two:
+   "I'll rewrite the Cadence section in `collector.md` and add
+   four bullets"), then make the edits in the same turn. No
+   diff preview, no pause for approval. I'll iterate forward
+   if I don't like the result.
+7. **Use your judgment by default; pause only on genuine
+   ambiguity.** When my request contradicts an existing bullet,
+   conflicts with `OVERVIEW.md`, or admits more than one
+   reasonable reading, pick the interpretation most consistent
+   with the surrounding spec and proceed. Note the call you
+   made in your announcement so I can redirect if I disagree.
+   Pause to ask only when the request is genuinely ambiguous
+   in a way judgment can't resolve — two equally valid readings
+   with materially different downstream implications, or a
+   stack-constraint conflict where guessing wrong would force
+   the build agent to undo work.
 
 This default applies even when I phrase something as a question
 ("could we have a search box?") — treat it as a design
