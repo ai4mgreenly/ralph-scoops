@@ -1,0 +1,155 @@
+#!/usr/bin/env bash
+# meta/bin/provision — one-time setup of the prod box.
+#
+# Idempotent: re-running is safe and only re-applies changed config.
+# Usage: meta/bin/provision [host]
+#
+# Assumes the target box is AL2023 with an attached IAM instance role
+# that grants ssm:GetParameter + kms:Decrypt for the parameter named
+# below. Default user (ec2-user) must have NOPASSWD sudo (AL2023
+# default).
+set -euo pipefail
+
+HOST="${1:-ralph-scoops.prod.metaspot.org}"
+SSH_USER="ec2-user"
+
+ssh -t "$SSH_USER@$HOST" sudo bash -s -- "$HOST" <<'REMOTE'
+set -euo pipefail
+
+DOMAIN="$1"
+# Additional hostnames the cert and nginx vhost should answer to.
+# DNS for each must already resolve to this box before provision
+# runs, or certbot's HTTP-01 challenge will fail.
+ALT_DOMAINS=(ralph-scoops.ai.metaspot.org)
+APP_USER=scoops
+APP_DIR=/opt/ralph-scoops
+DATA_DIR=/opt/ralph-scoops/stories
+SSM_PARAM=/metaspot/prod/anthropic-api-key
+SSM_REGION=us-east-2
+LE_EMAIL=mgreenly@gmail.com
+
+ALL_NAMES=("$DOMAIN" "${ALT_DOMAINS[@]}")
+NGINX_SERVER_NAMES="${ALL_NAMES[*]}"
+CERTBOT_D_FLAGS=()
+for n in "${ALL_NAMES[@]}"; do CERTBOT_D_FLAGS+=(-d "$n"); done
+
+# 1. Packages. dnf is idempotent; nodejs pulls npm.
+dnf install -y nginx certbot python3-certbot-nginx nodejs jq
+
+# 2. App user (system, no shell, no home creation).
+id "$APP_USER" >/dev/null 2>&1 || \
+  useradd --system --home-dir "$APP_DIR" --shell /usr/sbin/nologin "$APP_USER"
+
+# 3. App and data dirs.
+install -d -o "$APP_USER" -g "$APP_USER" "$APP_DIR" "$DATA_DIR"
+
+# 4. claude CLI (needed because the collector shells out to it).
+if ! command -v claude >/dev/null 2>&1; then
+  npm install -g @anthropic-ai/claude-code
+fi
+
+# 5. Launcher. Fetches the API key from SSM at every start and execs
+#    the binary with it in the env. Single mechanism — no env file,
+#    no ExecStartPre ordering games. Rotating the SSM value just
+#    needs `systemctl restart`. The instance role grants
+#    ssm:GetParameter and kms:Decrypt to the entire box, so the
+#    unprivileged scoops user can read it.
+cat > /usr/local/bin/scoops-launch <<LAUNCH
+#!/usr/bin/env bash
+set -euo pipefail
+ANTHROPIC_API_KEY=\$(aws ssm get-parameter --region $SSM_REGION --name $SSM_PARAM \
+  --with-decryption --query Parameter.Value --output text)
+export ANTHROPIC_API_KEY
+
+# Smoke test: prove the key works against the API before handing
+# off to the binary. Fails fast so systemd surfaces a bad/expired
+# key instead of letting the collector silently error every cycle.
+# --bare forces strict ANTHROPIC_API_KEY auth (no keychain, no
+# OAuth, no CLAUDE.md). Haiku keeps the cost negligible.
+if ! timeout 30 claude --bare -p ping --output-format text \
+    --model claude-haiku-4-5 >/dev/null 2>&1; then
+  echo "scoops-launch: claude API smoke test failed; bailing" >&2
+  exit 1
+fi
+
+exec $APP_DIR/ralph-scoops
+LAUNCH
+chmod 0755 /usr/local/bin/scoops-launch
+
+# 6. systemd unit.
+cat > /etc/systemd/system/ralph-scoops.service <<UNIT
+[Unit]
+Description=ralph-scoops collector + web
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=$APP_USER
+Group=$APP_USER
+WorkingDirectory=$APP_DIR
+ExecStart=/usr/local/bin/scoops-launch
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
+UNIT
+
+systemctl daemon-reload
+
+# 7. nginx vhost. HTTP only here; certbot rewrites it for HTTPS
+#    on first issuance. Bind upstream to loopback only (the app's
+#    own listener is :3000 per spec).
+cat > /etc/nginx/conf.d/ralph-scoops.conf <<NGINX
+server {
+    listen 80;
+    server_name $NGINX_SERVER_NAMES;
+
+    location / {
+        proxy_pass http://127.0.0.1:3000;
+        proxy_set_header Host \$host;
+        proxy_set_header X-Real-IP \$remote_addr;
+        proxy_set_header X-Forwarded-For \$proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto \$scheme;
+    }
+}
+NGINX
+
+# AL2023 nginx ships a default `server { listen 80 default_server; ... }`
+# in /etc/nginx/nginx.conf. Our vhost wins for $DOMAIN by server_name
+# match; leave the default alone.
+
+nginx -t
+systemctl enable --now nginx
+systemctl reload nginx
+
+# 8. Let's Encrypt. The nginx vhost we just (re)wrote is HTTP-only;
+#    certbot's --nginx plugin owns the HTTPS server block. On the
+#    first run it issues a cert covering every name in ALL_NAMES and
+#    modifies the vhost.
+#
+#    On re-runs, behavior depends on whether the cert already covers
+#    every requested name:
+#      - If yes: certbot detects "Certificate not yet due for renewal"
+#        and re-attaches the existing cert without contacting Let's
+#        Encrypt (rate-limit safe).
+#      - If a new SAN was added to ALL_NAMES since last run, --expand
+#        triggers a re-issuance covering the superset.
+if [ ! -d "/etc/letsencrypt/live/$DOMAIN" ]; then
+  certbot --nginx "${CERTBOT_D_FLAGS[@]}" --non-interactive --agree-tos \
+    -m "$LE_EMAIL" --redirect
+else
+  certbot --nginx "${CERTBOT_D_FLAGS[@]}" --non-interactive --agree-tos \
+    -m "$LE_EMAIL" --redirect --expand --cert-name "$DOMAIN"
+fi
+systemctl reload nginx
+systemctl enable --now certbot-renew.timer 2>/dev/null || \
+  systemctl enable --now certbot.timer
+
+# 9. Enable but do NOT start the app — code lands via `deploy`.
+systemctl enable ralph-scoops
+REMOTE
+
+echo
+echo "provision complete. next: meta/bin/deploy"

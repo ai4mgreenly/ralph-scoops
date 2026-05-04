@@ -1,0 +1,53 @@
+#!/usr/bin/env bash
+# meta/bin/deploy — build the app, push it to prod, restart.
+#
+# 1. Cross-compile a Linux/amd64 binary on the laptop. The app is a
+#    self-contained Go binary — HTML and CSS are generated inline,
+#    so nothing else needs to ship.
+# 2. Rsync the binary in place atomically.
+# 3. Rsync ./stories/ append-only (--ignore-existing) so prod-side
+#    stories accumulated by the prod collector are never touched.
+# 4. chown to scoops and restart the unit.
+#
+# Usage: meta/bin/deploy [host]
+set -euo pipefail
+
+HOST="${1:-ralph-scoops.prod.metaspot.org}"
+SSH_USER="ec2-user"
+APP_DIR="/opt/ralph-scoops"
+BIN_NAME="ralph-scoops"
+DATA_DIR="stories"
+
+SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
+REPO_ROOT="$(cd "$SCRIPT_DIR/../.." && pwd)"
+cd "$REPO_ROOT"
+
+# 1. Build for prod target. CGO off keeps the binary fully static.
+echo "==> building $BIN_NAME for linux/amd64"
+GOOS=linux GOARCH=amd64 CGO_ENABLED=0 go build -o "$BIN_NAME" .
+
+# 2. Ship binary. Single-file rsync; the temp-rename behavior of
+#    rsync makes this atomic from the kernel's POV.
+echo "==> pushing binary"
+rsync -av \
+  --rsync-path="sudo rsync" \
+  "$BIN_NAME" "$SSH_USER@$HOST:$APP_DIR/$BIN_NAME"
+
+# 3. Stories: append-only.
+if [ -d "./$DATA_DIR" ]; then
+  echo "==> pushing stories (append-only)"
+  rsync -av --ignore-existing \
+    --rsync-path="sudo rsync" \
+    "./$DATA_DIR/" "$SSH_USER@$HOST:$APP_DIR/$DATA_DIR/"
+fi
+
+# 4. Fix ownership, ensure executable, restart.
+echo "==> restarting service"
+ssh "$SSH_USER@$HOST" sudo bash -s <<'REMOTE'
+set -euo pipefail
+chown -R scoops:scoops /opt/ralph-scoops
+chmod 0755 /opt/ralph-scoops/ralph-scoops
+systemctl restart ralph-scoops
+sleep 2
+systemctl status ralph-scoops --no-pager --lines=20
+REMOTE

@@ -4,6 +4,14 @@ Story data — the canonical record of every story collected or
 imported — lives on the filesystem under the repo root. No database
 holds the canonical story content.
 
+All story files live under a single subdirectory `./stories/` at the
+repo root. Nothing else lives in `./stories/` — it is the story
+store and only the story store. The internal layout inside
+`./stories/` (per-story file vs. directory, naming, format) is the
+implementer's choice; the directory boundary is the contract. Pinning
+the boundary lets deploy tooling treat story files specially
+(append-only sync, never delete) without inspecting their contents.
+
 ## Story fields
 
 Every story has, at minimum:
@@ -59,3 +67,7 @@ hand-edits.
 - [R-STO-D7RBQ40] A newly recorded `collected_at` carries the correct Central
   offset for the moment it was recorded: `-05:00` during US
   daylight saving and `-06:00` during standard time.
+- [R-STO-D7RNAL0] All canonical story files live under `./stories/` at the repo
+  root. After any collection or import, every persisted story is
+  reachable by walking `./stories/`, and no canonical story content
+  resides elsewhere in the tree.

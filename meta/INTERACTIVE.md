@@ -41,6 +41,27 @@ helper scripts under `meta/bin/` unless a question requires it.
 - `meta/data/` — the magpie seed corpus. Read for reference
   only; never edit, rename, or delete.
 
+## Deployment is harness territory
+
+The prod-box lifecycle — `meta/bin/provision`, `meta/bin/deploy`,
+the systemd unit, the nginx vhost, the SSM-fetching launcher — lives
+under `meta/`. Don't pull deployment concerns into the app spec
+under `meta/requirements/`. The build agent must stay
+deployment-agnostic.
+
+The deliberate exception is the `./stories/` directory boundary in
+`storage.md`: the app and the deploy script must agree on a path,
+so it's pinned as a storage requirement, not a deploy detail. Apply
+the same test for future deploy-adjacent needs — if and only if
+both sides must agree on something, it goes in the spec; otherwise
+it goes in the script.
+
+When changing `provision` or `deploy`, prefer in-script comments for
+operational gotchas (the certbot-install vs. certbot-issue
+re-attachment pattern, the wrapper-script-instead-of-EnvironmentFile
+pattern, the smoke-test rationale) — those are reference notes, not
+behavioral guidance, and they belong next to the code they explain.
+
 ## How I'll talk to you
 
 I'm casual. When I say things like:

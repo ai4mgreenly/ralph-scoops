@@ -19,8 +19,12 @@ curation rules are in `storage.md`. Importing the seed at
 `meta/data/` is covered by `seed-import.md`.
 
 Deployment to a remote host (single small AWS instance, rsync-based)
-is anticipated but **out of scope for v1**. The first version runs
-locally, end-to-end, with one command.
+is handled by the harness scripts `meta/bin/provision` and
+`meta/bin/deploy`; it lives outside the application's own contract.
+The application itself runs locally, end-to-end, with one command,
+and is deployment-agnostic — the only deployment-aware bullet in this
+spec is the `./stories/` directory boundary in `storage.md`, which
+exists so deploy tooling can sync story files append-only.
 
 Read `TOOLS.md` before making any stack decision — it is the
 authoritative inventory of language toolchains on this host.

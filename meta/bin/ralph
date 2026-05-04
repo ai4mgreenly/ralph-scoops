@@ -186,9 +186,17 @@ class Ralph
     [result, last_event_time]
   end
 
+  def event_blocks(event)
+    content = event.dig('message', 'content')
+    case content
+    when Array  then content
+    when String then [{ 'type' => 'text', 'text' => content }]
+    else []
+    end
+  end
+
   def capture_tool_calls(event)
-    content = event.dig('message', 'content') || []
-    content.each do |b|
+    event_blocks(event).each do |b|
       next unless b['type'] == 'tool_use'
 
       @tool_calls[b['id']] = { name: b['name'], input: b['input'] || {} }
@@ -205,8 +213,7 @@ class Ralph
 
     return unless %w[assistant user].include?(type)
 
-    blocks = event.dig('message', 'content') || []
-    blocks.each do |b|
+    event_blocks(event).each do |b|
       btype = b['type']
       if @block_counts.key?(btype)
         @block_counts[btype] += 1
@@ -229,7 +236,7 @@ class Ralph
   end
 
   def emit_assistant(event)
-    blocks = event.dig('message', 'content') || []
+    blocks = event_blocks(event)
     if blocks.empty?
       emit_decorated('↑ assistant (empty)')
       return
@@ -311,7 +318,7 @@ class Ralph
   end
 
   def emit_user(event)
-    blocks = event.dig('message', 'content') || []
+    blocks = event_blocks(event)
     if blocks.empty?
       emit_decorated('← user (empty)')
       return
